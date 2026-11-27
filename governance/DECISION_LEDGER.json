@@ -13045,13 +13045,29 @@
         "risk": "medium",
         "assets_digest": "667d576d1bd37947",
         "board_skeleton": "c2a20142d1c41c18"
+      },
+      {
+        "seq": 7,
+        "at": "2026-11-27T13:28:26Z",
+        "action": "apply",
+        "from": "2.29.0",
+        "to": "2.29.0",
+        "approved_by": "iczrac",
+        "migrations": [
+          "M3-tool-sync",
+          "M5-method-assets"
+        ],
+        "backup": "20261127T132825Z-dc79b1c4",
+        "risk": "medium",
+        "assets_digest": "061d1bbb586522a5",
+        "board_skeleton": "c2a20142d1c41c18"
       }
     ],
     "tools": {
       "governance/build_capability_model.py": "a0403822f9b20242effd7eca7e1518600e09cc136827a24247f2a20aa845b75d",
       "governance/binding_advisory.py": "e5368433f594854857fff87002430ee692401ec4b7125168b7699cb00f1dde0b",
       "governance/derived_issues.py": "4ff4097765996071e256302f91439a9464a5203840d2df64fb5d93df6ea13a21",
-      "governance/verify_ledger.py": "f8e281b5704d11b80fc145cca9045f74b85d24eed6f8985ed08ec55fe3c7b10d",
+      "governance/verify_ledger.py": "4a835da531f96df06ba42bb33c98e07a3dc3db9ba2eaab0d5f3b5b71d5d0f1be",
       "governance/registry_codec.py": "958ecad87b8a4743b1b8e5f4ca439c9a22c2fb818d586c6ef0e79739f293ab7a",
       "governance/run_tests.py": "80b687eab9f62cea607406efc7cb526809a30e1a2467ce88100638613a3669e7",
       "governance/board_path.py": "90c94e9463f7b1e87d6309fa67a73c82f2ec7aa5f409b65e6b24a668d7069c7a",
@@ -13065,7 +13081,14 @@
     },
     "method_assets": {
       "algorithm": "sha256-files-v1",
-      "digest": "667d576d1bd379478cc6bd3be7d74d180ff6ffa1097098d2f90fa649401f5c59",
+      "digest": "061d1bbb586522a5baa9395307f6417b0ef7e6188f3a4eb3110c9d8686cf89ed",
+      "installable_digest": "8bfdaba3443f35338539d5e6f04c78b66cead0b20ffdfb46a0a832ee43f86f1e",
+      "installable_groups": [
+        "experts",
+        "skills",
+        "templates",
+        "standard"
+      ],
       "file_count": 119,
       "counts": {
         "experts": 9,
@@ -13077,7 +13100,7 @@
       },
       "source": "方法论仓库 tag（权威源，不复制；只读副本由 M7 安装）"
     },
-    "ontology_digest": "bbb5a46beb869ec943e00c83c24e7dfa5cae507268a25e5fc6de15f88f1bc6ec",
+    "ontology_digest": "6aaaa8cea0a3713973283670766851f72743ee3a11b020218e7fe9463caa04a6",
     "board_skeleton": {
       "digest": "c2a20142d1c41c18bdaa096f1a29740b8ee632d30aef2a4b2a9688190eec89d2",
       "source": "templates/index.html.template",
