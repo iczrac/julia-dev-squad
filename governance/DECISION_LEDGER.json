@@ -13061,10 +13061,26 @@
         "risk": "medium",
         "assets_digest": "061d1bbb586522a5",
         "board_skeleton": "c2a20142d1c41c18"
+      },
+      {
+        "seq": 8,
+        "at": "2026-11-28T00:05:45Z",
+        "action": "apply",
+        "from": "2.29.0",
+        "to": "2.29.0",
+        "approved_by": "iczrac",
+        "migrations": [
+          "M3-tool-sync",
+          "M5-method-assets"
+        ],
+        "backup": "20261128T000544Z-75175e59",
+        "risk": "medium",
+        "assets_digest": "91c4cbb02f72665a",
+        "board_skeleton": "c2a20142d1c41c18"
       }
     ],
     "tools": {
-      "governance/build_capability_model.py": "a0403822f9b20242effd7eca7e1518600e09cc136827a24247f2a20aa845b75d",
+      "governance/build_capability_model.py": "203d081119a0193a1d897eff9f942d38823f29413e20e743a3c0a069f8e475d1",
       "governance/binding_advisory.py": "e5368433f594854857fff87002430ee692401ec4b7125168b7699cb00f1dde0b",
       "governance/derived_issues.py": "4ff4097765996071e256302f91439a9464a5203840d2df64fb5d93df6ea13a21",
       "governance/verify_ledger.py": "4a835da531f96df06ba42bb33c98e07a3dc3db9ba2eaab0d5f3b5b71d5d0f1be",
@@ -13081,8 +13097,8 @@
     },
     "method_assets": {
       "algorithm": "sha256-files-v1",
-      "digest": "061d1bbb586522a5baa9395307f6417b0ef7e6188f3a4eb3110c9d8686cf89ed",
-      "installable_digest": "8bfdaba3443f35338539d5e6f04c78b66cead0b20ffdfb46a0a832ee43f86f1e",
+      "digest": "91c4cbb02f72665aba8816ce830e723186ed089892e09226da665a1e140769c4",
+      "installable_digest": "5e329a2e814f2f0b4f8387469974bf50b3d5db68e55befec6878012c050b9b6e",
       "installable_groups": [
         "experts",
         "skills",
@@ -13100,7 +13116,7 @@
       },
       "source": "方法论仓库 tag（权威源，不复制；只读副本由 M7 安装）"
     },
-    "ontology_digest": "6aaaa8cea0a3713973283670766851f72743ee3a11b020218e7fe9463caa04a6",
+    "ontology_digest": "2be66f74da179b95bf501959c1abdb306342124c407df4dd278ea19ebb6b5f65",
     "board_skeleton": {
       "digest": "c2a20142d1c41c18bdaa096f1a29740b8ee632d30aef2a4b2a9688190eec89d2",
       "source": "templates/index.html.template",
