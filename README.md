@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.19 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.20 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -202,7 +202,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 成員是每次會話臨時 spawn 的執行者，沒有跨會話記憶——真正能進化的載體只有專家包文件本身。因此進化不採用自由自我修改，而是六步回路：**成員提案（重複 ≥2 次才夠格）→ Ed 唯讀複核 → 人拍板（唯一生效門）→ 主理人執行修改 → `bash scripts/check.sh` 全綠 → `git commit`（一次生效 = 一個 commit）→ patch 版本 +1；不存在 `validate_expert` / `register_expert` 命令 → 進化日誌登記**。
 
-- 提案固定七段格式，必須附可驗證證據；規則修改採合併替換不堆疊
+- 提案固定七段格式，必須附可驗證證據；「修改內容」用 delta 格式（`ADDED`／`MODIFIED`／`REMOVED`，行為類改動寫成 Requirement＋Scenario 並列出送達角色檔，每個 Scenario 宣告檢查方式）；規則修改採合併替換不堆疊
 - 禁區（嚴禁行為、門禁優先序、成員邊界、四類交接對象）只能由人主動修改，成員不可提案
 - 一次生效 = 一個 commit，天然回滾點；變更史見 `docs/evolution-log.md`，回路規則見 `skills/self-evolution/SKILL.md`
 
@@ -292,8 +292,9 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | [visual-model](https://github.com/sharptoolbox/visual-model) | sharptoolbox | CC BY 4.0 | visual-model |
 | [consulting-html-ppt](https://github.com/sharptoolbox/consulting-html-ppt) | sharptoolbox | 未宣告授權 | consulting-html-ppt（僅吸收方法要點，未複製模板或素材） |
 | [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Luca 角色 |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Fission AI Inc | MIT | self-evolution 的 delta 提案格式、行為契約單元與檢查宣告（CLI 與 `openspec/` 目錄不內嵌） |
 
-`self-evolution` Skill、操作人模式與門外漢護欄為本專家包原創。本專家包自身以 MIT 授權發布，見根目錄 `LICENSE`。
+`self-evolution` Skill 的回路骨架、操作人模式與門外漢護欄為本專家包原創（delta 格式等三點的來源見 `skills/self-evolution/ATTRIBUTION.md`）。本專家包自身以 MIT 授權發布，見根目錄 `LICENSE`。
 
 ## 多平台適配
 
