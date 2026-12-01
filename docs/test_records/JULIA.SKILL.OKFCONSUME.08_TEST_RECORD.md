@@ -1,0 +1,35 @@
+# Okf Consume 测试记录
+
+- schema: ledger-test-record/1
+- cap_code: JULIA.SKILL.OKFCONSUME.08
+- cap_name: Okf Consume
+- source_report: governance/test_report.json
+- source_digest: 31da9ab1f579d08f
+- source_sha256: f136bf565df93fe8a1a30be9b2be7ce541df54da32d5b862e25489ffeb2ab24c
+- report_generated_at: 2026-12-01 23:32 HKT
+- generated_at: 2026-12-01T23:32:00+08:00
+- time_basis: evidence_report
+- 覆盖: ["tests/test_doc_contracts.py"]
+- 声明未覆盖: []
+- 结果: 30 passed
+- cases: ["_lld_test_doc_contracts_52063.DocContractTest.test_doc_agentfriendlycli_01", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_arch_05", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_codebasereverse_02", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_consultinghtmlppt_03", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_decisiongates_04", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_deepdiffreview_05", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_dsg_09", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_eng_06", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_01", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_02", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_03", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_kms_10", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ledgerbridge_06", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_llmknowledgebase_07", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfconsume_08", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfformat_09", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfgenerate_10", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ontologydrivendev_11", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ontologymodeling_12", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackparallelreview_13", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackplaybooks_14", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackprinciples_15", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackverification_16", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_qa_07", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_rel_11", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_req_04", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_rev_08", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_selfevolution_17", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_structuredorchestration_18", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_visualmodel_19"]
+
+## 覆盖明细
+
+| 测试文件 | 用例数 | 通过 | 未通过 |
+| --- | --- | --- | --- |
+| tests/test_doc_contracts.py | 30 | 30 | 0 |
+
+## 复算说明
+
+本文件由 `scripts/gen_test_records.py` 从 `governance/test_report.json` 派生，**不要手改**。
+
+- `source_digest` 取证据报告的 `evidence_binding.source_digest`（逐档源码摘要再摘要），是**主绑定锚点**：它证明这些用例在当前源码上跑过。报告重跑但源码不变时摘要不变，本记录仍然有效；源码变了则该对账失败，证据必须重跑；
+- `source_sha256` 只是证据报告的字节摘要，作为兼容字段与字节留痕；报告时间戳变化会让它变动，但它不再是记录有效性的判据；
+- `generated_at` / `report_generated_at` 取派生时的证据报告时刻（`time_basis: evidence_report`）：派生记录不自带墙钟时间，因此同一份报告重跑生成器得到逐字节相同的结果；
+- `cases` 只含该能力声明的测试文件里**状态为 pass** 的真实用例，用例名逐字取自报告；
+- 源码变化后重跑测试与生成器即刷新本记录；`--check` 会在记录与证据不一致时 exit 1。旧报告没有 `source_digest` 时本字段不写，护栏回退到 `source_sha256` 对账。
+
+复核命令：
+
+    python3 scripts/gen_test_records.py --check

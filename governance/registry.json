@@ -51,6 +51,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md"
           ]
         },
         {
@@ -68,6 +71,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.GOV.02_TEST_RECORD.md"
           ]
         },
         {
@@ -85,6 +91,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.GOV.03_TEST_RECORD.md"
           ]
         },
         {
@@ -102,6 +111,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.REQ.04_TEST_RECORD.md"
           ]
         },
         {
@@ -119,6 +131,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.ARCH.05_TEST_RECORD.md"
           ]
         },
         {
@@ -136,6 +151,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.ENG.06_TEST_RECORD.md"
           ]
         },
         {
@@ -153,6 +171,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.QA.07_TEST_RECORD.md"
           ]
         },
         {
@@ -170,6 +191,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.REV.08_TEST_RECORD.md"
           ]
         },
         {
@@ -187,6 +211,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.DSG.09_TEST_RECORD.md"
           ]
         },
         {
@@ -204,6 +231,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.KMS.10_TEST_RECORD.md"
           ]
         },
         {
@@ -221,6 +251,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.TEAM.REL.11_TEST_RECORD.md"
           ]
         }
       ]
@@ -247,6 +280,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.AGENTFRIENDLYCLI.01_TEST_RECORD.md"
           ]
         },
         {
@@ -264,6 +300,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.CODEBASEREVERSE.02_TEST_RECORD.md"
           ]
         },
         {
@@ -281,6 +320,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.CONSULTINGHTMLPPT.03_TEST_RECORD.md"
           ]
         },
         {
@@ -298,6 +340,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.DECISIONGATES.04_TEST_RECORD.md"
           ]
         },
         {
@@ -315,6 +360,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md"
           ]
         },
         {
@@ -332,6 +380,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md"
           ]
         },
         {
@@ -349,6 +400,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD.md"
           ]
         },
         {
@@ -366,6 +420,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.OKFCONSUME.08_TEST_RECORD.md"
           ]
         },
         {
@@ -383,6 +440,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.OKFFORMAT.09_TEST_RECORD.md"
           ]
         },
         {
@@ -400,6 +460,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.OKFGENERATE.10_TEST_RECORD.md"
           ]
         },
         {
@@ -417,6 +480,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.ONTOLOGYDRIVENDEV.11_TEST_RECORD.md"
           ]
         },
         {
@@ -434,6 +500,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.ONTOLOGYMODELING.12_TEST_RECORD.md"
           ]
         },
         {
@@ -451,6 +520,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.PSTACKPARALLELREVIEW.13_TEST_RECORD.md"
           ]
         },
         {
@@ -468,6 +540,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.PSTACKPLAYBOOKS.14_TEST_RECORD.md"
           ]
         },
         {
@@ -485,6 +560,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.PSTACKPRINCIPLES.15_TEST_RECORD.md"
           ]
         },
         {
@@ -502,6 +580,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.PSTACKVERIFICATION.16_TEST_RECORD.md"
           ]
         },
         {
@@ -519,6 +600,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.SELFEVOLUTION.17_TEST_RECORD.md"
           ]
         },
         {
@@ -536,6 +620,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.STRUCTUREDORCHESTRATION.18_TEST_RECORD.md"
           ]
         },
         {
@@ -553,6 +640,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.VISUALMODEL.19_TEST_RECORD.md"
           ]
         }
       ]
@@ -577,6 +667,9 @@
           ],
           "tests": [
             "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.INFRA.DIST.01_TEST_RECORD.md"
           ]
         }
       ]
