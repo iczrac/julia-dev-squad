@@ -57,6 +57,26 @@ def module_name(cap: dict, index: int = 0) -> str:
     return f"doc_{base}_{index:02d}"
 
 
+def assert_contract_consistency(test_lines: list[str], body: list[str]) -> None:
+    """fail-closed：每条 import 的契约都必须对应一个真实执行的 test 方法。
+
+    2026-12-03 DIST.01 教训：旧实现在方法阶段重算 module_name 得到 doc_dist_11，
+    与 import 的 doc_dist 不一致 ⇒ 只 import 不执行。unittest discover 只跑存在的
+    方法，少一个方法不会让 discover 失败，于是门禁全绿而契约从未跑过。这类缺口
+    无法靠「跑测试」发现，只能用生成期恒等式拦住：import 集合 == 方法集合 == 调用集合。
+    三者任一不等即拒绝写盘，缺陷在生成时就暴露而不是等证据探针事后扫出。
+    """
+    text = "\n".join(body)
+    imported = set(re.findall(r"import contract_check as check_(\w+)", "\n".join(test_lines)))
+    methods = set(re.findall(r"^    def test_(\w+)\(self\):$", text, re.M))
+    invoked = set(re.findall(r"^        check_(\w+)\(ROOT\)$", text, re.M))
+    if not (imported == methods == invoked):
+        raise AssertionError(
+            "契约 import / 方法 / 调用不一致（只 import 不执行 ⇒ 契约从未跑过）："
+            f"import={sorted(imported)}, method={sorted(methods)}, call={sorted(invoked)}"
+        )
+
+
 def build() -> tuple[list[str], list[str]]:
     reg = json.loads(REG.read_text(encoding="utf-8"))
     CONTRACTS.mkdir(parents=True, exist_ok=True)
@@ -109,6 +129,8 @@ def build() -> tuple[list[str], list[str]]:
             if name and f"src/contracts/{name}.py" in generated:
                 body += [f"    def test_{name}(self):", f"        check_{name}(ROOT)", ""]
     body += ["", 'if __name__ == "__main__":', "    unittest.main()", ""]
+    # 生成期 fail-closed：写盘前先证明每条 import 都有可执行方法，杜绝只 import 不跑。
+    assert_contract_consistency(test_lines, body)
     TESTS.joinpath("test_doc_contracts.py").write_text("\n".join(body), encoding="utf-8")
     generated.append("tests/test_doc_contracts.py")
     return generated, [f"{m['code']}.{c['domain']}" for m in reg["modules"] for c in m["caps"]]

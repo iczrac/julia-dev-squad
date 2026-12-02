@@ -4,15 +4,15 @@
 - cap_code: JULIA.INFRA.DIST.01
 - cap_name: Build Dist（四平台发行唯一生产者）
 - source_report: governance/test_report.json
-- source_digest: b6926ff062b09b69
-- source_sha256: 92c955a427cad36f8f3fde67d498d23dc7aa55880ba580c9533bbb6595893b7a
-- report_generated_at: 2026-12-03 00:15 HKT
-- generated_at: 2026-12-03T00:15:00+08:00
+- source_digest: 2b3c6bffceb8af09
+- source_sha256: 25e573f7939be512a1ef527d0db3c088c4bafdb7e3b5ac320c513db83eb2be6d
+- report_generated_at: 2026-12-03 00:48 HKT
+- generated_at: 2026-12-03T00:48:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_18520.DocContractTest.test_doc_dist"]
+- cases: ["_lld_test_doc_contracts_32175.DocContractTest.test_doc_dist"]
 
 ## 覆盖明细
 
