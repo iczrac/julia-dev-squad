@@ -4,21 +4,21 @@
 - cap_code: JULIA.TEAM.GOV.03
 - cap_name: Luca（ledger 联络官）
 - source_report: governance/test_report.json
-- source_digest: 31da9ab1f579d08f
-- source_sha256: f136bf565df93fe8a1a30be9b2be7ce541df54da32d5b862e25489ffeb2ab24c
-- report_generated_at: 2026-12-01 23:32 HKT
-- generated_at: 2026-12-01T23:32:00+08:00
+- source_digest: b6926ff062b09b69
+- source_sha256: 92c955a427cad36f8f3fde67d498d23dc7aa55880ba580c9533bbb6595893b7a
+- report_generated_at: 2026-12-03 00:15 HKT
+- generated_at: 2026-12-03T00:15:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
-- 结果: 30 passed
-- cases: ["_lld_test_doc_contracts_52063.DocContractTest.test_doc_agentfriendlycli_01", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_arch_05", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_codebasereverse_02", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_consultinghtmlppt_03", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_decisiongates_04", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_deepdiffreview_05", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_dsg_09", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_eng_06", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_01", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_02", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_gov_03", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_kms_10", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ledgerbridge_06", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_llmknowledgebase_07", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfconsume_08", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfformat_09", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_okfgenerate_10", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ontologydrivendev_11", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_ontologymodeling_12", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackparallelreview_13", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackplaybooks_14", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackprinciples_15", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_pstackverification_16", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_qa_07", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_rel_11", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_req_04", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_rev_08", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_selfevolution_17", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_structuredorchestration_18", "_lld_test_doc_contracts_52063.DocContractTest.test_doc_visualmodel_19"]
+- 结果: 1 passed
+- cases: ["_lld_test_doc_contracts_18520.DocContractTest.test_doc_gov_03"]
 
 ## 覆盖明细
 
 | 测试文件 | 用例数 | 通过 | 未通过 |
 | --- | --- | --- | --- |
-| tests/test_doc_contracts.py | 30 | 30 | 0 |
+| tests/test_doc_contracts.py | 31 | 31 | 0 |
 
 ## 复算说明
 

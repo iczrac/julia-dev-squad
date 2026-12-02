@@ -62,6 +62,11 @@ def build() -> tuple[list[str], list[str]]:
     CONTRACTS.mkdir(parents=True, exist_ok=True)
     generated: list[str] = []
     test_lines: list[str] = []
+    # 每个能力点「实际生成的契约模块名」：手写代码资产用无序号名（doc_dist），
+    # 文档资产用带序号名（doc_gov_01）。方法生成必须复用同一张表——旧实现在
+    # 方法阶段重新调 module_name() 得到 doc_dist_11，与 import 的 doc_dist 不一致，
+    # 于是 DIST 只 import 不执行，契约从未真正跑过（证据强度 S2/S3 判红）。
+    method_of_cap: dict[int, str] = {}
     for mod in reg["modules"]:
         for i, cap in enumerate(mod["caps"], 1):
             doc_rel = (cap.get("impl") or [""])[0]
@@ -75,6 +80,7 @@ def build() -> tuple[list[str], list[str]]:
                     generated.append(f"src/contracts/{manual.stem}.py")
                     test_lines.append(
                         f"from src.contracts.{manual.stem} import contract_check as check_{manual.stem}")
+                    method_of_cap[id(cap)] = manual.stem
                 continue
             if not doc.is_file():
                 print(f"[WARN] {cap['domain']}: impl 文档不存在，跳过 {doc_rel}")
@@ -91,16 +97,17 @@ def build() -> tuple[list[str], list[str]]:
             generated.append(f"src/contracts/{name}.py")
             test_lines.append(
                 f"from src.contracts.{name} import contract_check as check_{name}")
+            method_of_cap[id(cap)] = name
     # 测试文件：每个能力点一个用例，逐点调用自己的契约（导入即绑定）
     body = ['"""文档资产可执行契约套件（生成物，勿手改）。"""', "", "import unittest",
             "from pathlib import Path", "", *test_lines, "",
             "ROOT = Path(__file__).resolve().parent.parent", "",
             "class DocContractTest(unittest.TestCase):"]
-    for cap, name in [
-        (c, module_name(c, i)) for m in reg["modules"] for i, c in enumerate(m["caps"], 1)
-    ]:
-        if f"src/contracts/{name}.py" in generated:
-            body += [f"    def test_{name}(self):", f"        check_{name}(ROOT)", ""]
+    for module in reg["modules"]:
+        for cap in module["caps"]:
+            name = method_of_cap.get(id(cap))
+            if name and f"src/contracts/{name}.py" in generated:
+                body += [f"    def test_{name}(self):", f"        check_{name}(ROOT)", ""]
     body += ["", 'if __name__ == "__main__":', "    unittest.main()", ""]
     TESTS.joinpath("test_doc_contracts.py").write_text("\n".join(body), encoding="utf-8")
     generated.append("tests/test_doc_contracts.py")

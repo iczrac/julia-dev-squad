@@ -128,6 +128,9 @@ class DocContractTest(unittest.TestCase):
     def test_doc_visualmodel_19(self):
         check_doc_visualmodel_19(ROOT)
 
+    def test_doc_dist(self):
+        check_doc_dist(ROOT)
+
 
 if __name__ == "__main__":
     unittest.main()
