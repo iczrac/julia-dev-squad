@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.21 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.22 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -293,6 +293,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | [consulting-html-ppt](https://github.com/sharptoolbox/consulting-html-ppt) | sharptoolbox | 未宣告授權 | consulting-html-ppt（僅吸收方法要點，未複製模板或素材） |
 | [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Luca 角色 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Fission AI Inc | MIT | self-evolution 的 delta 提案格式、行為契約單元與檢查宣告（CLI 與 `openspec/` 目錄不內嵌） |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | Dietrich Gebert | MIT | pstack-principles 的捷徑債務標記（`shortcut:`／`no-trigger`）與收尾透明度（提示詞、命令與基準資料不內嵌） |
 
 `self-evolution` Skill 的回路骨架、操作人模式與門外漢護欄為本專家包原創（delta 格式等三點的來源見 `skills/self-evolution/ATTRIBUTION.md`）。本專家包自身以 MIT 授權發布，見根目錄 `LICENSE`。
 
