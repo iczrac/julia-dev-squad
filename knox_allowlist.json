@@ -3,11 +3,6 @@
   "purpose": "Knox 扫描的例外登记处：合法重复条款与外部仓路径引用必须附理由与批准人。新增条目前先问能否删掉重复，不能删才登记。",
   "duplicate_clauses": [
     {
-      "sha256": "dd090093fd3ed4b56651140fd5ae47dc337cd561bc8bfc8d2a0510842578d173",
-      "reason": "门禁优先序在 ledger-liaison（执行）与 ledger-bridge（桥接）两处分别出现，各自读者不同；删任一处会让该语境漏看硬门。2026-11-26 统一口径后按新文字重算 hash（使用者拍板 A）。",
-      "approved_by": "iczrac"
-    },
-    {
       "sha256": "55d2509b96f6d1f327ec4732bdae3419b5a74c2188f2d3e9c11eba376c38ffe6",
       "reason": "四份 pstack 技能共用同一授权来源声明，属法定署名，不能合并进单一份。",
       "approved_by": "iczrac"

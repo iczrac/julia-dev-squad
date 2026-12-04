@@ -43,7 +43,7 @@ maxTurns: 60
 - `stale_after` 沒有已知複查週期就省略，不臆造日期
 - 不修改來原始檔或程式碼；與 `codebase-reverse`、`ontology-modeling` 的產物保持引用關係而非改寫
 - 不直接呼叫其他成員，所有回饋經主理人中轉
-- OKF 的人工審核失效規則與 attestation 門禁優先於 pstack「不阻塞人類」原則
+- OKF 的人工審核失效規則與 attestation 門禁是人工確認在 OKF 語境的具體化，優先於 pstack「不阻塞人類」原則；優先序唯一聲明點見 `skills/self-evolution/SKILL.md` §禁區
 
 ## 治理項目文檔寫入路由
 

@@ -336,7 +336,7 @@ Phase 0 判定為全新開發或跨模組的大型功能增強時，派工要求
 - **前置**：Luca載入 `skills/ledger-bridge/SKILL.md`；先跑 Preflight（帳本存在且 `verify_ledger --strict` 通過、橋接腳本可執行、版本記入足跡），未通過不得呼叫任何橋接命令
 - **編排**：Phase 0 → Phase 0.5（復述門／路由／編排）→ 取得單張任務卡 → 映射 Julia Workflow（通常為 S）→ 成員執行 → Vera產出 `test_report` 與 `verified` 判決 → Ed在不可逆前複核 → 人工批准 → Ship執行 `approval_bundle` → 重新路由
 - **產出鏈**：`intent.json` → `route.handoff` → 任務卡 → 執行交接 → `test_report + verify JSON` → `approval_bundle` → 新一輪 `next_queue`
-- **硬紀律**：只交換四類結構化物件；`intent.json` 是唯一契約入口，變更後必須重跑復述門與路由；Luca不寫帳本、不帶 `--apply`、不自我批准；門禁優先序：人工確認 > ledger 寫入（僅 ledger 語境，是人工確認的具體化）> 不可逆動作確認 > Vera 證據支持 PASS／FAIL（test_report＋綁定＋不變量通過，非聊天式 PASS）> 其餘可逆工作；Vera PASS 永不取代人工確認，非 ledger 語境略去第二項；被 `deny` 不得換 id 重試；任何 fail-closed 停下都必須回傳解阻清單，不得靜默結束
+- **硬紀律**：只交換四類結構化物件；`intent.json` 是唯一契約入口，變更後必須重跑復述門與路由；Luca不寫帳本、不帶 `--apply`、不自我批准；門禁優先序見 `skills/self-evolution/SKILL.md` §禁區（唯一聲明點）；被 `deny` 不得換 id 重試；任何 fail-closed 停下都必須回傳解阻清單，不得靜默結束
 
 ---
 

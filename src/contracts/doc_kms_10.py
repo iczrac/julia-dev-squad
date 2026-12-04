@@ -8,7 +8,7 @@ from pathlib import Path
 
 DOC = Path('agents/knowledge-curator.md')
 REQUIRED_ANCHORS = ['# 知識管理師 - Knox', '## 核心能力', '## 工作流程']
-MIN_CHARS = 843
+MIN_CHARS = 865
 
 
 def contract_check(root: Path) -> None:

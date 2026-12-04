@@ -8,7 +8,7 @@ from pathlib import Path
 
 DOC = Path('skills/pstack-principles/SKILL.md')
 REQUIRED_ANCHORS = ['# pstack 工程原則（濃縮版）', '## 何時用', '## 使用紀律']
-MIN_CHARS = 1098
+MIN_CHARS = 1113
 
 
 def contract_check(root: Path) -> None:
