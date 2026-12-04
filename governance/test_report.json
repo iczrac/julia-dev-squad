@@ -1,6 +1,6 @@
 {
   "schema": "ledger-test-report/1",
-  "generated_at": "2026-12-04 12:58 HKT",
+  "generated_at": "2026-12-04 13:44 HKT",
   "test_dir": "tests",
   "command": "unittest load from tests",
   "load_errors": [],
@@ -13,442 +13,442 @@
   },
   "cases": [
     {
-      "id": "_lld_test_contract_wiring_59865.ContractWiringTest.test_consistent_fixture_passes",
+      "id": "_lld_test_contract_wiring_7737.ContractWiringTest.test_consistent_fixture_passes",
       "file": "tests/test_contract_wiring.py",
       "status": "pass",
-      "seconds": 0.000148
+      "seconds": 0.000157
     },
     {
-      "id": "_lld_test_contract_wiring_59865.ContractWiringTest.test_import_without_method_fails",
+      "id": "_lld_test_contract_wiring_7737.ContractWiringTest.test_import_without_method_fails",
       "file": "tests/test_contract_wiring.py",
       "status": "pass",
       "seconds": 3.3e-05
     },
     {
-      "id": "_lld_test_contract_wiring_59865.ContractWiringTest.test_method_without_call_fails",
+      "id": "_lld_test_contract_wiring_7737.ContractWiringTest.test_method_without_call_fails",
       "file": "tests/test_contract_wiring.py",
       "status": "pass",
-      "seconds": 1.7e-05
+      "seconds": 1.6e-05
     },
     {
-      "id": "_lld_test_contract_wiring_59865.ContractWiringTest.test_method_without_import_fails",
+      "id": "_lld_test_contract_wiring_7737.ContractWiringTest.test_method_without_import_fails",
       "file": "tests/test_contract_wiring.py",
       "status": "pass",
-      "seconds": 1.2e-05
+      "seconds": 1.1e-05
     },
     {
-      "id": "_lld_test_contract_wiring_59865.ContractWiringTest.test_real_suite_is_consistent",
+      "id": "_lld_test_contract_wiring_7737.ContractWiringTest.test_real_suite_is_consistent",
       "file": "tests/test_contract_wiring.py",
       "status": "pass",
-      "seconds": 0.000147
+      "seconds": 0.00107
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_agentfriendlycli_01",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_agentfriendlycli_01",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000209
+      "seconds": 0.000883
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_arch_05",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_arch_05",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 5.3e-05
+      "seconds": 0.000823
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_codebasereverse_02",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_codebasereverse_02",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000161
+      "seconds": 0.000931
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_consultinghtmlppt_03",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_consultinghtmlppt_03",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000129
+      "seconds": 0.000856
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_decisiongates_04",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_decisiongates_04",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000208
+      "seconds": 0.000877
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_deepdiffreview_05",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_deepdiffreview_05",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000188
+      "seconds": 0.000932
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_dist",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_dist",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.009571
+      "seconds": 0.151476
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_dsg_09",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_dsg_09",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 5.6e-05
+      "seconds": 0.000824
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_eng_06",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_eng_06",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 5.4e-05
+      "seconds": 0.000834
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_gov_01",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_gov_01",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 9.2e-05
+      "seconds": 0.000786
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_gov_02",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_gov_02",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 4.4e-05
+      "seconds": 0.000806
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_gov_03",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_gov_03",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 5e-05
+      "seconds": 0.000778
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_kms_10",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_kms_10",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 4.1e-05
+      "seconds": 0.000791
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_ledgerbridge_06",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_ledgerbridge_06",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000236
+      "seconds": 0.000824
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_llmknowledgebase_07",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_llmknowledgebase_07",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000173
+      "seconds": 0.000794
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_okfconsume_08",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_okfconsume_08",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000126
+      "seconds": 0.000765
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_okfformat_09",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_okfformat_09",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000142
+      "seconds": 0.000846
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_okfgenerate_10",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_okfgenerate_10",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000158
+      "seconds": 0.000799
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_ontologydrivendev_11",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_ontologydrivendev_11",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.00015
+      "seconds": 0.000996
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_ontologymodeling_12",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_ontologymodeling_12",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000142
+      "seconds": 0.000905
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_pstackparallelreview_13",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_pstackparallelreview_13",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000251
+      "seconds": 0.002784
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_pstackplaybooks_14",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_pstackplaybooks_14",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.00024
+      "seconds": 0.002463
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_pstackprinciples_15",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_pstackprinciples_15",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000131
+      "seconds": 0.00249
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_pstackverification_16",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_pstackverification_16",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000263
+      "seconds": 0.002478
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_qa_07",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_qa_07",
       "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 4.7e-05
+      "seconds": 0.000927
     },
     {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_rel_11",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_rel_11",
       "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 4.9e-05
-    },
-    {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_req_04",
-      "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 5.2e-05
-    },
-    {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_rev_08",
-      "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 4.2e-05
-    },
-    {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_selfevolution_17",
-      "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 0.000167
-    },
-    {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_structuredorchestration_18",
-      "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 0.000147
-    },
-    {
-      "id": "_lld_test_doc_contracts_20747.DocContractTest.test_doc_visualmodel_19",
-      "file": "tests/test_doc_contracts.py",
-      "status": "pass",
-      "seconds": 0.000153
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_allowlist_suppresses_both",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.002418
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_anchor_echo_with_prefix_hits",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.001482
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_anchor_pointer_is_exempt",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.002037
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_bad_allowlist_fails_closed",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.00096
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_docs_and_readme_are_scanned",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.001405
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_duplicate_clause_hits",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.001144
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_real_repo_baseline",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.016346
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_stale_ref_hits",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 0.001047
-    },
-    {
-      "id": "_lld_test_knox_scan_38665.KnoxScanTest.test_unified_gate_wires_all_checks",
-      "file": "tests/test_knox_scan.py",
-      "status": "pass",
-      "seconds": 5.3e-05
-    },
-    {
-      "id": "_lld_test_role_executable_56243.RoleExecutableTest.test_ghost_tool_hits",
-      "file": "tests/test_role_executable.py",
-      "status": "pass",
-      "seconds": 5.1e-05
-    },
-    {
-      "id": "_lld_test_role_executable_56243.RoleExecutableTest.test_human_exceptions_have_reasons",
-      "file": "tests/test_role_executable.py",
-      "status": "pass",
-      "seconds": 7e-06
-    },
-    {
-      "id": "_lld_test_role_executable_56243.RoleExecutableTest.test_missing_role_hits",
-      "file": "tests/test_role_executable.py",
-      "status": "pass",
-      "seconds": 3.2e-05
-    },
-    {
-      "id": "_lld_test_role_executable_56243.RoleExecutableTest.test_real_workflow_passes",
-      "file": "tests/test_role_executable.py",
-      "status": "pass",
-      "seconds": 0.000183
-    },
-    {
-      "id": "_lld_test_role_executable_56243.RoleExecutableTest.test_undeclared_human_role_hits",
-      "file": "tests/test_role_executable.py",
-      "status": "pass",
-      "seconds": 3.1e-05
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_doc_templates_and_dist_are_excluded",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.001626
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_json_shape",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.000683
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_missing_trigger_fails",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.000757
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_no_trigger_fails",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.000703
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_placeholder_fails",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.000793
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_real_repo_baseline",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 0.161829
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_unified_gate_wires_shortcut_audit",
-      "file": "tests/test_shortcut_audit.py",
-      "status": "pass",
-      "seconds": 8.8e-05
-    },
-    {
-      "id": "_lld_test_shortcut_audit_40414.ShortcutAuditTest.test_valid_marker_passes",
-      "file": "tests/test_shortcut_audit.py",
       "status": "pass",
       "seconds": 0.000869
     },
     {
-      "id": "_lld_test_spec_compliance_22163.CompatAnchorTest.test_ledger_min_version",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_req_04",
+      "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.492724
+      "seconds": 0.000839
     },
     {
-      "id": "_lld_test_spec_compliance_22163.OntologyContractTest.test_eleven_actors_declared",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_rev_08",
+      "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000176
+      "seconds": 0.000829
     },
     {
-      "id": "_lld_test_spec_compliance_22163.OntologyContractTest.test_hermes_is_null_candidate",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_selfevolution_17",
+      "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 6.5e-05
+      "seconds": 0.000834
     },
     {
-      "id": "_lld_test_spec_compliance_22163.OntologyContractTest.test_platform_paths_resolve",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_structuredorchestration_18",
+      "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.000305
+      "seconds": 0.000878
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_all_criteria_applicable",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_doc_contracts_37722.DocContractTest.test_doc_visualmodel_19",
+      "file": "tests/test_doc_contracts.py",
       "status": "pass",
-      "seconds": 0.529909
+      "seconds": 0.0009
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_exit_code_zero",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_allowlist_suppresses_both",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.523729
+      "seconds": 0.017934
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_forbidden_terms_zero",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_anchor_echo_with_prefix_hits",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.5315
+      "seconds": 0.015461
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_generated_no_drift",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_anchor_pointer_is_exempt",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.543411
+      "seconds": 0.01593
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_links_resolve",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_bad_allowlist_fails_closed",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.524145
+      "seconds": 0.006831
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_ontology_integrity",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_docs_and_readme_are_scanned",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.522473
+      "seconds": 0.012276
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_release_tag_exists",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_duplicate_clause_hits",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.511335
+      "seconds": 0.011174
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_required_files_present",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_real_repo_baseline",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.494132
+      "seconds": 0.144218
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_toolchain_available",
-      "file": "tests/test_spec_compliance.py",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_stale_ref_hits",
+      "file": "tests/test_knox_scan.py",
       "status": "pass",
-      "seconds": 0.500706
+      "seconds": 0.007962
     },
     {
-      "id": "_lld_test_spec_compliance_22163.SpecComplianceTest.test_version_consistent",
+      "id": "_lld_test_knox_scan_14829.KnoxScanTest.test_unified_gate_wires_all_checks",
+      "file": "tests/test_knox_scan.py",
+      "status": "pass",
+      "seconds": 0.000898
+    },
+    {
+      "id": "_lld_test_role_executable_52121.RoleExecutableTest.test_ghost_tool_hits",
+      "file": "tests/test_role_executable.py",
+      "status": "pass",
+      "seconds": 7.4e-05
+    },
+    {
+      "id": "_lld_test_role_executable_52121.RoleExecutableTest.test_human_exceptions_have_reasons",
+      "file": "tests/test_role_executable.py",
+      "status": "pass",
+      "seconds": 8e-06
+    },
+    {
+      "id": "_lld_test_role_executable_52121.RoleExecutableTest.test_missing_role_hits",
+      "file": "tests/test_role_executable.py",
+      "status": "pass",
+      "seconds": 3.4e-05
+    },
+    {
+      "id": "_lld_test_role_executable_52121.RoleExecutableTest.test_real_workflow_passes",
+      "file": "tests/test_role_executable.py",
+      "status": "pass",
+      "seconds": 0.000994
+    },
+    {
+      "id": "_lld_test_role_executable_52121.RoleExecutableTest.test_undeclared_human_role_hits",
+      "file": "tests/test_role_executable.py",
+      "status": "pass",
+      "seconds": 3.7e-05
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_doc_templates_and_dist_are_excluded",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.008399
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_json_shape",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.003023
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_missing_trigger_fails",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.005685
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_no_trigger_fails",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.005592
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_placeholder_fails",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.005558
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_real_repo_baseline",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.257387
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_unified_gate_wires_shortcut_audit",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.000875
+    },
+    {
+      "id": "_lld_test_shortcut_audit_10928.ShortcutAuditTest.test_valid_marker_passes",
+      "file": "tests/test_shortcut_audit.py",
+      "status": "pass",
+      "seconds": 0.005722
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.CompatAnchorTest.test_ledger_min_version",
       "file": "tests/test_spec_compliance.py",
       "status": "pass",
-      "seconds": 0.499859
+      "seconds": 1.319376
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.OntologyContractTest.test_eleven_actors_declared",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 0.001062
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.OntologyContractTest.test_hermes_is_null_candidate",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 0.000911
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.OntologyContractTest.test_platform_paths_resolve",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 0.00119
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_all_criteria_applicable",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.913325
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_exit_code_zero",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.884401
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_forbidden_terms_zero",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.902573
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_generated_no_drift",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.925092
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_links_resolve",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.970215
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_ontology_integrity",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.921734
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_release_tag_exists",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.890937
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_required_files_present",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.898323
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_toolchain_available",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.907105
+    },
+    {
+      "id": "_lld_test_spec_compliance_23379.SpecComplianceTest.test_version_consistent",
+      "file": "tests/test_spec_compliance.py",
+      "status": "pass",
+      "seconds": 1.910077
     }
   ],
   "overall": "pass",
   "raw_tail": [
     "----------------------------------------------------------------------",
-    "Ran 72 tests in 5.884s",
+    "Ran 72 tests in 21.158s",
     "",
     "OK"
   ],

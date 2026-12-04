@@ -5,14 +5,14 @@
 - cap_name: Structured Orchestration
 - source_report: governance/test_report.json
 - source_digest: 1d47a8a9036ed5e4
-- source_sha256: e62f057c07ae983a04568f3bf9f84ef5f35ab4b7ee18c6469fa955af847d8a2f
-- report_generated_at: 2026-12-04 12:58 HKT
-- generated_at: 2026-12-04T12:58:00+08:00
+- source_sha256: e606e4340c53452c4ebc090fcaf6e625b80f5b300dfe21d4d9e745169f7fd43e
+- report_generated_at: 2026-12-04 13:44 HKT
+- generated_at: 2026-12-04T13:44:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_20747.DocContractTest.test_doc_structuredorchestration_18"]
+- cases: ["_lld_test_doc_contracts_37722.DocContractTest.test_doc_structuredorchestration_18"]
 
 ## 覆盖明细
 
