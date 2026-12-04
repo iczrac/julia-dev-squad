@@ -4,15 +4,15 @@
 - cap_code: JULIA.TEAM.ENG.06
 - cap_name: Mark（工程师）
 - source_report: governance/test_report.json
-- source_digest: 2b3c6bffceb8af09
-- source_sha256: 25e573f7939be512a1ef527d0db3c088c4bafdb7e3b5ac320c513db83eb2be6d
-- report_generated_at: 2026-12-03 00:48 HKT
-- generated_at: 2026-12-03T00:48:00+08:00
+- source_digest: 1d47a8a9036ed5e4
+- source_sha256: e62f057c07ae983a04568f3bf9f84ef5f35ab4b7ee18c6469fa955af847d8a2f
+- report_generated_at: 2026-12-04 12:58 HKT
+- generated_at: 2026-12-04T12:58:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_32175.DocContractTest.test_doc_eng_06"]
+- cases: ["_lld_test_doc_contracts_20747.DocContractTest.test_doc_eng_06"]
 
 ## 覆盖明细
 

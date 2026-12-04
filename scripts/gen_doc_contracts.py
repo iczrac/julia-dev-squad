@@ -10,6 +10,14 @@
 - SKILL.md：标题、必备章节锚点（取该文档实际 ## 标题的前 3 个）、长度下限
 - agents/*.md：标题存在、长度下限、角色名出现在文档中（来自 hints）
 - build_dist.py（代码资产）：已有符号绑定，无需契约模块——保留原生绑定，不重复造
+
+证据性质声明（2026-12-04 B2）：文档契约断言的是「结构完整 + 关键纪律文本在位
++ 送达角色档引用」，属**文档一致性证据**，不是行为证据。它证明「原则写在文档里、
+送达到成员档」，不证明「某条原则改变了工程选择」。行为层由机械判据承担
+（如 shortcut_audit.py），不得把本契约的 verified 冒充行为验证。
+registry cap 可选字段：
+- critical_rules：必须逐字出现在文档中的纪律句（防止仅改标题锚点蒙混）
+- agent_echoes：必须引用该 Skill Path 的成员档（防止纪律只写进 Skill 送不到人）
 """
 
 from __future__ import annotations
@@ -27,6 +35,9 @@ HEADER = '''"""生成物（由 scripts/gen_doc_contracts.py 派生，勿手改�
 
 可执行契约：真实读取对应能力文档并断言结构完整性。
 绑定路径：tests/test_doc_contracts.py import 本模块 → 符号命中 → impl 集合 → verified。
+
+证据性质：本契约是文档一致性证据（结构 + 关键纪律 + 送达引用），
+不是行为证据；verified 不等于「某条原则已改变工程选择」。
 """
 
 from pathlib import Path
@@ -34,6 +45,8 @@ from pathlib import Path
 DOC = Path({doc!r})
 REQUIRED_ANCHORS = {anchors!r}
 MIN_CHARS = {min_chars}
+CRITICAL_RULES = {critical_rules!r}
+AGENT_ECHOES = {agent_echoes!r}
 
 
 def contract_check(root: Path) -> None:
@@ -43,6 +56,14 @@ def contract_check(root: Path) -> None:
     assert len(text) >= MIN_CHARS, f"契约失败：{{DOC}} 内容过短（{{len(text)}} < {{MIN_CHARS}}）"
     for anchor in REQUIRED_ANCHORS:
         assert anchor in text, f"契约失败：{{DOC}} 缺锚点 {{anchor!r}}"
+    for rule in CRITICAL_RULES:
+        assert rule in text, f"契约失败：{{DOC}} 缺关键纪律 {{rule[:60]!r}}"
+    skill_ref = DOC.parent.as_posix()
+    for agent in AGENT_ECHOES:
+        ap = root / agent
+        assert ap.is_file(), f"契约失败：纪律未送达 {{agent}}（档案缺失）"
+        assert skill_ref in ap.read_text(encoding="utf-8"), \\
+            f"契约失败：纪律未送达 {{agent}}（未引用 {{skill_ref}}）"
 '''
 
 
@@ -112,7 +133,9 @@ def build() -> tuple[list[str], list[str]]:
             (CONTRACTS / f"{name}.py").write_text(
                 HEADER.format(doc=doc_rel.replace("\\", "/"),
                               anchors=anchors,
-                              min_chars=max(200, len(doc.read_text(encoding="utf-8")) // 3)),
+                              min_chars=max(200, len(doc.read_text(encoding="utf-8")) // 3),
+                              critical_rules=cap.get("critical_rules", []),
+                              agent_echoes=cap.get("agent_echoes", [])),
                 encoding="utf-8")
             generated.append(f"src/contracts/{name}.py")
             test_lines.append(

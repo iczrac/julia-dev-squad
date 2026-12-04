@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Knox 冗余扫描：把「規矩冗餘」从角色文字变成可执行判据。
 
-只扫本仓权威文档（agents/*.md、skills/*/SKILL.md），检查两类确定性问题：
-  1. duplicate_clause：同一条实质条款（>=40 字）在多份文档中重复出现；
-  2. stale_ref：正文内联代码指向本仓不存在的 agents/skills/onto/scripts/tests 路径。
+扫描本仓权威文档（agents/*.md、skills/*/SKILL.md、README.md、docs/*.md），
+检查三类确定性问题：
+  1. duplicate_clause：同一条实质条款（>=40 字）在 ≥2 份文档中逐字重复；
+  2. anchor_echo：受保护的唯一声明点语句被复述到其他文档（允许前后加前缀／
+     后缀）——修复旧版「整行 hash 加个标题就漏检」的假绿；
+  3. stale_ref：正文内联代码指向本仓不存在的 agents/skills/onto/scripts/tests 路径。
 
-合法重复与指向外部仓的路径必须写进 knox_allowlist.json 并附理由与批准人；
-allowlist 是例外登记处，不是第二事实源。扫描只读，不修改任何文档。
+合法重复、指向外部仓的路径、以及「唯一声明点 + 指针」的合法引用必须写进
+knox_allowlist.json 并附理由与批准人；allowlist 是例外登记处，不是第二事实源。
+扫描只读，不修改任何文档。
 
 用法：
     python3 scripts/knox_scan.py --root . --json
@@ -21,11 +25,13 @@ import re
 import sys
 from pathlib import Path
 
-SCHEMA = "knox-scan/1"
-ALLOW_SCHEMA = "knox-allowlist/1"
+SCHEMA = "knox-scan/2"   # v2：新增 anchor_echo 与扩大扫描范围
+ALLOW_SCHEMA = "knox-allowlist/2"
 MIN_CLAUSE_CHARS = 40
 LEADING_RE = re.compile(r"^\s*(?:[-*+>]\s*|\d+[.)]\s*|#+\s*)*")
 REF_RE = re.compile(r"`((?:agents|skills|onto|scripts|tests)/[A-Za-z0-9_./*-]+)`")
+# 指针句：正文明确指向唯一声明点，不算复述。中英文「见／見／see／ref」皆可。
+POINTER_RE = re.compile(r"(?:見|见|see|ref|指向)\s*[`『]?\s*(?:agents|skills|docs|README)")
 
 
 def normalize(line: str) -> str:
@@ -35,19 +41,27 @@ def normalize(line: str) -> str:
 
 
 def iter_docs(root: Path) -> list[Path]:
-    return sorted(root.glob("agents/*.md")) + sorted(root.glob("skills/*/SKILL.md"))
+    docs = sorted(root.glob("agents/*.md")) + sorted(root.glob("skills/*/SKILL.md"))
+    readme = root / "README.md"
+    if readme.is_file():
+        docs.append(readme)
+    docs += sorted((root / "docs").glob("*.md"))
+    return docs
 
 
 def load_allowlist(root: Path) -> dict:
     path = root / "knox_allowlist.json"
     if not path.is_file():
-        return {"schema": ALLOW_SCHEMA, "duplicate_clauses": [], "stale_refs": []}
+        return {"schema": ALLOW_SCHEMA, "duplicate_clauses": [],
+                "anchor_echoes": [], "stale_refs": [], "anchors": []}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
         raise ValueError(f"allowlist 不可读：{exc}") from exc
-    if data.get("schema") != ALLOW_SCHEMA:
+    if data.get("schema") not in (ALLOW_SCHEMA, "knox-allowlist/1"):
         raise ValueError(f"allowlist schema 必须为 {ALLOW_SCHEMA}")
+    data.setdefault("anchor_echoes", [])
+    data.setdefault("anchors", [])
     return data
 
 
@@ -72,6 +86,39 @@ def scan_duplicates(root: Path, allow: dict) -> list[dict]:
     return hits
 
 
+def scan_anchor_echoes(root: Path, allow: dict) -> list[dict]:
+    """受保护语句的复述检测：加前缀／后缀也命中；指针句自动豁免。
+
+    anchors 每项形如：
+      {"phrase": "受保护的完整语句（>=40 字）", "home": "唯一声明点文件",
+       "reason": "...", "approved_by": "..."}
+    判定：phrase 出现在某文件某行，且该文件 != home，且该行不是指针句，
+    且 (home, 该文件, phrase) 未登记为 anchor_echoes 例外 → 命中。
+    """
+    approved = {(e.get("home"), e.get("file"), e.get("phrase"))
+                for e in allow.get("anchor_echoes", [])}
+    hits: list[dict] = []
+    for anchor in allow.get("anchors", []):
+        phrase = anchor.get("phrase", "")
+        home = anchor.get("home", "")
+        if len(phrase) < MIN_CLAUSE_CHARS or not home:
+            continue
+        for path in iter_docs(root):
+            rel = path.relative_to(root).as_posix()
+            if rel == home:
+                continue
+            for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                if phrase not in line:
+                    continue
+                if POINTER_RE.search(line):
+                    continue
+                if (home, rel, phrase) in approved:
+                    continue
+                hits.append({"phrase": phrase[:80], "home": home, "file": rel,
+                             "line": lineno, "text": line.strip()[:160]})
+    return hits
+
+
 def scan_stale_refs(root: Path, allow: dict) -> list[dict]:
     approved = {(e.get("file"), e.get("ref"))
                 for e in allow.get("stale_refs", [])}
@@ -93,11 +140,12 @@ def scan_stale_refs(root: Path, allow: dict) -> list[dict]:
 def run(root: Path) -> dict:
     allow = load_allowlist(root)
     dup = scan_duplicates(root, allow)
+    echo = scan_anchor_echoes(root, allow)
     stale = scan_stale_refs(root, allow)
     return {"schema": SCHEMA, "root": root.name,
             "docs_scanned": len(iter_docs(root)),
-            "duplicate_clauses": dup, "stale_refs": stale,
-            "hits": len(dup) + len(stale), "ok": not (dup or stale)}
+            "duplicate_clauses": dup, "anchor_echoes": echo, "stale_refs": stale,
+            "hits": len(dup) + len(echo) + len(stale), "ok": not (dup or echo or stale)}
 
 
 def main() -> int:
@@ -120,6 +168,8 @@ def main() -> int:
         print(f"Knox · 扫描 {report['docs_scanned']} 份文档 · 命中 {report['hits']}")
         for item in report["duplicate_clauses"]:
             print(f"  重复条款 {item['hash'][:12]} — {', '.join(item['files'])}")
+        for item in report["anchor_echoes"]:
+            print(f"  锚点复述 {item['file']}:{item['line']} — 应指向 {item['home']}")
         for item in report["stale_refs"]:
             print(f"  失效引用 {item['file']} -> {item['ref']}")
     return 0 if report["ok"] else 1

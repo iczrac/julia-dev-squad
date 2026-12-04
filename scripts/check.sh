@@ -51,6 +51,12 @@ stage_model(){
     --test-report governance/test_report.json --check || return 1
 }
 
+stage_shortcut(){
+  note '捷徑債務（shortcut 升級條件必填／no-trigger 不得留，只掃真實程式碼）'
+  python3 scripts/shortcut_audit.py --root . --json >/dev/null || return 1
+  echo '  代码标记零违规（缺升级条件／占位符／no-trigger 均 fail）'
+}
+
 stage_evidence_strength(){
   # shadow 阶段（与 ledger check.sh 同款口径）：只读诊断，只打印 [EVID-STRENGTH]，
   # **不改变退出码**。探针 exit 1 表示「有 L5 能力的证据撑不起等级」——给人看的
@@ -91,11 +97,13 @@ if [ "${1:-all}" = "--help" ]; then
   echo "用法: bash scripts/check.sh [all]"
   echo "  JULIA_LEDGER_ROOT 可覆盖 ledger-driven-dev 的路径（默认兄弟目录）"
   echo "  「证据强度（shadow）」为只读诊断：只打印 [EVID-STRENGTH]，不改变退出码。"
+  echo "  「捷径债务」为硬门禁：shortcut 标记缺升级条件／no-trigger 即 fail。"
   exit 0
 fi
 
 run '规范自查' stage_spec
 run '规矩冗余' stage_knox
+run '捷径债务' stage_shortcut
 run '单元测试' stage_tests
 run '账本不变量' stage_ledger
 run '模型可复算' stage_model
@@ -106,4 +114,4 @@ if [ "$FAILURES" -gt 0 ]; then
   printf '质量门禁失败：%d 个阶段未通过\n' "$FAILURES"
   exit 1
 fi
-printf '质量门禁全绿：规范自查 / 规矩冗余 / 单元测试 / 账本不变量 / 模型可复算（另：证据强度 shadow 诊断）\n'
+printf '质量门禁全绿：规范自查 / 规矩冗余 / 捷径债务 / 单元测试 / 账本不变量 / 模型可复算（另：证据强度 shadow 诊断）\n'

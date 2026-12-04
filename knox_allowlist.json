@@ -1,18 +1,39 @@
 {
-  "schema": "knox-allowlist/1",
-  "purpose": "Knox 扫描的例外登记处：合法重复条款与外部仓路径引用必须附理由与批准人。新增条目前先问能否删掉重复，不能删才登记。",
+  "schema": "knox-allowlist/2",
+  "purpose": "Knox 扫描的例外登记处：合法重复条款、受保护语句的指针引用、外部仓路径引用必须附理由与批准人。新增条目前先问能否删掉重复，不能删才登记。",
   "duplicate_clauses": [
     {
       "sha256": "55d2509b96f6d1f327ec4732bdae3419b5a74c2188f2d3e9c11eba376c38ffe6",
-      "reason": "四份 pstack 技能共用同一授权来源声明，属法定署名，不能合并进单一份。",
+      "reason": "四份 pstack 技能共用同一授权来源声明，属法定署名，不能合并进单一份。v2 起此句同时登记为 anchors，新的复述按 anchor_echo 判。",
       "approved_by": "iczrac"
     },
     {
-      "sha256": "8d2944d100bf312579a6cdcaf9011ba7c6a6d49e96e7c64b956d053d78a632c1",
-      "reason": "九位成员共用同一进化提案格式，属模板化纪律；改成引用会造成成员文档不可独立阅读。",
+      "sha256": "3db474fd4d779adad100a8488d6fda1b9cbd676ea033a2230fa5a57eb5a44360",
+      "reason": "十份成员档共用进化提案触发句与七段格式指针，属模板化纪律；完整格式统一指向 skills/self-evolution/SKILL.md，成员档需独立可读。B3 后按新文本重算。",
       "approved_by": "iczrac"
     }
   ],
+  "anchors": [
+    {
+      "phrase": "門禁優先序（本節為唯一聲明點，其他檔案只指向此處不復述）：人工確認 > ledger 寫入",
+      "home": "skills/self-evolution/SKILL.md",
+      "reason": "F-01 门禁优先序唯一声明点；任何其他文档复述（即使加前缀）即为新分叉，必须指向此处。",
+      "approved_by": "iczrac"
+    },
+    {
+      "phrase": "來源：cursor/plugins 的 pstack（作者 Lauren Tan，MIT）。本檔為方法論的濃縮重述，非原文複製。",
+      "home": "skills/pstack-principles/SKILL.md",
+      "reason": "四份 pstack 技能的法定授权声明同源，属 MIT 署名要求，不能合并。",
+      "approved_by": "iczrac"
+    },
+    {
+      "phrase": "發現同一教訓在自己身上重複 ≥2 次、或外部方法論需要吸收時，在回傳產出末尾附上進化提案。",
+      "home": "agents/engineer.md",
+      "reason": "十份成员档共用的进化提案触发句；完整七段格式统一指向 skills/self-evolution/SKILL.md，此句为模板化纪律。",
+      "approved_by": "iczrac"
+    }
+  ],
+  "anchor_echoes": [],
   "stale_refs": [
     {
       "file": "skills/ledger-bridge/SKILL.md",
@@ -30,6 +51,48 @@
       "file": "skills/okf-consume/SKILL.md",
       "ref": "scripts/scan.py",
       "reason": "引用原始 OKF Skill 自带的扫描脚本，非本仓文件。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "README.md",
+      "ref": "scripts/spec_check.py",
+      "reason": "指向 ledger-driven-dev 方法仓的工具，README 引用同属外部仓约定。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/evolution-log.md",
+      "ref": "docs/README.en.md",
+      "reason": "历史记录中记载的文件在 v1.10.17 已移除；历史不改写，保留当时引用作为证据。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/evolution-log.md",
+      "ref": "docs/README.zh-Hans.md",
+      "reason": "同上，历史记录不得改写。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/evolution-log.md",
+      "ref": "tests/unit/",
+      "reason": "描述目标治理项目的 L3 目录约定，非本仓路径；历史记录不改写。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/evolution-log.md",
+      "ref": "scripts/spec_check.py",
+      "reason": "指向 ledger-driven-dev 方法仓的工具，历史记录不改写。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/iteration-history.md",
+      "ref": "tests/unit/",
+      "reason": "描述目标治理项目的 L3 目录约定，非本仓路径。",
+      "approved_by": "iczrac"
+    },
+    {
+      "file": "docs/iteration-history.md",
+      "ref": "docs/concepts.md",
+      "reason": "OpenSpec 外部仓约定路径，非本仓文件。",
       "approved_by": "iczrac"
     }
   ]

@@ -179,7 +179,7 @@ Phase 0 判定為全新開發或跨模組的大型功能增強時，派工要求
 **深度差異審查（選用）**：上線前或大改 PR 需要「正確性／安全＋可維護性」雙軸時，另走 Workflow T；深度審查補充Vera的功能驗證，不取代其 `PASS`。
 
 ### Phase 5：最終報告
-若 Phase 4 為 `FAIL`，將缺陷清單轉回 `engineer` 修復後再交 `qa-engineer` 複驗（最多兩輪）；通過後由主理人彙編：任務類型、交付摘要、檔案清單、驗證結論、已知限制，回傳使用者。
+若 Phase 4 為 `FAIL`，將缺陷清單轉回 `engineer` 修復後再交 `qa-engineer` 複驗（最多兩輪）；通過後由主理人彙編：任務類型、交付摘要、檔案清單、驗證結論、已知限制，回傳使用者。彙編末尾**必須**附一行「略過了什麼／沒查什麼、需要你知道的風險」，無則寫「無」——此收尾紀律對所有交付生效（與 `skills/pstack-principles/SKILL.md` 使用紀律 #4 同源；`engineer`、`qa-engineer` 各自檔內亦有），不是可選的客套話。
 
 ### Phase 6：交付敘事（選用）
 僅在使用者要「可放映材料／方案簡報」時啟用。調度 `delivery-designer`（Della），輸入 Phase 5 的交付摘要、Vera的驗證報告與受眾／場合；Della載入 `skills/consulting-html-ppt/SKILL.md`，產出單檔 HTML deck。**Vera未給出 `PASS` 前不得開始製作**，所有技術主張須可追溯至源碼或測試證據。

@@ -523,6 +523,14 @@
           ],
           "test_records": [
             "docs/test_records/JULIA.SKILL.PSTACKPARALLELREVIEW.13_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "沒跑過的一律不寫",
+            "主理人重跑每個發現的指令"
+          ],
+          "agent_echoes": [
+            "agents/architect.md",
+            "agents/julia-dev-team-lead.md"
           ]
         },
         {
@@ -543,6 +551,14 @@
           ],
           "test_records": [
             "docs/test_records/JULIA.SKILL.PSTACKPLAYBOOKS.14_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "本團隊的門禁優先序**唯一聲明點**見 `skills/self-evolution/SKILL.md`",
+            "能用實驗決定的分歧就做原型，不要回頭問人"
+          ],
+          "agent_echoes": [
+            "agents/julia-dev-team-lead.md",
+            "agents/release-engineer.md"
           ]
         },
         {
@@ -563,6 +579,15 @@
           ],
           "test_records": [
             "docs/test_records/JULIA.SKILL.PSTACKPRINCIPLES.15_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "每次交付回覆的末尾補一行「略過了什麼／沒查什麼、需要你知道的風險」",
+            "信任边界校验、防数据丢失、安全、无障碍、用户明确要求的东西永远不在可标 shortcut 的范围内",
+            "門禁優先序見 `skills/self-evolution/SKILL.md`"
+          ],
+          "agent_echoes": [
+            "agents/engineer.md",
+            "agents/julia-dev-team-lead.md"
           ]
         },
         {
@@ -583,6 +608,13 @@
           ],
           "test_records": [
             "docs/test_records/JULIA.SKILL.PSTACKVERIFICATION.16_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "必須看過它失敗"
+          ],
+          "agent_echoes": [
+            "agents/qa-engineer.md",
+            "agents/julia-dev-team-lead.md"
           ]
         },
         {
