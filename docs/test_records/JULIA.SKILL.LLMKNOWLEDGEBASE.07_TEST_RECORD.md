@@ -5,14 +5,14 @@
 - cap_name: Llm Knowledge Base
 - source_report: governance/test_report.json
 - source_digest: a6c3d1f5e177f247
-- source_sha256: c9bb8f2ebf54c26de691d0ac736ba9a5bd58474412aadc0bbf191ef114c1d34a
-- report_generated_at: 2026-12-09 19:40 HKT
-- generated_at: 2026-12-09T19:40:00+08:00
+- source_sha256: 5f0a98e06f0ed2838248a37c211c87d0684bcefe768fbe9d61d08cb4bc69303a
+- report_generated_at: 2026-12-09 20:01 HKT
+- generated_at: 2026-12-09T20:01:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_34135.DocContractTest.test_doc_llmknowledgebase_07"]
+- cases: ["_lld_test_doc_contracts_3970.DocContractTest.test_doc_llmknowledgebase_07"]
 
 ## 覆盖明细
 

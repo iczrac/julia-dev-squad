@@ -53,11 +53,12 @@ worker 讀不到這段對話，每一份規格都必須獨立成文，依序包�
 2. 啟動後**結束這一輪對話**，由 Orca 在 worker 回報時喚醒 Julia；不得輪詢、不得寫監看腳本
 3. 讀 worker 的產出用 `worker-read`，不讀它的終端畫面、不把文字輸入它的終端
 4. 收到 `escalation` 時先 `worker-show` 查清狀況；狀態不明時如實回報，不自行重試或重派
+5. 給已完成的 worker 追加工作，用 `send --type dispatch`（成為後續任務，同樣以 `worker_done` 回報）；`--type question` 只對仍在執行中的 worker 有效，對已完成的 worker 會被拒絕
 
 ## 五、驗證與決策複核
 
 - **Vera 裁決**：`PASS` 只能來自 Vera 這個 worker 的報告，且須含實際執行的指令與輸出；治理專案一律 `verified-PASS`，並經 `run_tests.py` 產證
-- **Advait 複核**：Julia 以 `send --type question` 向 Advait 提問並等待回覆；需要擋住後續任務時用 `gate-create` 建立決策門，取得回覆或人工拍板後才 `gate-resolve`
+- **Advait 複核**：Julia 另啟動一個 Advait 的唯讀 worker，把上游交接原文與問題寫進規格，等待它的 `worker_done` 判決；需要擋住後續任務時用 `gate-create` 建立決策門，取得判決或人工拍板後才 `gate-resolve`
 - **成員結論為準**：Julia 只彙整各 worker 的報告，不改寫裁決、不軟化結論
 - **全部回報後才結案**：每個 worker 都有結果（成功、部分完成或失敗）之後，Julia 才向使用者逐項回報結果、證據與未解事項
 
@@ -65,6 +66,12 @@ worker 讀不到這段對話，每一份規格都必須獨立成文，依序包�
 
 - 合併與發布由 Ship 這個 worker 執行，且仍須人工確認；不可逆動作不因為在 Orca 裡執行而放寬
 - 不需要回報結果的移交（純交接、不追蹤後續）改用 `orca-cli` 指南的工作區建立方式，不佔用 Run
+
+## 實測紀錄（2026-12-09）
+
+已在 Orca 中試跑一次，三個任務均完成：以 `run-create` 建立 Run；以 Vera 身分啟動唯讀驗證 worker 並收到 `worker_done`；用 `send --type dispatch` 給該 worker 追加任務並收到回報；把 Vera 的報告原文寫進規格、啟動 Advait 唯讀複核 worker 並收到判決。試跑同時發現：對已完成的 worker 送 `--type question` 會被拒絕，因此本檔規定追加工作一律用 `--type dispatch`。
+
+尚未實測：新工作區隔離、worker 失敗與 `escalation` 的處理、`gate-create`／`gate-resolve`。
 
 ## 硬規則
 
