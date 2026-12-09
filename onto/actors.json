@@ -17,8 +17,8 @@
       }
     },
     {
-      "id": "actor.manny",
-      "name": "Manny",
+      "id": "actor.pmya",
+      "name": "Pmya",
       "aliases": ["Mike", "Remy"],
       "kind": "specialist",
       "file": "product-manager",
@@ -45,8 +45,8 @@
       }
     },
     {
-      "id": "actor.enzo",
-      "name": "Enzo",
+      "id": "actor.engracia",
+      "name": "Engracia",
       "aliases": ["Rick", "Mark"],
       "kind": "specialist",
       "file": "engineer",
@@ -59,9 +59,9 @@
       }
     },
     {
-      "id": "actor.kaya",
-      "name": "Kaya",
-      "aliases": ["Vera"],
+      "id": "actor.vera",
+      "name": "Vera",
+      "aliases": [],
       "kind": "specialist",
       "file": "qa-engineer",
       "platforms": {
@@ -73,8 +73,8 @@
       }
     },
     {
-      "id": "actor.river",
-      "name": "River",
+      "id": "actor.reva",
+      "name": "Reva",
       "aliases": ["Tracey"],
       "kind": "specialist",
       "file": "reverse-engineer",
@@ -115,9 +115,9 @@
       }
     },
     {
-      "id": "actor.reece",
-      "name": "Reece",
-      "aliases": ["Ship"],
+      "id": "actor.ship",
+      "name": "Ship",
+      "aliases": [],
       "kind": "specialist",
       "file": "release-engineer",
       "platforms": {
@@ -129,8 +129,8 @@
       }
     },
     {
-      "id": "actor.adam",
-      "name": "Adam",
+      "id": "actor.advait",
+      "name": "Advait",
       "aliases": ["Ed"],
       "kind": "specialist",
       "file": "decision-advisor",

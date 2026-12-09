@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/agent-friendly-cli/SKILL.md')
 REQUIRED_ANCHORS = ['# Agent 友善 CLI 設計與review（濃縮版）', '## 何時用', '## 設計清單']
-MIN_CHARS = 443
+MIN_CHARS = 445
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

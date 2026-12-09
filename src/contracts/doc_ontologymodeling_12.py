@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/ontology-modeling/SKILL.md')
 REQUIRED_ANCHORS = ['# 本體驅動建模', '## 一句話', '## 何時用／何時不用']
-MIN_CHARS = 1291
+MIN_CHARS = 1292
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

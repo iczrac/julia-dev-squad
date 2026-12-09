@@ -57,14 +57,14 @@
           ]
         },
         {
-          "name": "Adam（决策顾问/裁决）",
+          "name": "Advait（决策顾问/裁决）",
           "domain": "GOV",
           "impl": [
             "agents/decision-advisor.md",
             "src/contracts/doc_gov_02.py"
           ],
           "contract": [
-            "onto/actors.json#actor.adam"
+            "onto/actors.json#actor.advait"
           ],
           "hints": [
             "ed"
@@ -97,14 +97,14 @@
           ]
         },
         {
-          "name": "Manny（产品经理）",
+          "name": "Pmya（产品经理）",
           "domain": "REQ",
           "impl": [
             "agents/product-manager.md",
             "src/contracts/doc_req_04.py"
           ],
           "contract": [
-            "onto/actors.json#actor.manny"
+            "onto/actors.json#actor.pmya"
           ],
           "hints": [
             "remy"
@@ -137,14 +137,14 @@
           ]
         },
         {
-          "name": "Enzo（工程师）",
+          "name": "Engracia（工程师）",
           "domain": "ENG",
           "impl": [
             "agents/engineer.md",
             "src/contracts/doc_eng_06.py"
           ],
           "contract": [
-            "onto/actors.json#actor.enzo"
+            "onto/actors.json#actor.engracia"
           ],
           "hints": [
             "mark"
@@ -157,14 +157,14 @@
           ]
         },
         {
-          "name": "Kaya（QA 工程师）",
+          "name": "Vera（QA 工程师）",
           "domain": "QA",
           "impl": [
             "agents/qa-engineer.md",
             "src/contracts/doc_qa_07.py"
           ],
           "contract": [
-            "onto/actors.json#actor.kaya"
+            "onto/actors.json#actor.vera"
           ],
           "hints": [
             "vera"
@@ -177,14 +177,14 @@
           ]
         },
         {
-          "name": "River（逆向工程师）",
+          "name": "Reva（逆向工程师）",
           "domain": "REV",
           "impl": [
             "agents/reverse-engineer.md",
             "src/contracts/doc_rev_08.py"
           ],
           "contract": [
-            "onto/actors.json#actor.river"
+            "onto/actors.json#actor.reva"
           ],
           "hints": [
             "tracey"
@@ -237,14 +237,14 @@
           ]
         },
         {
-          "name": "Reece（发布工程师）",
+          "name": "Ship（发布工程师）",
           "domain": "REL",
           "impl": [
             "agents/release-engineer.md",
             "src/contracts/doc_rel_11.py"
           ],
           "contract": [
-            "onto/actors.json#actor.reece"
+            "onto/actors.json#actor.ship"
           ],
           "hints": [
             "ship"

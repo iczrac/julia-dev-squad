@@ -1,18 +1,18 @@
-# Adam（决策顾问/裁决） 测试记录
+# Advait（决策顾问/裁决） 测试记录
 
 - schema: ledger-test-record/1
 - cap_code: JULIA.TEAM.GOV.02
-- cap_name: Adam（决策顾问/裁决）
+- cap_name: Advait（决策顾问/裁决）
 - source_report: governance/test_report.json
-- source_digest: f969afb4f0035586
-- source_sha256: 1caa302aa5140b4a481948d56b1c7978d02cadabd4cf447ce1bb14250b448f0d
-- report_generated_at: 2026-12-09 18:14 HKT
-- generated_at: 2026-12-09T18:14:00+08:00
+- source_digest: 337e30fb75b9da54
+- source_sha256: 0013dff5897c9579cb862820dcc423a4ee61246070dc10fb0f9cea9ed4bc8e50
+- report_generated_at: 2026-12-09 18:27 HKT
+- generated_at: 2026-12-09T18:27:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_9690.DocContractTest.test_doc_gov_02"]
+- cases: ["_lld_test_doc_contracts_8339.DocContractTest.test_doc_gov_02"]
 
 ## 覆盖明细
 

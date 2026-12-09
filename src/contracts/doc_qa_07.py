@@ -10,8 +10,8 @@
 from pathlib import Path
 
 DOC = Path('agents/qa-engineer.md')
-REQUIRED_ANCHORS = ['# 品質保證工程師 - Kaya', '## 核心能力', '## 工作流程']
-MIN_CHARS = 1371
+REQUIRED_ANCHORS = ['# 品質保證工程師 - Vera', '## 核心能力', '## 工作流程']
+MIN_CHARS = 1373
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

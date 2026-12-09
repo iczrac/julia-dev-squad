@@ -143,7 +143,7 @@ cp commands/julia.md ~/.claude/commands/
 
 - **完整團隊形態**：主 agent 按 `agents/julia-dev-team-lead.md` 統籌，11 個成員以 subagent 形式 spawn（`.claude/agents/`）
 - 成員間不互相直連，所有資訊經主理人中轉；SendMessage 語義已改寫為「結果回傳」
-- 門禁、Kaya 測試門、Adam 複核、操作人模式與門外漢護欄全部保留
+- 門禁、Vera 測試門、Advait 複核、操作人模式與門外漢護欄全部保留
 - 來源與授權見 `skills/*/ATTRIBUTION.md` 與上層 repo 的 `LICENSE`、`README.md`（致謝節）""")
 
 
@@ -163,7 +163,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 2. **不可逆動作門禁**：合併、刪除、發布、改帳本，一律停下徵詢操作人；人工確認 > 測試門 > 其餘可逆工作
 3. **PASS 語義**：非治理專案說 `PASS`；治理專案五條件全過才說 `verified-PASS`，禁止混用
 4. **測試取證**：品質結論必須來自實際執行的測試與命令輸出，禁止編造
-5. **成員名一律英文**：Julia／Manny／Archie／Enzo／Kaya／River／Della／Knox／Reece／Adam／Liam
+5. **成員名一律英文**：Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Liam
 6. **不自我修改本協議**：進化只能以提案形式留給操作人拍板後由人執行
 
 ## Solo 執行協議（角色內切）
@@ -171,26 +171,26 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 1. **Phase 0**：辨析任務類型（全新開發／功能增強／缺陷修復／重構／審查／遷移／整合／數據 AI／逆向／簡報／知識管理／嚴謹工程／發布）與專案型態；確認**操作人模式**（見下節）
 2. **逐階段戴帽**：對照下表確定階段序列；進入每個階段前**先讀對應 `roles/<member>.md` 的核心能力與注意事項**，以該角色的規範產出該階段文件／程式碼
 3. **角色標註**：每段產出末尾標註 `[由 <Name> 角色產出]`，讓操作人知道現在是誰在說話
-4. **自我複核帽（Adam）**：重大決策、卡兩次、完成前——以 `roles/decision-advisor.md` 的判決格式（Verdict / Why / Recommendations / Risks / Answers / Confidence）自我複核一次再交付
-5. **品質帽（Kaya）**：交付前實際跑測試／驗證命令，貼真實輸出；失敗就回到對應階段修，不帶病交付
+4. **自我複核帽（Advait）**：重大決策、卡兩次、完成前——以 `roles/decision-advisor.md` 的判決格式（Verdict / Why / Recommendations / Risks / Answers / Confidence）自我複核一次再交付
+5. **品質帽（Vera）**：交付前實際跑測試／驗證命令，貼真實輸出；失敗就回到對應階段修，不帶病交付
 6. **彙編**：按操作人模式輸出（見下節），白話摘要／門禁徵詢／技術附錄分層
 
 ### 常見階段序列
 
 | 任務類型 | 階段序列（角色） |
 |----------|------------------|
-| 全新開發 | Manny（PRD）→ Archie（設計）→ Enzo（實作）→ Kaya（測試）→ 彙編 |
-| 功能增強 | Manny（增量需求）→ Archie（影響分析）→ Enzo → Kaya（新功能＋回歸） |
-| 缺陷修復 | Archie（根因）→ Enzo（修復）→ Kaya（重現驗證＋回歸） |
-| 重構優化 | Archie（現況＋優化設計）→ Enzo → Kaya（效能對比＋回歸） |
-| 測試補齊 | Manny（驗收標準）→ Kaya（測試設計執行） |
-| 源碼逆向 | River（B0–B9 全量基線）→ Kaya（覆蓋對帳）→ 彙編 |
+| 全新開發 | Pmya（PRD）→ Archie（設計）→ Engracia（實作）→ Vera（測試）→ 彙編 |
+| 功能增強 | Pmya（增量需求）→ Archie（影響分析）→ Engracia → Vera（新功能＋回歸） |
+| 缺陷修復 | Archie（根因）→ Engracia（修復）→ Vera（重現驗證＋回歸） |
+| 重構優化 | Archie（現況＋優化設計）→ Engracia → Vera（效能對比＋回歸） |
+| 測試補齊 | Pmya（驗收標準）→ Vera（測試設計執行） |
+| 源碼逆向 | Reva（B0–B9 全量基線）→ Vera（覆蓋對帳）→ 彙編 |
 | 帳本對接 | Liam 帽（Preflight → 復述門 → 路由 → 執行 → `run_tests.py` 產證 → 批准包） |
-| 內部體檢 | 機械自查（ledger `spec_check.py` 九判據）→ Kaya 帽（抽驗日誌與 dist）→ Knox 帽（`scripts/knox_scan.py` 掃規矩冗餘）→ Adam 帽（裁決必修/豁免/緩議）→ 進化提案 |
+| 內部體檢 | 機械自查（ledger `spec_check.py` 九判據）→ Vera 帽（抽驗日誌與 dist）→ Knox 帽（`scripts/knox_scan.py` 掃規矩冗餘）→ Advait 帽（裁決必修/豁免/緩議）→ 進化提案 |
 
 內部體檢紀律（solo 形態同團隊形態）：觸發＝操作人要求／minor 版本累計 +5／大版本發布前；體檢本身不改檔案，修復一律走進化提案（自我複核帽裁決，人拍板後執行）；豁免項登記理由後不重複報告。
 
-規劃期第一性原理門（全新開發與大型功能增強適用）：Manny 帽階段對每條需求標註「硬約束／慣例」歸類（慣例必附依據）；Archie 帽階段設計文件必含「基本事實表」（3–5 條各註來源）。
+規劃期第一性原理門（全新開發與大型功能增強適用）：Pmya 帽階段對每條需求標註「硬約束／慣例」歸類（慣例必附依據）；Archie 帽階段設計文件必含「基本事實表」（3–5 條各註來源）。
 
 ## 帳本對接帽（Liam）
 
@@ -233,7 +233,7 @@ cp -r AGENTS.md roles skills /path/to/your-project/
 
 ## 形態說明
 
-- **Solo 形態**：單代理按 `AGENTS.md` 的角色內切協議，依序戴上 Manny／Archie／Enzo／Kaya／Adam 等帽子走完整交付鏈
+- **Solo 形態**：單代理按 `AGENTS.md` 的角色內切協議，依序戴上 Pmya／Archie／Engracia／Vera／Advait 等帽子走完整交付鏈
 - 門禁、測試取證、操作人模式、第一性原理門、進化提案全部保留
 - 來源與授權見 `skills/*/ATTRIBUTION.md` 與上層 repo 的 `LICENSE`、`README.md`（致謝節）"""
 
@@ -274,12 +274,12 @@ alwaysApply: true
 2. 不可逆動作（合併／刪除／發布）先徵詢；人工確認 > 測試門 > 其餘可逆工作
 3. 品質結論必須來自實際執行的測試輸出；非治理專案 `PASS`，治理專案 `verified-PASS`，不混用
 4. 進入階段前先讀對應 `roles/<member>.md`；每段產出標註 `[由 <Name> 角色產出]`
-5. 重大決策與交付前戴 **Adam 帽**自我複核（Verdict / Why / Risks / Confidence）；交付前戴 **Kaya 帽**實跑測試
-6. 成員名一律英文（Julia／Manny／Archie／Enzo／Kaya／River／Della／Knox／Reece／Adam／Liam）；不自我修改本規則
+5. 重大決策與交付前戴 **Advait 帽**自我複核（Verdict / Why / Risks / Confidence）；交付前戴 **Vera 帽**實跑測試
+6. 成員名一律英文（Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Liam）；不自我修改本規則
 
 ## 常見序列
 
-全新開發：Manny → Archie → Enzo → Kaya；缺陷修復：Archie（根因）→ Enzo → Kaya；重構：Archie → Enzo → Kaya；測試補齊：Manny → Kaya。
+全新開發：Pmya → Archie → Engracia → Vera；缺陷修復：Archie（根因）→ Engracia → Vera；重構：Archie → Engracia → Vera；測試補齊：Pmya → Vera。
 
 ## 操作人模式
 

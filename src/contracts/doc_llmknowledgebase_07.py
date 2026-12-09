@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/llm-knowledge-base/SKILL.md')
 REQUIRED_ANCHORS = ['# llm-knowledge-base — 知識萃取與來源約束問答', '## 何時使用', '## 核心方法']
-MIN_CHARS = 452
+MIN_CHARS = 455
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

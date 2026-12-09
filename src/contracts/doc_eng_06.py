@@ -10,8 +10,8 @@
 from pathlib import Path
 
 DOC = Path('agents/engineer.md')
-REQUIRED_ANCHORS = ['# 工程師 - Enzo', '## 核心能力', '## 工作流程']
-MIN_CHARS = 1285
+REQUIRED_ANCHORS = ['# 工程師 - Engracia', '## 核心能力', '## 工作流程']
+MIN_CHARS = 1290
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

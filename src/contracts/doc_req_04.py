@@ -10,8 +10,8 @@
 from pathlib import Path
 
 DOC = Path('agents/product-manager.md')
-REQUIRED_ANCHORS = ['# 產品經理 - Manny', '## 核心能力', '## 工作流程']
-MIN_CHARS = 862
+REQUIRED_ANCHORS = ['# 產品經理 - Pmya', '## 核心能力', '## 工作流程']
+MIN_CHARS = 859
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

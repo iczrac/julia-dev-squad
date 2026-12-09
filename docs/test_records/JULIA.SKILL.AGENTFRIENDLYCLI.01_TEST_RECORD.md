@@ -4,15 +4,15 @@
 - cap_code: JULIA.SKILL.AGENTFRIENDLYCLI.01
 - cap_name: Agent Friendly Cli
 - source_report: governance/test_report.json
-- source_digest: f969afb4f0035586
-- source_sha256: 1caa302aa5140b4a481948d56b1c7978d02cadabd4cf447ce1bb14250b448f0d
-- report_generated_at: 2026-12-09 18:14 HKT
-- generated_at: 2026-12-09T18:14:00+08:00
+- source_digest: 337e30fb75b9da54
+- source_sha256: 0013dff5897c9579cb862820dcc423a4ee61246070dc10fb0f9cea9ed4bc8e50
+- report_generated_at: 2026-12-09 18:27 HKT
+- generated_at: 2026-12-09T18:27:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_9690.DocContractTest.test_doc_agentfriendlycli_01"]
+- cases: ["_lld_test_doc_contracts_8339.DocContractTest.test_doc_agentfriendlycli_01"]
 
 ## 覆盖明细
 

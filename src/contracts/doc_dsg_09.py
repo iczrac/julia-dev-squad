@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('agents/delivery-designer.md')
 REQUIRED_ANCHORS = ['# 交付設計師 - Della', '## 核心能力', '## 工作流程']
-MIN_CHARS = 633
+MIN_CHARS = 634
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

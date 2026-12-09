@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/pstack-playbooks/SKILL.md')
 REQUIRED_ANCHORS = ['# pstack 嚴謹工程 Playbook（濃縮版）', '## 何時用', '## 自治與門禁優先序（本團隊改寫）']
-MIN_CHARS = 1092
+MIN_CHARS = 1091
 CRITICAL_RULES = ['本團隊的門禁優先序**唯一聲明點**見 `skills/self-evolution/SKILL.md`', '能用實驗決定的分歧就做原型，不要回頭問人']
 AGENT_ECHOES = ['agents/julia-dev-team-lead.md', 'agents/release-engineer.md']
 

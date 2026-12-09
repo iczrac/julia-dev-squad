@@ -1,6 +1,6 @@
 {
   "name": "julia-dev",
-  "version": "1.10.27",
+  "version": "1.10.28",
   "description": "A full-spectrum software development team with rigorous engineering playbooks, structured orchestration, deep diff review, decision gates, source reverse engineering, delivery decks, trustable OKF knowledge bundles, a ledger bridge with preflight, footprint discipline and verified releases.",
   "author": {
     "name": "WorkBuddy User",
@@ -100,8 +100,8 @@
     {
       "id": "product-manager",
       "displayName": {
-        "en": "Manny",
-        "zh": "曼尼"
+        "en": "Pmya",
+        "zh": "普米婭"
       },
       "profession": {
         "en": "Product Manager",
@@ -126,8 +126,8 @@
     {
       "id": "engineer",
       "displayName": {
-        "en": "Enzo",
-        "zh": "恩佐"
+        "en": "Engracia",
+        "zh": "恩格拉西婭"
       },
       "profession": {
         "en": "Engineer",
@@ -139,8 +139,8 @@
     {
       "id": "qa-engineer",
       "displayName": {
-        "en": "Kaya",
-        "zh": "卡雅"
+        "en": "Vera",
+        "zh": "維拉"
       },
       "profession": {
         "en": "QA Engineer",
@@ -152,8 +152,8 @@
     {
       "id": "reverse-engineer",
       "displayName": {
-        "en": "River",
-        "zh": "里弗"
+        "en": "Reva",
+        "zh": "瑞娃"
       },
       "profession": {
         "en": "Reverse Engineer",
@@ -191,8 +191,8 @@
     {
       "id": "release-engineer",
       "displayName": {
-        "en": "Reece",
-        "zh": "里斯"
+        "en": "Ship",
+        "zh": "席普"
       },
       "profession": {
         "en": "Release Engineer",
@@ -204,8 +204,8 @@
     {
       "id": "decision-advisor",
       "displayName": {
-        "en": "Adam",
-        "zh": "亞當"
+        "en": "Advait",
+        "zh": "阿德威特"
       },
       "profession": {
         "en": "Decision Advisor",
