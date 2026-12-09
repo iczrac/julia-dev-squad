@@ -1,3 +1,8 @@
+---
+name: pstack-verification
+description: "How to prove that it works: runtime evidence, the seven benchmark questions, project-local verification skills, formal verification and pinning repeated errors into structure. Led by Vera in Phase 4 and whenever completion is claimed."
+---
+
 # pstack 可驗證性方法（濃縮版）
 
 > 來源：`cursor/plugins` 的 `pstack`（作者 Lauren Tan，MIT）。本檔為方法論的濃縮重述，非原文複製。原始專案：https://github.com/cursor/plugins/tree/main/pstack 。完整授權見同目錄 `ATTRIBUTION.md`。

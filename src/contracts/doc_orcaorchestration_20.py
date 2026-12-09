@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/orca-orchestration/SKILL.md')
 REQUIRED_ANCHORS = ['# Orca 工作者編排（Julia × Orca）', '## 何時用', '## 一、角色映射']
-MIN_CHARS = 1056
+MIN_CHARS = 1158
 CRITICAL_RULES = ['只有 Julia 建立 Run 與派任務；worker 之間不互相通信', '每份規格必須自包含；worker 讀不到協調者的對話', '沒有實際執行證據的驗證不得算通過；實作者自評不得取代 Vera 的裁決']
 AGENT_ECHOES = ['agents/julia-dev-team-lead.md']
 

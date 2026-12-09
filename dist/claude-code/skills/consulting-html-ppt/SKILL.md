@@ -1,3 +1,8 @@
+---
+name: consulting-html-ppt
+description: "Turn verified deliverables into consulting-style single-file HTML presentation decks with four-form page decisions and source-traceable claims. Used by Della in Workflow N."
+---
+
 # consulting-html-ppt — 諮詢級交付簡報
 
 > 方法論來源：`sharptoolbox/consulting-html-ppt`（原 repo 未宣告開源授權）。本檔為**方法論要點的獨立重述**，未複製其模板庫、圖標、成品或規範全文。原始連結：https://github.com/sharptoolbox/consulting-html-ppt 。說明見同目錄 `ATTRIBUTION.md`。

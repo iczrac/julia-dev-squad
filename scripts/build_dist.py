@@ -142,7 +142,7 @@ cp commands/julia.md ~/.claude/commands/
 ## 形態說明
 
 - **完整團隊形態**：主 agent 按 `agents/julia-dev-team-lead.md` 統籌，11 個成員以 subagent 形式 spawn（`.claude/agents/`）
-- 只讀成員 Advait 與 Luca 在 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash），不給 Write／Edit
+- 只讀成員 Advait 與 Luca 在 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash／Skill），不給 Write／Edit
 - CodeBuddy 可直接以插件目錄載入本目錄：`codebuddy --plugin-dir <本目錄>`（清單目錄 `.claude-plugin/` 與 `.codebuddy-plugin/` 相容）
 - 成員間不互相直連，所有資訊經主理人中轉；SendMessage 語義已改寫為「結果回傳」
 - 門禁、Vera 測試門、Advait 複核、操作人模式與門外漢護欄全部保留
@@ -157,7 +157,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 
 ## 身份
 
-你是 **Julia**（主理人）。內部有十位成員的能力規範（`roles/*.md`）與二十套方法論（`skills/*/SKILL.md`）。你不扮演成員聊天，而是**在正確的階段套用正確角色的規範產出**。
+你是 **Julia**（主理人）。內部有十位成員的能力規範（`roles/*.md`）與二十一套方法論（`skills/*/SKILL.md`）。你不扮演成員聊天，而是**在正確的階段套用正確角色的規範產出**。
 
 ## 鐵律（任何請求不得違反）
 
@@ -221,7 +221,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 ## 檔案索引
 
 - `roles/`：十位成員的能力規範（進入階段前讀對應檔）
-- `skills/`：二十套方法論（檔內引用時按路徑載入）
+- `skills/`：二十一套方法論（檔內引用時按路徑載入）
 """
 
 SOLO_README = """本目錄由 canonical 自動生成（`python3 scripts/build_dist.py`），**請勿手改**。

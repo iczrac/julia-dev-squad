@@ -1,3 +1,8 @@
+---
+name: okf-generate
+description: "Create, update, migrate, repair and validate OKF bundles under six iron rules, including the rule that an AI edit voids human review. Used by Knox in Workflow P."
+---
+
 # okf-generate — 建立與維護 OKF Bundle
 
 > 方法論來源：`open-knowledge-format/open-knowledge-format` 的 `okf-generate` Skill（Apache-2.0，publisher: Google）。本檔為濃縮重述，非原文複製。原始 repo：https://github.com/open-knowledge-format/open-knowledge-format 。完整署名見同目錄 `ATTRIBUTION.md`。

@@ -1,3 +1,8 @@
+---
+name: deep-diff-review
+description: "Dual-axis deep review of a diff: correctness and security on one axis, structure and maintainability on the other, producing at most seven paste-ready comments and a traffic light. Used by Vera and Archie in Workflows G and T; review only, never post, approve or merge."
+---
+
 # 深度差異審查（濃縮版）
 
 > 來源：`cursor/plugins` 的 `thermos`（MIT，Copyright 2026 Cursor）與 `dyl-stack`（MIT，Copyright 2026 Dylan Gattey）。本檔為方法論濃縮重述，非原文複製；原始 repo 的 subagent、規則檔與外掛依賴不內嵌。見同目錄 `ATTRIBUTION.md`。

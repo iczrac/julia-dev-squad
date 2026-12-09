@@ -11,9 +11,9 @@ from pathlib import Path
 
 DOC = Path('skills/ledger-bridge/SKILL.md')
 REQUIRED_ANCHORS = ['# 帳本橋接：julia-dev 對接 ledger-driven-dev（濃縮版）', '## 何時用', '## 三條硬邊界']
-MIN_CHARS = 3377
-CRITICAL_RULES = []
-AGENT_ECHOES = []
+MIN_CHARS = 3466
+CRITICAL_RULES = ['Luca只讀、只翻譯、只準備；不寫帳本、不開 PR、不合併、不批准。']
+AGENT_ECHOES = ['agents/ledger-liaison.md']
 
 
 def contract_check(root: Path) -> None:

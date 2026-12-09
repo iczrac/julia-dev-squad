@@ -2,7 +2,7 @@
   "ledger_version": "1.0",
   "title": "Julia Dev Squad（执行层专家团） 决策与能力账本",
   "purpose": "单一事实源：决策、裁决、待办及能力索引的唯一写入点。",
-  "last_updated": "2026-12-09 20:01 HKT",
+  "last_updated": "2026-12-09 20:26 HKT",
   "owner": "待定",
   "provenance": {
     "mode": "adopt",
@@ -5507,6 +5507,646 @@
         },
         "trigger": "derive",
         "note": "证据 / 等级 / 文档索引变化，由生成器自动侦测。"
+      },
+      {
+        "seq": 9,
+        "ts": "2026-12-09 20:26 HKT",
+        "type": "change",
+        "fingerprint_before": "f3392ab49531c7fa",
+        "fingerprint_after": "d041318da91606f4",
+        "changes": {
+          "level_transitions": [],
+          "added": [
+            "JULIA.SKILL.INTERFACEDESIGN.21"
+          ],
+          "removed": [],
+          "completion_delta": [],
+          "evidence_changes": []
+        },
+        "state_digest": {
+          "JULIA.TEAM.GOV.01": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/julia-dev-team-lead.md",
+              "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md",
+              "src/contracts/doc_gov_01.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/julia-dev-team-lead.md",
+              "docs/test_records/JULIA.INFRA.DIST.01_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.AGENTFRIENDLYCLI.01_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.CODEBASEREVERSE.02_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.CONSULTINGHTMLPPT.03_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.DECISIONGATES.04_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md",
+              "src/contracts/doc_gov_01.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": [
+              "D-001",
+              "D-002"
+            ]
+          },
+          "JULIA.TEAM.GOV.02": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/decision-advisor.md",
+              "docs/test_records/JULIA.TEAM.GOV.02_TEST_RECORD.md",
+              "src/contracts/doc_gov_02.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/decision-advisor.md",
+              "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.GOV.02_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.GOV.03_TEST_RECORD.md",
+              "src/contracts/doc_gov_02.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": [
+              "D-001",
+              "D-002"
+            ]
+          },
+          "JULIA.TEAM.GOV.03": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/ledger-liaison.md",
+              "docs/test_records/JULIA.TEAM.GOV.03_TEST_RECORD.md",
+              "src/contracts/doc_gov_03.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/ledger-liaison.md",
+              "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.GOV.02_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.GOV.03_TEST_RECORD.md",
+              "src/contracts/doc_gov_03.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": [
+              "D-001",
+              "D-002"
+            ]
+          },
+          "JULIA.TEAM.REQ.04": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/product-manager.md",
+              "docs/test_records/JULIA.TEAM.REQ.04_TEST_RECORD.md",
+              "src/contracts/doc_req_04.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/product-manager.md",
+              "docs/test_records/JULIA.TEAM.REQ.04_TEST_RECORD.md",
+              "src/contracts/doc_req_04.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.ARCH.05": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/architect.md",
+              "docs/test_records/JULIA.TEAM.ARCH.05_TEST_RECORD.md",
+              "src/contracts/doc_arch_05.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/architect.md",
+              "docs/test_records/JULIA.TEAM.ARCH.05_TEST_RECORD.md",
+              "src/contracts/doc_arch_05.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.ENG.06": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/engineer.md",
+              "docs/test_records/JULIA.TEAM.ENG.06_TEST_RECORD.md",
+              "src/contracts/doc_eng_06.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/engineer.md",
+              "docs/test_records/JULIA.TEAM.ENG.06_TEST_RECORD.md",
+              "src/contracts/doc_eng_06.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.QA.07": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/qa-engineer.md",
+              "docs/test_records/JULIA.TEAM.QA.07_TEST_RECORD.md",
+              "src/contracts/doc_qa_07.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/qa-engineer.md",
+              "docs/test_records/JULIA.TEAM.QA.07_TEST_RECORD.md",
+              "src/contracts/doc_qa_07.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.REV.08": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/reverse-engineer.md",
+              "docs/test_records/JULIA.TEAM.REV.08_TEST_RECORD.md",
+              "src/contracts/doc_rev_08.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/reverse-engineer.md",
+              "docs/test_records/JULIA.SKILL.CODEBASEREVERSE.02_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.PSTACKPARALLELREVIEW.13_TEST_RECORD.md",
+              "docs/test_records/JULIA.TEAM.REV.08_TEST_RECORD.md",
+              "src/contracts/doc_rev_08.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.DSG.09": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/delivery-designer.md",
+              "docs/test_records/JULIA.TEAM.DSG.09_TEST_RECORD.md",
+              "src/contracts/doc_dsg_09.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/delivery-designer.md",
+              "docs/test_records/JULIA.TEAM.DSG.09_TEST_RECORD.md",
+              "src/contracts/doc_dsg_09.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.KMS.10": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/knowledge-curator.md",
+              "docs/test_records/JULIA.TEAM.KMS.10_TEST_RECORD.md",
+              "src/contracts/doc_kms_10.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/knowledge-curator.md",
+              "docs/test_records/JULIA.TEAM.KMS.10_TEST_RECORD.md",
+              "src/contracts/doc_kms_10.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.TEAM.REL.11": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "agents/release-engineer.md",
+              "docs/test_records/JULIA.TEAM.REL.11_TEST_RECORD.md",
+              "src/contracts/doc_rel_11.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "agents/release-engineer.md",
+              "docs/test_records/JULIA.TEAM.REL.11_TEST_RECORD.md",
+              "src/contracts/doc_rel_11.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.AGENTFRIENDLYCLI.01": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.AGENTFRIENDLYCLI.01_TEST_RECORD.md",
+              "skills/agent-friendly-cli/SKILL.md",
+              "src/contracts/doc_agentfriendlycli_01.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.AGENTFRIENDLYCLI.01_TEST_RECORD.md",
+              "skills/agent-friendly-cli/SKILL.md",
+              "src/contracts/doc_agentfriendlycli_01.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.CODEBASEREVERSE.02": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.CODEBASEREVERSE.02_TEST_RECORD.md",
+              "skills/codebase-reverse/SKILL.md",
+              "src/contracts/doc_codebasereverse_02.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.CODEBASEREVERSE.02_TEST_RECORD.md",
+              "skills/codebase-reverse/SKILL.md",
+              "src/contracts/doc_codebasereverse_02.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.CONSULTINGHTMLPPT.03": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.CONSULTINGHTMLPPT.03_TEST_RECORD.md",
+              "skills/consulting-html-ppt/SKILL.md",
+              "src/contracts/doc_consultinghtmlppt_03.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.CONSULTINGHTMLPPT.03_TEST_RECORD.md",
+              "skills/consulting-html-ppt/SKILL.md",
+              "src/contracts/doc_consultinghtmlppt_03.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.DECISIONGATES.04": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.DECISIONGATES.04_TEST_RECORD.md",
+              "skills/decision-gates/SKILL.md",
+              "src/contracts/doc_decisiongates_04.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.DECISIONGATES.04_TEST_RECORD.md",
+              "skills/decision-gates/SKILL.md",
+              "src/contracts/doc_decisiongates_04.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.DEEPDIFFREVIEW.05": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md",
+              "skills/deep-diff-review/SKILL.md",
+              "src/contracts/doc_deepdiffreview_05.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md",
+              "skills/deep-diff-review/SKILL.md",
+              "src/contracts/doc_deepdiffreview_05.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.LEDGERBRIDGE.06": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
+              "skills/ledger-bridge/SKILL.md",
+              "src/contracts/doc_ledgerbridge_06.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
+              "skills/ledger-bridge/SKILL.md",
+              "src/contracts/doc_ledgerbridge_06.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.LLMKNOWLEDGEBASE.07": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD.md",
+              "skills/llm-knowledge-base/SKILL.md",
+              "src/contracts/doc_llmknowledgebase_07.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD.md",
+              "skills/llm-knowledge-base/SKILL.md",
+              "src/contracts/doc_llmknowledgebase_07.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.OKFCONSUME.08": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.OKFCONSUME.08_TEST_RECORD.md",
+              "skills/okf-consume/SKILL.md",
+              "src/contracts/doc_okfconsume_08.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.OKFCONSUME.08_TEST_RECORD.md",
+              "skills/okf-consume/SKILL.md",
+              "src/contracts/doc_okfconsume_08.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.OKFFORMAT.09": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.OKFFORMAT.09_TEST_RECORD.md",
+              "skills/okf-format/SKILL.md",
+              "src/contracts/doc_okfformat_09.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.OKFFORMAT.09_TEST_RECORD.md",
+              "skills/okf-format/SKILL.md",
+              "src/contracts/doc_okfformat_09.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.OKFGENERATE.10": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.OKFGENERATE.10_TEST_RECORD.md",
+              "skills/okf-generate/SKILL.md",
+              "src/contracts/doc_okfgenerate_10.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.OKFGENERATE.10_TEST_RECORD.md",
+              "skills/okf-generate/SKILL.md",
+              "src/contracts/doc_okfgenerate_10.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.ONTOLOGYDRIVENDEV.11": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.ONTOLOGYDRIVENDEV.11_TEST_RECORD.md",
+              "skills/ontology-driven-dev/SKILL.md",
+              "src/contracts/doc_ontologydrivendev_11.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.ONTOLOGYDRIVENDEV.11_TEST_RECORD.md",
+              "skills/ontology-driven-dev/SKILL.md",
+              "src/contracts/doc_ontologydrivendev_11.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.ONTOLOGYMODELING.12": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.ONTOLOGYMODELING.12_TEST_RECORD.md",
+              "skills/ontology-modeling/SKILL.md",
+              "src/contracts/doc_ontologymodeling_12.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.ONTOLOGYMODELING.12_TEST_RECORD.md",
+              "skills/ontology-modeling/SKILL.md",
+              "src/contracts/doc_ontologymodeling_12.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.PSTACKPARALLELREVIEW.13": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.PSTACKPARALLELREVIEW.13_TEST_RECORD.md",
+              "skills/pstack-parallel-review/SKILL.md",
+              "src/contracts/doc_pstackparallelreview_13.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.PSTACKPARALLELREVIEW.13_TEST_RECORD.md",
+              "skills/pstack-parallel-review/SKILL.md",
+              "src/contracts/doc_pstackparallelreview_13.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.PSTACKPLAYBOOKS.14": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.PSTACKPLAYBOOKS.14_TEST_RECORD.md",
+              "skills/pstack-playbooks/SKILL.md",
+              "src/contracts/doc_pstackplaybooks_14.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.PSTACKPLAYBOOKS.14_TEST_RECORD.md",
+              "skills/pstack-playbooks/SKILL.md",
+              "src/contracts/doc_pstackplaybooks_14.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.PSTACKPRINCIPLES.15": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.PSTACKPRINCIPLES.15_TEST_RECORD.md",
+              "skills/pstack-principles/SKILL.md",
+              "src/contracts/doc_pstackprinciples_15.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.PSTACKPRINCIPLES.15_TEST_RECORD.md",
+              "skills/pstack-principles/SKILL.md",
+              "src/contracts/doc_pstackprinciples_15.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.PSTACKVERIFICATION.16": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.PSTACKVERIFICATION.16_TEST_RECORD.md",
+              "skills/pstack-verification/SKILL.md",
+              "src/contracts/doc_pstackverification_16.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.PSTACKVERIFICATION.16_TEST_RECORD.md",
+              "skills/pstack-verification/SKILL.md",
+              "src/contracts/doc_pstackverification_16.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.SELFEVOLUTION.17": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.SELFEVOLUTION.17_TEST_RECORD.md",
+              "skills/self-evolution/SKILL.md",
+              "src/contracts/doc_selfevolution_17.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.SELFEVOLUTION.17_TEST_RECORD.md",
+              "skills/self-evolution/SKILL.md",
+              "src/contracts/doc_selfevolution_17.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.STRUCTUREDORCHESTRATION.18": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.STRUCTUREDORCHESTRATION.18_TEST_RECORD.md",
+              "skills/structured-orchestration/SKILL.md",
+              "src/contracts/doc_structuredorchestration_18.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.STRUCTUREDORCHESTRATION.18_TEST_RECORD.md",
+              "skills/structured-orchestration/SKILL.md",
+              "src/contracts/doc_structuredorchestration_18.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.VISUALMODEL.19": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.VISUALMODEL.19_TEST_RECORD.md",
+              "skills/visual-model/SKILL.md",
+              "src/contracts/doc_visualmodel_19.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.VISUALMODEL.19_TEST_RECORD.md",
+              "skills/visual-model/SKILL.md",
+              "src/contracts/doc_visualmodel_19.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.ORCAORCHESTRATION.20": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.ORCAORCHESTRATION.20_TEST_RECORD.md",
+              "skills/orca-orchestration/SKILL.md",
+              "src/contracts/doc_orcaorchestration_20.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.ORCAORCHESTRATION.20_TEST_RECORD.md",
+              "skills/orca-orchestration/SKILL.md",
+              "src/contracts/doc_orcaorchestration_20.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.SKILL.INTERFACEDESIGN.21": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+              "skills/interface-design/SKILL.md",
+              "src/contracts/doc_interfacedesign_21.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+              "skills/interface-design/SKILL.md",
+              "src/contracts/doc_interfacedesign_21.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
+          "JULIA.INFRA.DIST.01": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.INFRA.DIST.01_TEST_RECORD.md",
+              "scripts/build_dist.py",
+              "src/contracts/doc_dist.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.INFRA.DIST.01_TEST_RECORD.md",
+              "scripts/build_dist.py",
+              "src/contracts/doc_dist.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": [
+              "D-002"
+            ]
+          }
+        },
+        "trigger": "derive",
+        "note": "证据 / 等级 / 文档索引变化，由生成器自动侦测。"
       }
     ]
   },
@@ -5532,7 +6172,100 @@
       ]
     },
     "items": [],
-    "candidates": []
+    "candidates": [
+      {
+        "id": "LC-853B59",
+        "kind": "stagnation",
+        "reason": "停滞信号：31 个能力点在连续 3 个事件（#7、#8、#9）中完成度未变；当前等级 L4、完成度 80%（31/31）；缺失证据层级：L5 governance（治理门禁）。受影响能力点（31）：JULIA.INFRA.DIST.01、JULIA.SKILL.AGENTFRIENDLYCLI.01、JULIA.SKILL.CODEBASEREVERSE.02、JULIA.SKILL.CONSULTINGHTMLPPT.03、JULIA.SKILL.DECISIONGATES.04、JULIA.SKILL.DEEPDIFFREVIEW.05、JULIA.SKILL.LEDGERBRIDGE.06、JULIA.SKILL.LLMKNOWLEDGEBASE.07、JULIA.SKILL.OKFCONSUME.08、JULIA.SKILL.OKFFORMAT.09、JULIA.SKILL.OKFGENERATE.10、JULIA.SKILL.ONTOLOGYDRIVENDEV.11、JULIA.SKILL.ONTOLOGYMODELING.12、JULIA.SKILL.PSTACKPARALLELREVIEW.13、JULIA.SKILL.PSTACKPLAYBOOKS.14、JULIA.SKILL.PSTACKPRINCIPLES.15、JULIA.SKILL.PSTACKVERIFICATION.16、JULIA.SKILL.SELFEVOLUTION.17、JULIA.SKILL.STRUCTUREDORCHESTRATION.18、JULIA.SKILL.VISUALMODEL.19、JULIA.TEAM.ARCH.05、JULIA.TEAM.DSG.09、JULIA.TEAM.ENG.06、JULIA.TEAM.GOV.01、JULIA.TEAM.GOV.02、JULIA.TEAM.GOV.03、JULIA.TEAM.KMS.10、JULIA.TEAM.QA.07、JULIA.TEAM.REL.11、JULIA.TEAM.REQ.04、JULIA.TEAM.REV.08。",
+        "source_events": [
+          7,
+          8,
+          9
+        ],
+        "suggested_scope": {
+          "capabilities": [
+            "JULIA.INFRA.DIST.01",
+            "JULIA.SKILL.AGENTFRIENDLYCLI.01",
+            "JULIA.SKILL.CODEBASEREVERSE.02",
+            "JULIA.SKILL.CONSULTINGHTMLPPT.03",
+            "JULIA.SKILL.DECISIONGATES.04",
+            "JULIA.SKILL.DEEPDIFFREVIEW.05",
+            "JULIA.SKILL.LEDGERBRIDGE.06",
+            "JULIA.SKILL.LLMKNOWLEDGEBASE.07",
+            "JULIA.SKILL.OKFCONSUME.08",
+            "JULIA.SKILL.OKFFORMAT.09",
+            "JULIA.SKILL.OKFGENERATE.10",
+            "JULIA.SKILL.ONTOLOGYDRIVENDEV.11",
+            "JULIA.SKILL.ONTOLOGYMODELING.12",
+            "JULIA.SKILL.PSTACKPARALLELREVIEW.13",
+            "JULIA.SKILL.PSTACKPLAYBOOKS.14",
+            "JULIA.SKILL.PSTACKPRINCIPLES.15",
+            "JULIA.SKILL.PSTACKVERIFICATION.16",
+            "JULIA.SKILL.SELFEVOLUTION.17",
+            "JULIA.SKILL.STRUCTUREDORCHESTRATION.18",
+            "JULIA.SKILL.VISUALMODEL.19",
+            "JULIA.TEAM.ARCH.05",
+            "JULIA.TEAM.DSG.09",
+            "JULIA.TEAM.ENG.06",
+            "JULIA.TEAM.GOV.01",
+            "JULIA.TEAM.GOV.02",
+            "JULIA.TEAM.GOV.03",
+            "JULIA.TEAM.KMS.10",
+            "JULIA.TEAM.QA.07",
+            "JULIA.TEAM.REL.11",
+            "JULIA.TEAM.REQ.04",
+            "JULIA.TEAM.REV.08"
+          ]
+        },
+        "status": "open",
+        "origin": "derive",
+        "affected_capabilities": [
+          "JULIA.INFRA.DIST.01",
+          "JULIA.SKILL.AGENTFRIENDLYCLI.01",
+          "JULIA.SKILL.CODEBASEREVERSE.02",
+          "JULIA.SKILL.CONSULTINGHTMLPPT.03",
+          "JULIA.SKILL.DECISIONGATES.04",
+          "JULIA.SKILL.DEEPDIFFREVIEW.05",
+          "JULIA.SKILL.LEDGERBRIDGE.06",
+          "JULIA.SKILL.LLMKNOWLEDGEBASE.07",
+          "JULIA.SKILL.OKFCONSUME.08",
+          "JULIA.SKILL.OKFFORMAT.09",
+          "JULIA.SKILL.OKFGENERATE.10",
+          "JULIA.SKILL.ONTOLOGYDRIVENDEV.11",
+          "JULIA.SKILL.ONTOLOGYMODELING.12",
+          "JULIA.SKILL.PSTACKPARALLELREVIEW.13",
+          "JULIA.SKILL.PSTACKPLAYBOOKS.14",
+          "JULIA.SKILL.PSTACKPRINCIPLES.15",
+          "JULIA.SKILL.PSTACKVERIFICATION.16",
+          "JULIA.SKILL.SELFEVOLUTION.17",
+          "JULIA.SKILL.STRUCTUREDORCHESTRATION.18",
+          "JULIA.SKILL.VISUALMODEL.19",
+          "JULIA.TEAM.ARCH.05",
+          "JULIA.TEAM.DSG.09",
+          "JULIA.TEAM.ENG.06",
+          "JULIA.TEAM.GOV.01",
+          "JULIA.TEAM.GOV.02",
+          "JULIA.TEAM.GOV.03",
+          "JULIA.TEAM.KMS.10",
+          "JULIA.TEAM.QA.07",
+          "JULIA.TEAM.REL.11",
+          "JULIA.TEAM.REQ.04",
+          "JULIA.TEAM.REV.08"
+        ],
+        "next_action": "把这 31 个能力点从当前等级推到 L5（L5 governance（治理门禁）；判定规则：有治理门禁 + 运行台账/看板）。① 确认 governance/ 目录存在，且 governance/registry.json 的 project.governance_gate=true。② 重算：`python3 governance/build_capability_model.py --root . --registry governance/registry.json --ledger governance/DECISION_LEDGER.json --test-report governance/test_report.json --strict-evidence`（无实测报告时去掉 --test-report，但 tier 只会是 declared）；③ 复验：`python3 governance/verify_ledger.py --root . --strict`（确认等级跃迁且无新增不变量失败）。",
+        "root_cause": {
+          "signature": "stagnation:governance:L5",
+          "missing_evidence": "governance",
+          "current_level": 4,
+          "target_level": 5,
+          "event_window": [
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    ]
   },
   "module_map": {
     "modules": [],
@@ -5552,7 +6285,7 @@
   },
   "capability_model": {
     "version": "1.0",
-    "generated_at": "2026-12-09 20:01 HKT",
+    "generated_at": "2026-12-09 20:26 HKT",
     "generator": "templates/build_capability_model.py",
     "purpose": "统一能力编码 + 可复算完成度 + 嵌套组件树 + 文档索引，供规划与编码代理消费。",
     "coding_spec": {
@@ -5678,7 +6411,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -5719,13 +6452,13 @@
                       "kind": "doc"
                     },
                     {
-                      "path": "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
-                      "title": "JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD",
+                      "path": "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                      "title": "JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD",
                       "kind": "doc"
                     },
                     {
-                      "path": "docs/test_records/JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD.md",
-                      "title": "JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD",
+                      "path": "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
+                      "title": "JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD",
                       "kind": "doc"
                     }
                   ],
@@ -5811,7 +6544,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -5919,7 +6652,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6027,7 +6760,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6114,7 +6847,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6201,7 +6934,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6288,7 +7021,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6375,7 +7108,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6477,7 +7210,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6564,7 +7297,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6651,7 +7384,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6816,7 +7549,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6903,7 +7636,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -6990,7 +7723,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7077,7 +7810,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7164,7 +7897,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7251,7 +7984,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7338,7 +8071,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7425,7 +8158,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7512,7 +8245,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7599,7 +8332,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7686,7 +8419,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7773,7 +8506,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7860,7 +8593,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -7947,7 +8680,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8034,7 +8767,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8121,7 +8854,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8208,7 +8941,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8295,7 +9028,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8382,7 +9115,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8469,7 +9202,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -8525,6 +9258,93 @@
                     "sections": []
                   }
                 }
+              },
+              {
+                "code": "JULIA.SKILL.INTERFACEDESIGN.21",
+                "name": "Interface Design",
+                "domain": "INTERFACEDESIGN",
+                "level": 4,
+                "level_code": "L4",
+                "completion": 0.8,
+                "evidence": {
+                  "impl": [
+                    "skills/interface-design/SKILL.md",
+                    "src/contracts/doc_interfacedesign_21.py"
+                  ],
+                  "contract": [
+                    "src/contracts/doc_interfacedesign_21.py"
+                  ],
+                  "unit_test": [
+                    "tests/test_doc_contracts.py"
+                  ],
+                  "test_record": [
+                    "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md"
+                  ],
+                  "governance": []
+                },
+                "evidence_tier": "verified",
+                "tier_detail": {
+                  "basis": "test_report_pass",
+                  "binding_status": "bound",
+                  "matched_tests": [
+                    "test_doc_contracts.py"
+                  ],
+                  "report_at": "2026-12-09 20:26 HKT",
+                  "report_label": "unit"
+                },
+                "binding_status": "bound",
+                "next_level": 5,
+                "next_action": "有治理门禁 + 运行台账/看板",
+                "status": "active",
+                "doc_index": {
+                  "plans": [],
+                  "related_docs": [
+                    {
+                      "path": "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                      "title": "JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD",
+                      "kind": "doc"
+                    }
+                  ],
+                  "module_docs": [],
+                  "contracts": [
+                    {
+                      "path": "src/contracts/doc_interfacedesign_21.py",
+                      "title": "doc_interfacedesign_21.py",
+                      "kind": "contract"
+                    }
+                  ],
+                  "impl": [
+                    {
+                      "path": "skills/interface-design/SKILL.md",
+                      "title": "SKILL.md",
+                      "kind": "impl"
+                    },
+                    {
+                      "path": "src/contracts/doc_interfacedesign_21.py",
+                      "title": "doc_interfacedesign_21.py",
+                      "kind": "impl"
+                    }
+                  ],
+                  "unit_tests": [
+                    {
+                      "path": "tests/test_doc_contracts.py",
+                      "title": "test_doc_contracts.py",
+                      "kind": "unit_test"
+                    }
+                  ],
+                  "test_records": [
+                    {
+                      "path": "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                      "title": "JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                      "kind": "test_record"
+                    }
+                  ],
+                  "decisions": [],
+                  "control_center": {
+                    "page": "",
+                    "sections": []
+                  }
+                }
               }
             ],
             "component_tree": [
@@ -8532,7 +9352,7 @@
                 "name": "skills",
                 "path": "skills",
                 "type": "dir",
-                "count": 20,
+                "count": 21,
                 "children": [
                   {
                     "name": "agent-friendly-cli",
@@ -8620,6 +9440,24 @@
                       {
                         "name": "SKILL.md",
                         "path": "skills/deep-diff-review/SKILL.md",
+                        "type": "file"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "interface-design",
+                    "path": "skills/interface-design",
+                    "type": "dir",
+                    "count": 2,
+                    "children": [
+                      {
+                        "name": "ATTRIBUTION.md",
+                        "path": "skills/interface-design/ATTRIBUTION.md",
+                        "type": "file"
+                      },
+                      {
+                        "name": "SKILL.md",
+                        "path": "skills/interface-design/SKILL.md",
                         "type": "file"
                       }
                     ]
@@ -8939,7 +9777,7 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-09 20:01 HKT",
+                  "report_at": "2026-12-09 20:26 HKT",
                   "report_label": "unit"
                 },
                 "binding_status": "bound",
@@ -9093,13 +9931,13 @@
     "summary": {
       "projects": 1,
       "modules": 3,
-      "capabilities": 32,
+      "capabilities": 33,
       "level_distribution": {
-        "L4": 32
+        "L4": 33
       },
       "overall_completion": 0.8,
       "evidence_tier_distribution": {
-        "verified": 32
+        "verified": 33
       },
       "verified_coverage": 1.0,
       "health_dimensions": {
@@ -10078,20 +10916,34 @@
           ],
           "current_level": 4,
           "current_tier": "verified"
+        },
+        "JULIA.SKILL.INTERFACEDESIGN.21": {
+          "series": [
+            {
+              "seq": 9,
+              "ts": "2026-12-09 20:26 HKT",
+              "level": 4,
+              "level_code": "L4",
+              "completion": 0.8,
+              "tier": "verified"
+            }
+          ],
+          "current_level": 4,
+          "current_tier": "verified"
         }
       },
       "change_summary": {
         "level_transitions": [],
         "added": [
-          "JULIA.SKILL.ORCAORCHESTRATION.20"
+          "JULIA.SKILL.INTERFACEDESIGN.21"
         ],
         "removed": [],
         "completion_delta": [],
         "evidence_changes": [],
-        "event_seq": 8,
-        "ts": "2026-12-09 19:39 HKT",
-        "from_fingerprint": "261d3ffc7b86ba16",
-        "to_fingerprint": "f3392ab49531c7fa"
+        "event_seq": 9,
+        "ts": "2026-12-09 20:26 HKT",
+        "from_fingerprint": "f3392ab49531c7fa",
+        "to_fingerprint": "d041318da91606f4"
       },
       "health": {
         "dimensions": {
@@ -10121,7 +10973,7 @@
             "status": "ok",
             "weight": 0.2,
             "effective_weight": 0.2,
-            "detail": "32/32"
+            "detail": "33/33"
           },
           "work_health": {
             "score": 100.0,
@@ -10250,6 +11102,17 @@
           "change_count": 1,
           "codes": [
             "JULIA.SKILL.ORCAORCHESTRATION.20"
+          ]
+        },
+        {
+          "seq": 9,
+          "ts": "2026-12-09 20:26 HKT",
+          "type": "change",
+          "note": "证据 / 等级 / 文档索引变化，由生成器自动侦测。",
+          "fingerprint": "d041318da91606f4",
+          "change_count": 1,
+          "codes": [
+            "JULIA.SKILL.INTERFACEDESIGN.21"
           ]
         }
       ],
@@ -12360,6 +13223,68 @@
               }
             ]
           },
+          "JULIA.SKILL.INTERFACEDESIGN.21": {
+            "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21",
+            "kind": "capability",
+            "code": "JULIA.SKILL.INTERFACEDESIGN.21",
+            "label": "Interface Design",
+            "status": {
+              "level": 4,
+              "tier": "verified",
+              "completion": 0.8
+            },
+            "children": [
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/ev:contracts:src/contracts/doc_interfacedesign_21.py",
+                "kind": "evidence",
+                "label": "doc_interfacedesign_21.py",
+                "category": "contracts",
+                "path": "src/contracts/doc_interfacedesign_21.py",
+                "children": []
+              },
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/ev:impl:skills/interface-design/SKILL.md",
+                "kind": "evidence",
+                "label": "SKILL.md",
+                "category": "impl",
+                "path": "skills/interface-design/SKILL.md",
+                "children": []
+              },
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/ev:impl:src/contracts/doc_interfacedesign_21.py",
+                "kind": "evidence",
+                "label": "doc_interfacedesign_21.py",
+                "category": "impl",
+                "path": "src/contracts/doc_interfacedesign_21.py",
+                "children": []
+              },
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/ev:unit_tests:tests/test_doc_contracts.py",
+                "kind": "evidence",
+                "label": "test_doc_contracts.py",
+                "category": "unit_tests",
+                "path": "tests/test_doc_contracts.py",
+                "children": []
+              },
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/ev:test_records:docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                "kind": "evidence",
+                "label": "JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                "category": "test_records",
+                "path": "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+                "children": []
+              },
+              {
+                "id": "cap:JULIA.SKILL.INTERFACEDESIGN.21/state",
+                "kind": "state",
+                "label": "L4 · verified · 0.8",
+                "level": 4,
+                "tier": "verified",
+                "completion": 0.8,
+                "children": []
+              }
+            ]
+          },
           "JULIA.INFRA.DIST.01": {
             "id": "cap:JULIA.INFRA.DIST.01",
             "kind": "capability",
@@ -12680,6 +13605,41 @@
         "rank": 6
       },
       {
+        "code": "JULIA.SKILL.INTERFACEDESIGN.21",
+        "name": "Interface Design",
+        "project": "JULIA",
+        "module": "JULIA.SKILL",
+        "domain": "INTERFACEDESIGN",
+        "level": "L4",
+        "completion": 0.8,
+        "target_level": "L5",
+        "action": "有治理门禁 + 运行台账/看板",
+        "evidence_tier": "verified",
+        "needs_runtime_verification": false,
+        "missing_evidence": [],
+        "docs": {
+          "plans": [],
+          "module_docs": [],
+          "contracts": [
+            "src/contracts/doc_interfacedesign_21.py"
+          ],
+          "impl": [
+            "skills/interface-design/SKILL.md",
+            "src/contracts/doc_interfacedesign_21.py"
+          ],
+          "unit_tests": [
+            "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md"
+          ]
+        },
+        "decisions": [],
+        "health_impact": 0.0,
+        "lessons": [],
+        "rank": 7
+      },
+      {
         "code": "JULIA.SKILL.LEDGERBRIDGE.06",
         "name": "Ledger Bridge",
         "project": "JULIA",
@@ -12712,7 +13672,7 @@
         "decisions": [],
         "health_impact": 0.0,
         "lessons": [],
-        "rank": 7
+        "rank": 8
       },
       {
         "code": "JULIA.SKILL.LLMKNOWLEDGEBASE.07",
@@ -12747,7 +13707,7 @@
         "decisions": [],
         "health_impact": 0.0,
         "lessons": [],
-        "rank": 8
+        "rank": 9
       },
       {
         "code": "JULIA.SKILL.OKFCONSUME.08",
@@ -12782,41 +13742,6 @@
         "decisions": [],
         "health_impact": 0.0,
         "lessons": [],
-        "rank": 9
-      },
-      {
-        "code": "JULIA.SKILL.OKFFORMAT.09",
-        "name": "Okf Format",
-        "project": "JULIA",
-        "module": "JULIA.SKILL",
-        "domain": "OKFFORMAT",
-        "level": "L4",
-        "completion": 0.8,
-        "target_level": "L5",
-        "action": "有治理门禁 + 运行台账/看板",
-        "evidence_tier": "verified",
-        "needs_runtime_verification": false,
-        "missing_evidence": [],
-        "docs": {
-          "plans": [],
-          "module_docs": [],
-          "contracts": [
-            "src/contracts/doc_okfformat_09.py"
-          ],
-          "impl": [
-            "skills/okf-format/SKILL.md",
-            "src/contracts/doc_okfformat_09.py"
-          ],
-          "unit_tests": [
-            "tests/test_doc_contracts.py"
-          ],
-          "test_records": [
-            "docs/test_records/JULIA.SKILL.OKFFORMAT.09_TEST_RECORD.md"
-          ]
-        },
-        "decisions": [],
-        "health_impact": 0.0,
-        "lessons": [],
         "rank": 10
       }
     ],
@@ -12833,17 +13758,17 @@
         ],
         "invariant": "events[i].fingerprint_before == events[i-1].fingerprint_after；seq 从 1 连续递增。"
       },
-      "event_count": 8,
+      "event_count": 9,
       "latest": {
-        "seq": 8,
-        "ts": "2026-12-09 19:39 HKT",
+        "seq": 9,
+        "ts": "2026-12-09 20:26 HKT",
         "type": "change",
-        "fingerprint_before": "261d3ffc7b86ba16",
-        "fingerprint_after": "f3392ab49531c7fa",
+        "fingerprint_before": "f3392ab49531c7fa",
+        "fingerprint_after": "d041318da91606f4",
         "changes": {
           "level_transitions": [],
           "added": [
-            "JULIA.SKILL.ORCAORCHESTRATION.20"
+            "JULIA.SKILL.INTERFACEDESIGN.21"
           ],
           "removed": [],
           "completion_delta": [],
@@ -12868,8 +13793,8 @@
               "docs/test_records/JULIA.SKILL.CONSULTINGHTMLPPT.03_TEST_RECORD.md",
               "docs/test_records/JULIA.SKILL.DECISIONGATES.04_TEST_RECORD.md",
               "docs/test_records/JULIA.SKILL.DEEPDIFFREVIEW.05_TEST_RECORD.md",
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
               "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md",
-              "docs/test_records/JULIA.SKILL.LLMKNOWLEDGEBASE.07_TEST_RECORD.md",
               "docs/test_records/JULIA.TEAM.GOV.01_TEST_RECORD.md",
               "src/contracts/doc_gov_01.py",
               "tests/test_doc_contracts.py"
@@ -13432,6 +14357,24 @@
             ],
             "dec": []
           },
+          "JULIA.SKILL.INTERFACEDESIGN.21": {
+            "l": 4,
+            "c": 0.8,
+            "t": "verified",
+            "e": [
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+              "skills/interface-design/SKILL.md",
+              "src/contracts/doc_interfacedesign_21.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "d": [
+              "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md",
+              "skills/interface-design/SKILL.md",
+              "src/contracts/doc_interfacedesign_21.py",
+              "tests/test_doc_contracts.py"
+            ],
+            "dec": []
+          },
           "JULIA.INFRA.DIST.01": {
             "l": 4,
             "c": 0.8,
@@ -13456,7 +14399,7 @@
         "trigger": "derive",
         "note": "证据 / 等级 / 文档索引变化，由生成器自动侦测。"
       },
-      "current_fingerprint": "f3392ab49531c7fa"
+      "current_fingerprint": "d041318da91606f4"
     },
     "lessons": {
       "spec": {
@@ -13480,7 +14423,100 @@
         ]
       },
       "items": [],
-      "candidates": []
+      "candidates": [
+        {
+          "id": "LC-853B59",
+          "kind": "stagnation",
+          "reason": "停滞信号：31 个能力点在连续 3 个事件（#7、#8、#9）中完成度未变；当前等级 L4、完成度 80%（31/31）；缺失证据层级：L5 governance（治理门禁）。受影响能力点（31）：JULIA.INFRA.DIST.01、JULIA.SKILL.AGENTFRIENDLYCLI.01、JULIA.SKILL.CODEBASEREVERSE.02、JULIA.SKILL.CONSULTINGHTMLPPT.03、JULIA.SKILL.DECISIONGATES.04、JULIA.SKILL.DEEPDIFFREVIEW.05、JULIA.SKILL.LEDGERBRIDGE.06、JULIA.SKILL.LLMKNOWLEDGEBASE.07、JULIA.SKILL.OKFCONSUME.08、JULIA.SKILL.OKFFORMAT.09、JULIA.SKILL.OKFGENERATE.10、JULIA.SKILL.ONTOLOGYDRIVENDEV.11、JULIA.SKILL.ONTOLOGYMODELING.12、JULIA.SKILL.PSTACKPARALLELREVIEW.13、JULIA.SKILL.PSTACKPLAYBOOKS.14、JULIA.SKILL.PSTACKPRINCIPLES.15、JULIA.SKILL.PSTACKVERIFICATION.16、JULIA.SKILL.SELFEVOLUTION.17、JULIA.SKILL.STRUCTUREDORCHESTRATION.18、JULIA.SKILL.VISUALMODEL.19、JULIA.TEAM.ARCH.05、JULIA.TEAM.DSG.09、JULIA.TEAM.ENG.06、JULIA.TEAM.GOV.01、JULIA.TEAM.GOV.02、JULIA.TEAM.GOV.03、JULIA.TEAM.KMS.10、JULIA.TEAM.QA.07、JULIA.TEAM.REL.11、JULIA.TEAM.REQ.04、JULIA.TEAM.REV.08。",
+          "source_events": [
+            7,
+            8,
+            9
+          ],
+          "suggested_scope": {
+            "capabilities": [
+              "JULIA.INFRA.DIST.01",
+              "JULIA.SKILL.AGENTFRIENDLYCLI.01",
+              "JULIA.SKILL.CODEBASEREVERSE.02",
+              "JULIA.SKILL.CONSULTINGHTMLPPT.03",
+              "JULIA.SKILL.DECISIONGATES.04",
+              "JULIA.SKILL.DEEPDIFFREVIEW.05",
+              "JULIA.SKILL.LEDGERBRIDGE.06",
+              "JULIA.SKILL.LLMKNOWLEDGEBASE.07",
+              "JULIA.SKILL.OKFCONSUME.08",
+              "JULIA.SKILL.OKFFORMAT.09",
+              "JULIA.SKILL.OKFGENERATE.10",
+              "JULIA.SKILL.ONTOLOGYDRIVENDEV.11",
+              "JULIA.SKILL.ONTOLOGYMODELING.12",
+              "JULIA.SKILL.PSTACKPARALLELREVIEW.13",
+              "JULIA.SKILL.PSTACKPLAYBOOKS.14",
+              "JULIA.SKILL.PSTACKPRINCIPLES.15",
+              "JULIA.SKILL.PSTACKVERIFICATION.16",
+              "JULIA.SKILL.SELFEVOLUTION.17",
+              "JULIA.SKILL.STRUCTUREDORCHESTRATION.18",
+              "JULIA.SKILL.VISUALMODEL.19",
+              "JULIA.TEAM.ARCH.05",
+              "JULIA.TEAM.DSG.09",
+              "JULIA.TEAM.ENG.06",
+              "JULIA.TEAM.GOV.01",
+              "JULIA.TEAM.GOV.02",
+              "JULIA.TEAM.GOV.03",
+              "JULIA.TEAM.KMS.10",
+              "JULIA.TEAM.QA.07",
+              "JULIA.TEAM.REL.11",
+              "JULIA.TEAM.REQ.04",
+              "JULIA.TEAM.REV.08"
+            ]
+          },
+          "status": "open",
+          "origin": "derive",
+          "affected_capabilities": [
+            "JULIA.INFRA.DIST.01",
+            "JULIA.SKILL.AGENTFRIENDLYCLI.01",
+            "JULIA.SKILL.CODEBASEREVERSE.02",
+            "JULIA.SKILL.CONSULTINGHTMLPPT.03",
+            "JULIA.SKILL.DECISIONGATES.04",
+            "JULIA.SKILL.DEEPDIFFREVIEW.05",
+            "JULIA.SKILL.LEDGERBRIDGE.06",
+            "JULIA.SKILL.LLMKNOWLEDGEBASE.07",
+            "JULIA.SKILL.OKFCONSUME.08",
+            "JULIA.SKILL.OKFFORMAT.09",
+            "JULIA.SKILL.OKFGENERATE.10",
+            "JULIA.SKILL.ONTOLOGYDRIVENDEV.11",
+            "JULIA.SKILL.ONTOLOGYMODELING.12",
+            "JULIA.SKILL.PSTACKPARALLELREVIEW.13",
+            "JULIA.SKILL.PSTACKPLAYBOOKS.14",
+            "JULIA.SKILL.PSTACKPRINCIPLES.15",
+            "JULIA.SKILL.PSTACKVERIFICATION.16",
+            "JULIA.SKILL.SELFEVOLUTION.17",
+            "JULIA.SKILL.STRUCTUREDORCHESTRATION.18",
+            "JULIA.SKILL.VISUALMODEL.19",
+            "JULIA.TEAM.ARCH.05",
+            "JULIA.TEAM.DSG.09",
+            "JULIA.TEAM.ENG.06",
+            "JULIA.TEAM.GOV.01",
+            "JULIA.TEAM.GOV.02",
+            "JULIA.TEAM.GOV.03",
+            "JULIA.TEAM.KMS.10",
+            "JULIA.TEAM.QA.07",
+            "JULIA.TEAM.REL.11",
+            "JULIA.TEAM.REQ.04",
+            "JULIA.TEAM.REV.08"
+          ],
+          "next_action": "把这 31 个能力点从当前等级推到 L5（L5 governance（治理门禁）；判定规则：有治理门禁 + 运行台账/看板）。① 确认 governance/ 目录存在，且 governance/registry.json 的 project.governance_gate=true。② 重算：`python3 governance/build_capability_model.py --root . --registry governance/registry.json --ledger governance/DECISION_LEDGER.json --test-report governance/test_report.json --strict-evidence`（无实测报告时去掉 --test-report，但 tier 只会是 declared）；③ 复验：`python3 governance/verify_ledger.py --root . --strict`（确认等级跃迁且无新增不变量失败）。",
+          "root_cause": {
+            "signature": "stagnation:governance:L5",
+            "missing_evidence": "governance",
+            "current_level": 4,
+            "target_level": 5,
+            "event_window": [
+              7,
+              8,
+              9
+            ]
+          }
+        }
+      ]
     }
   },
   "work_items": [

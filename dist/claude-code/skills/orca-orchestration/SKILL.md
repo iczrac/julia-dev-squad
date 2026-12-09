@@ -1,3 +1,8 @@
+---
+name: orca-orchestration
+description: "Map the Julia team rules onto Orca's coordinator and worker model: roles, self-contained task specs, starting and waiting for workers, verification, decision review and handoff. Used by Julia when it is the coordinator in an Orca workspace; off by default."
+---
+
 # Orca 工作者編排（Julia × Orca）
 
 > 來源：本檔為本專家包原創，只定義「團隊鐵律如何映射到 Orca 的協調者／工作者模型」。Orca 指令的參數與行為以 Orca 內建指南為準（`orca skills get orchestration`、`orca skills get orca-cli`），本檔不複製指令細節；兩者衝突時以 Orca 指南為準，並提案更新本檔。

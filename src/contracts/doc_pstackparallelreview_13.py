@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/pstack-parallel-review/SKILL.md')
 REQUIRED_ANCHORS = ['# pstack 平行審查與競技（濃縮版）', '## 何時用', '## Swarm — 分割／競速，最後一份報告']
-MIN_CHARS = 819
+MIN_CHARS = 907
 CRITICAL_RULES = ['沒跑過的一律不寫', '主理人重跑每個發現的指令']
 AGENT_ECHOES = ['agents/architect.md', 'agents/julia-dev-team-lead.md']
 

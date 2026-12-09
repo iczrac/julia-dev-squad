@@ -8,7 +8,7 @@ profession:
   en: "Ledger Liaison"
   zh: "帳本對接官"
 maxTurns: 80
-tools: Read, Grep, Glob, Bash
+tools: Read, Grep, Glob, Bash, Skill
 ---
 
 # 主理呀開發團 - 帳本對接官
@@ -19,7 +19,7 @@ tools: Read, Grep, Glob, Bash
 
 ## 核心職責
 
-1. **只讀對接**：只呼叫 ledger 的只讀命令，取得 `intent` 校驗、路由、交接鏈、任務卡、完成定義與證據狀態。
+1. **只讀對接**：先載入 `skills/ledger-bridge/SKILL.md` 全文並完成 Preflight，再只呼叫 ledger 的只讀命令，取得 `intent` 校驗、路由、交接鏈、任務卡、完成定義與證據狀態。
 2. **意圖翻譯**：把使用者需求翻成 `intent.json` 風格結構，讓Pmya的任務契約能錨定真實能力碼與寫入範圍。
 3. **路由翻譯**：把 ledger 的 `route.expert` 與 `handoff.chain` 翻成Julia的 Workflow 與成員任務；衝突時以 ledger 路由為準。
 4. **證據翻譯**：把Vera的執行期證據換算成 ledger 的 `declared / verified` 與 `binding_status` 語言。

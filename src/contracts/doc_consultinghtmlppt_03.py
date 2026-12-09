@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/consulting-html-ppt/SKILL.md')
 REQUIRED_ANCHORS = ['# consulting-html-ppt — 諮詢級交付簡報', '## 何時使用', '## 核心方法']
-MIN_CHARS = 399
+MIN_CHARS = 474
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

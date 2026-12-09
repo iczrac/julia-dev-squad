@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/okf-consume/SKILL.md')
 REQUIRED_ANCHORS = ['# okf-consume — 從 OKF Bundle 可信問答', '## 何時使用', '## 五條鐵律']
-MIN_CHARS = 807
+MIN_CHARS = 870
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

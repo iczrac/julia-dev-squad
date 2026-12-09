@@ -1,3 +1,8 @@
+---
+name: visual-model
+description: "Multi-view visual modeling for delivery-grade diagrams: system, engineering and knowledge views with fixed shape semantics and layout rules. Used by Archie in Workflow O and by Della for decks."
+---
+
 # visual-model — 多視角可視化建模
 
 > 方法論來源：`sharptoolbox/visual-model`（CC BY 4.0）。本檔為濃縮重述，非原文複製。原始規範：https://github.com/sharptoolbox/visual-model 。完整署名見同目錄 `ATTRIBUTION.md`。

@@ -1,7 +1,7 @@
 ---
 name: decision-advisor
 description: "Read-only decision advisor who gives a second opinion at costly checkpoints, applies The Algorithm and root-cause gates, and returns a verdict with evidence and confidence."
-tools: Read, Grep, Glob, Bash
+tools: Read, Grep, Glob, Bash, Skill
 ---
 
 

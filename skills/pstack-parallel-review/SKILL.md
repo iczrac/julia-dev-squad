@@ -1,3 +1,8 @@
+---
+name: pstack-parallel-review
+description: "Parallel review patterns: swarm to split work, arena to race implementations, and interrogate for adversarial review that keeps only findings backed by command output. Used by Archie and the lead in Workflow T."
+---
+
 # pstack 平行審查與競技（濃縮版）
 
 > 來源：`cursor/plugins` 的 `pstack`（作者 Lauren Tan，MIT）。本檔為方法論的濃縮重述，非原文複製。原始專案：https://github.com/cursor/plugins/tree/main/pstack 。完整授權見同目錄 `ATTRIBUTION.md`。

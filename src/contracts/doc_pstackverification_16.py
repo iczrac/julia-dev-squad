@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/pstack-verification/SKILL.md')
 REQUIRED_ANCHORS = ['# pstack 可驗證性方法（濃縮版）', '## 何時用', '## 一、證明它可行（Prove It Works）']
-MIN_CHARS = 993
+MIN_CHARS = 1088
 CRITICAL_RULES = ['必須看過它失敗']
 AGENT_ECHOES = ['agents/qa-engineer.md', 'agents/julia-dev-team-lead.md']
 

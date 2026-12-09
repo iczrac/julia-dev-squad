@@ -14,7 +14,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 READONLY_ROLES = {"decision-advisor": "Advait", "ledger-liaison": "Luca"}
-READ_ONLY_TOOLS = {"Read", "Grep", "Glob", "Bash"}
+READ_ONLY_TOOLS = {"Read", "Grep", "Glob", "Bash", "Skill"}
 DIST_AGENT_DIRS = [
     "dist/claude-code/agents",
     "dist/copilot/.github/agents",

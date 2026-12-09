@@ -1,3 +1,8 @@
+---
+name: okf-format
+description: "Open Knowledge Format v0.3 specification: bundle structure, frontmatter, provenance, trust tiers, lifecycle and verifiable computations. Used by Knox when building or checking an OKF bundle."
+---
+
 # okf-format — Open Knowledge Format v0.3 格式規範
 
 > 規範來源：`open-knowledge-format/open-knowledge-format`（Apache-2.0，publisher: Google）。本檔為濃縮重述，非原文複製。原始規範：https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md 。完整署名見同目錄 `ATTRIBUTION.md`。

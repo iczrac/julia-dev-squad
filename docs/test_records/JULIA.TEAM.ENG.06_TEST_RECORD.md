@@ -4,21 +4,21 @@
 - cap_code: JULIA.TEAM.ENG.06
 - cap_name: Engracia（工程师）
 - source_report: governance/test_report.json
-- source_digest: a6c3d1f5e177f247
-- source_sha256: 5f0a98e06f0ed2838248a37c211c87d0684bcefe768fbe9d61d08cb4bc69303a
-- report_generated_at: 2026-12-09 20:01 HKT
-- generated_at: 2026-12-09T20:01:00+08:00
+- source_digest: b687b4f7a9ee2bad
+- source_sha256: 1647a59a4937f90b673cbcf9655b0f9f3a2fd0a2bf8a659f2961ca04c41f6b29
+- report_generated_at: 2026-12-09 20:26 HKT
+- generated_at: 2026-12-09T20:26:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_3970.DocContractTest.test_doc_eng_06"]
+- cases: ["_lld_test_doc_contracts_1104.DocContractTest.test_doc_eng_06"]
 
 ## 覆盖明细
 
 | 测试文件 | 用例数 | 通过 | 未通过 |
 | --- | --- | --- | --- |
-| tests/test_doc_contracts.py | 32 | 32 | 0 |
+| tests/test_doc_contracts.py | 33 | 33 | 0 |
 
 ## 复算说明
 

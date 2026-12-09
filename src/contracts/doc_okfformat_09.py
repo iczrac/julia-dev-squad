@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/okf-format/SKILL.md')
 REQUIRED_ANCHORS = ['# okf-format — Open Knowledge Format v0.3 格式規範', '## 是什麼', '## Bundle 結構']
-MIN_CHARS = 1156
+MIN_CHARS = 1233
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

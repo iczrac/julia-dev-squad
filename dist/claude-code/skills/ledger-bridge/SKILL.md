@@ -1,3 +1,8 @@
+---
+name: ledger-bridge
+description: "Read-only bridge between julia-dev and ledger-driven-dev: preflight, intent restatement, expert routing, task cards, evidence tiers and approval bundles. Used by Luca in Workflow U; never writes the ledger or applies changes."
+---
+
 # 帳本橋接：julia-dev 對接 ledger-driven-dev（濃縮版）
 
 > 來源：[ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev)（MIT，Copyright 2026 Ledger-Driven Dev contributors）。本檔為方法論濃縮重述，非原文複製；只保留互通所需的命令名、欄位名與 fail-closed 紀律。原專案的腳本、模板與帳本不內嵌，授權見 `ATTRIBUTION.md`。
@@ -162,7 +167,7 @@ python3 scripts/agent_gateway.py --target <P> request --agent <id> --action <act
 
 julia-dev 本身是規範型倉庫（主體為 Markdown 規範、無代碼符號可綁定）。九類可判定自查（詳見 `spec_check.json`；含發版標籤／兄弟倉相容／可執行主張）——**不在本倉庫重複實現**，統一使用 ledger 側 `scripts/spec_check.py`（配置：倉庫根 `spec_check.json`，schema `spec-check/1`）：
 
-- **本地副本（唯一執行處）**：`/Volumes/LQVault/RacAIWorkingRoom/CapabilityForge/ledger-driven-dev`（與遠端 github.com/iczrac/ledger-driven-dev 對齊）；執行 `python3 /Volumes/LQVault/RacAIWorkingRoom/CapabilityForge/ledger-driven-dev/scripts/spec_check.py --target .`
+- **本地副本（唯一執行處）**：ledger-driven-dev 的本地檢出，與遠端 github.com/iczrac/ledger-driven-dev 對齊。它與本倉庫並排放在兄弟目錄 `../ledger-driven-dev`（開發目錄與 Orca 任務資料夾都是這個佈局）；位置不同時用環境變數 `JULIA_LEDGER_ROOT` 指定，與 `scripts/check.sh` 同一約定。在該副本的 scripts 目錄下對本倉庫執行 spec_check
 - **進化落地後必跑**：每次版本變更提交前執行上述自查；退出碼 1 的命中必須清零或經使用者拍板豁免
 - **歷史記錄豁免唯一**：`docs/evolution-log.md` 是舊名／歷史映射的唯一合法記錄地（scan.exclude），其餘文檔一律不允許出現禁用舊名
 - **邊界紀律**：自查判據屬「真相與規則」，隨 ledger 版本升級；本倉庫只維護配置，不得 fork 工具或內嵌第二份檢查器

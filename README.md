@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.32 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.33 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -26,11 +26,11 @@ Team 型（多角色協作團隊）· 版本 1.10.32 · 11 位成員
 
 命名規則：成員名字的前至少兩個字母與發音，儘量對齊其成員 ID 中的單詞（如 architect → Archie、reverse → Reva）；Vera（verify）與 Ship（ship）為沿用名。
 
-唯讀成員 Advait 與 Luca 在成員檔 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash），不給 Write／Edit；白名單隨生成器進入 `dist/claude-code/` 與 `dist/copilot/`，Solo 形態為單一代理，只讀靠戴帽紀律。
+唯讀成員 Advait 與 Luca 在成員檔 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash／Skill），不給 Write／Edit；白名單隨生成器進入 `dist/claude-code/` 與 `dist/copilot/`，Solo 形態為單一代理，只讀靠戴帽紀律。
 
 ## 任務類型與流程對照
 
-主理人Julia會先做 **Phase 0 任務辨析**，再從 21 條 Workflow 中選一條；不需要的階段直接略過，不浪費流程。
+主理人Julia會先做 **Phase 0 任務辨析**，再從 22 條 Workflow 中選一條；不需要的階段直接略過，不浪費流程。
 
 | 你說的話 | 任務類型 | 啟動流程 |
 |---------|----------|----------|
@@ -46,6 +46,8 @@ Team 型（多角色協作團隊）· 版本 1.10.32 · 11 位成員
 | 爬蟲／RAG／LLM 應用 | 數據 AI | K 數據／AI 應用 |
 | 用本體驅動做 XX 管理系統 | 本體驅動 | L 本體驅動端到端 |
 | 接手舊專案／盤點程式碼 | 源碼逆向 | M 源碼逆向 |
+| 設計界面／使用者流程／線框 | 界面設計 | B 需求梳理（載入 interface-design） |
+| 線上故障／告警／需要回滾／事故復盤 | 運行維護 | W 運行維護與故障處理 |
 | 做成簡報／方案彙報 | 交付敘事 | N 交付敘事簡報 |
 | 畫架構圖／知識圖譜 | 可視化建模 | O 多視角建模 |
 | 建立知識庫／這個數字可信嗎 | OKF 知識管理 | P OKF 知識管理 |
@@ -301,6 +303,13 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 `self-evolution` Skill 的回路骨架、操作人模式與門外漢護欄為本專家包原創（delta 格式等三點的來源見 `skills/self-evolution/ATTRIBUTION.md`）。本專家包自身以 MIT 授權發布，見根目錄 `LICENSE`。
 
+## 補齊開發全流程：界面設計與運行維護
+
+從軟件工作的完整過程（需求 → 設計 → 實作 → 驗證 → 上線 → 運行維護）對照，原編制缺兩個環節。本版先以 Skill 與 Workflow 補上，同一問題重複出現兩次以上再考慮升級為獨立角色：
+
+- **界面與互動設計**：第二十一套 Skill `skills/interface-design/`，由Pmya在需求梳理階段使用，產出使用者流程、頁面清單、低保真線框、每個畫面的四種狀態與可用性驗收標準，交給Archie、Engracia與Vera。命令列工具與純後端不啟用。
+- **運行維護與故障處理**：Workflow W（見 `agents/julia-dev-team-lead.md`），先止損再找根因：Ship 保全現場並評估回滾，Engracia 重現後做最小修復，Vera 驗證，Ship 確認恢復，Knox 把事故寫成知識記錄，重大事故由 Advait 複核。
+
 ## 選配後端：Orca 工作者編排
 
 第二十套 Skill `skills/orca-orchestration/` 是 Orca 適配的第二層：Julia 作為 Orca 工作區裡的協調者，成員各是一個 Orca worker。它不複製 Orca 的指令細節，只把團隊鐵律映射到 Orca 的協調者／工作者模型，指令語法以 Orca 內建指南為準：
@@ -320,7 +329,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 | 發行目錄 | 平台 | 形態 | 適配方式 |
 |----------|------|------|----------|
-| `dist/claude-code/` | Claude Code／CodeBuddy | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋20 skills＋`/julia` 指令；只讀成員帶 `tools` 白名單；CodeBuddy 可直接以插件目錄載入 |
+| `dist/claude-code/` | Claude Code／CodeBuddy | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋21 skills＋`/julia` 指令；只讀成員帶 `tools` 白名單；CodeBuddy 可直接以插件目錄載入 |
 | `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Advait／Vera 轉為自我複核帽與實跑測試帽 |
 | `dist/cursor/` | Cursor | Solo 變體 | `.cursor/rules/julia-dev.mdc`（`alwaysApply`）＋`roles/`＋`skills/` |
 | `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理，只讀成員帶 `tools` 白名單；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |

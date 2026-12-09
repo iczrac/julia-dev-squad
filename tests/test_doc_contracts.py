@@ -34,6 +34,7 @@ from src.contracts.doc_selfevolution_17 import contract_check as check_doc_selfe
 from src.contracts.doc_structuredorchestration_18 import contract_check as check_doc_structuredorchestration_18
 from src.contracts.doc_visualmodel_19 import contract_check as check_doc_visualmodel_19
 from src.contracts.doc_orcaorchestration_20 import contract_check as check_doc_orcaorchestration_20
+from src.contracts.doc_interfacedesign_21 import contract_check as check_doc_interfacedesign_21
 from src.contracts.doc_dist import contract_check as check_doc_dist
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -131,6 +132,9 @@ class DocContractTest(unittest.TestCase):
 
     def test_doc_orcaorchestration_20(self):
         check_doc_orcaorchestration_20(ROOT)
+
+    def test_doc_interfacedesign_21(self):
+        check_doc_interfacedesign_21(ROOT)
 
     def test_doc_dist(self):
         check_doc_dist(ROOT)

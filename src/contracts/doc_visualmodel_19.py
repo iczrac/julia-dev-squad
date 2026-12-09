@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/visual-model/SKILL.md')
 REQUIRED_ANCHORS = ['# visual-model — 多視角可視化建模', '## 何時使用', '## 核心方法']
-MIN_CHARS = 354
+MIN_CHARS = 433
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

@@ -1,3 +1,8 @@
+---
+name: llm-knowledge-base
+description: "Extract knowledge from documents for source-constrained question answering: scenario, concept and entity extraction with provenance. Used by Engracia, with Vera checking coverage and citations in Workflow K."
+---
+
 # llm-knowledge-base — 知識萃取與來源約束問答
 
 > 方法論來源：`sharptoolbox/LLM-knowledgeBase`（MIT）。本檔為濃縮重述，非原文複製。原始規範：https://github.com/sharptoolbox/LLM-knowledgeBase 。完整署名見同目錄 `ATTRIBUTION.md`。

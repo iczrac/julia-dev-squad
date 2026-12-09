@@ -1,3 +1,8 @@
+---
+name: codebase-reverse
+description: "Inventory an existing codebase into a complete traceable meta-model: functional panels, penetration chains, database schema and coverage validation. Used by Reva in Workflow M, with Vera doing the coverage reconciliation."
+---
+
 # codebase-reverse — 存量源碼逆向
 
 > 方法論來源：`sharptoolbox/codebase-reverse`（MIT）。本檔為濃縮重述，非原文複製。原始規範：https://github.com/sharptoolbox/codebase-reverse 。完整署名見同目錄 `ATTRIBUTION.md`。

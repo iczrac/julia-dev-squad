@@ -1,3 +1,8 @@
+---
+name: pstack-playbooks
+description: "Rigorous engineering playbooks for bug fixes, performance work, features, shipping and session pickup. Loaded by the lead after Phase 0 when a task needs rigorous handling; the chosen steps are copied into the task list before work starts."
+---
+
 # pstack 嚴謹工程 Playbook（濃縮版）
 
 > 來源：`cursor/plugins` 的 `pstack`（作者 Lauren Tan，MIT）。本檔為方法論的濃縮重述，非原文複製。原始專案：https://github.com/cursor/plugins/tree/main/pstack 。完整授權見同目錄 `ATTRIBUTION.md`。

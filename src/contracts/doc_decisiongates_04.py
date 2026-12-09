@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/decision-gates/SKILL.md')
 REQUIRED_ANCHORS = ['# 決策關卡與第二雙眼睛（濃縮版）', '## 何時用', '## 一、循環守則']
-MIN_CHARS = 789
+MIN_CHARS = 880
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

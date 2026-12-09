@@ -1,3 +1,8 @@
+---
+name: decision-gates
+description: "Read-only second opinion at costly or irreversible checkpoints: a fixed verdict format, The Algorithm and root-cause gates. Used by Advait when the lead triggers a decision review; a verdict never overrides human confirmation."
+---
+
 # 決策關卡與第二雙眼睛（濃縮版）
 
 > 來源：`cursor/plugins` 的 `advisor`（MIT，Copyright 2026 Cursor）與 `dyl-stack`（MIT，Copyright 2026 Dylan Gattey）。本檔為方法論濃縮重述，非原文複製；模型綁定、hooks 與狀態檔不內嵌。見同目錄 `ATTRIBUTION.md`。

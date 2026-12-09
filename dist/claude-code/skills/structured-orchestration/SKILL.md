@@ -1,3 +1,8 @@
+---
+name: structured-orchestration
+description: "Planner, worker and verifier boundaries, verbatim handoffs, a bounded loop with a completion promise and an iteration cap, failure modes with Andon, and the CI loop. Used by Julia on large or parallel tasks and by Ship for CI care."
+---
+
 # 結構化編排與有界循環（濃縮版）
 
 > 來源：`cursor/plugins` 的 `orchestrate`、`ralph-loop`、`cursor-team-kit/loop-on-ci`（皆為 MIT，Copyright 2026 Cursor）。本檔為方法論濃縮重述，非原文複製；Cursor SDK、Bun 腳本與 Slack 整合不內嵌。原始專案見同目錄 `ATTRIBUTION.md`。

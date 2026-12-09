@@ -1,3 +1,8 @@
+---
+name: okf-consume
+description: "Answer questions from an OKF bundle read-only, reporting trust tier, status, freshness and sources for each concept. Used by Knox in Workflow P."
+---
+
 # okf-consume — 從 OKF Bundle 可信問答
 
 > 方法論來源：`open-knowledge-format/open-knowledge-format` 的 `okf-consume` Skill（Apache-2.0，publisher: Google）。本檔為濃縮重述，非原文複製。原始 repo：https://github.com/open-knowledge-format/open-knowledge-format 。完整署名見同目錄 `ATTRIBUTION.md`。

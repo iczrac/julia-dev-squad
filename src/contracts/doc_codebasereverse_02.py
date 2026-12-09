@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/codebase-reverse/SKILL.md')
 REQUIRED_ANCHORS = ['# codebase-reverse — 存量源碼逆向', '## 何時使用', '## 核心方法']
-MIN_CHARS = 589
+MIN_CHARS = 679
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

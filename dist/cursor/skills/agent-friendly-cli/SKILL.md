@@ -1,3 +1,8 @@
+---
+name: agent-friendly-cli
+description: "Design and review agent-friendly CLIs: non-interactive flags, layered help, stdin and pipelines, actionable errors, idempotency, dry-run, JSON output and exit codes. Used by Engracia when designing or refactoring a CLI and by Archie when reviewing a CLI contract."
+---
+
 # Agent 友善 CLI 設計與review（濃縮版）
 
 > 來源：`cursor/plugins` 的 `cli-for-agent`（MIT，Copyright 2026 Eric Zakariasson）。本檔為方法論濃縮重述，非原文複製。見同目錄 `ATTRIBUTION.md`。

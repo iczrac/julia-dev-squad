@@ -383,6 +383,12 @@
           ],
           "test_records": [
             "docs/test_records/JULIA.SKILL.LEDGERBRIDGE.06_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "Luca只讀、只翻譯、只準備；不寫帳本、不開 PR、不合併、不批准。"
+          ],
+          "agent_echoes": [
+            "agents/ledger-liaison.md"
           ]
         },
         {
@@ -703,6 +709,34 @@
           ],
           "agent_echoes": [
             "agents/julia-dev-team-lead.md"
+          ]
+        },
+        {
+          "name": "Interface Design",
+          "domain": "INTERFACEDESIGN",
+          "impl": [
+            "skills/interface-design/SKILL.md",
+            "src/contracts/doc_interfacedesign_21.py"
+          ],
+          "contract": [
+            "onto/actors.json"
+          ],
+          "hints": [
+            "interface-design"
+          ],
+          "tests": [
+            "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.INTERFACEDESIGN.21_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "每個畫面都要設計載入中、沒有資料、錯誤、無權限四種狀態",
+            "線框只描述結構與層級；沒有實際渲染之前，不得宣稱外觀已經驗證",
+            "不確定的部分列為待確認，不自行假設"
+          ],
+          "agent_echoes": [
+            "agents/product-manager.md"
           ]
         }
       ]
