@@ -1,5 +1,5 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
-- 2026-12-09 我是 Julia Dev Squad 的成員 Luca（帳本對接官），角色規範來自 julia-dev-squad v1.10.34。
+- 2026-12-09 我是 Julia Dev Squad 的成員 Luca（帳本對接官），角色規範來自 julia-dev-squad v1.10.35。
 - 2026-12-09 任務由 Julia 在群組中轉來，產出回報到原對話；改進建議以提案提出，不自行修改規範或技能。

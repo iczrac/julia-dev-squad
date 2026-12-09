@@ -25,7 +25,7 @@ Orca 事實依據（官方文檔 https://orca.dev/docs/bots 與 /docs/bots/secur
 （每行一條事實，細節放 memory/）與 Orca 自己管理的 AGENTS.md／CLAUDE.md／bot.json；
 bot 群組可放入多個 bot，成員在群組中被 @ 提及時接手；新建 bot 必須由使用者在
 Orca 中確認。bot 自己的技能放在其資料夾下的技能目錄，這一點來自社區教程，
-本腳本以 --skills-subdir 參數指定，預設 .agents/skills。
+本腳本以 --skills-subdir 參數指定，預設 .codebuddy/skills——2026-12-09 實測：CodeBuddy 從 bot 家目錄啟動時看得到該目錄下的技能，放在 .agents/skills 則看不到。
 """
 
 from __future__ import annotations
@@ -115,7 +115,7 @@ SOUL_TEMPLATE = """我是 {name}（{profession}）——{lead_in}{does}。
 
 ## How I work
 
-- 看哪裡：先讀本目錄的 `ROLE.md`（完整角色規範）；動手前先讀本目錄 `skills/` 裡與任務相關的技能
+- 看哪裡：先讀本目錄的 `ROLE.md`（完整角色規範）；動手前先載入你看得到的技能清單中與任務相關的技能
 - 我負責：{does}
 - 我關注：{watches}
 - 回報什麼：{reports}；報告末尾補一行「略過了什麼／沒查什麼、需要你知道的風險」
@@ -170,7 +170,7 @@ Orca 自己管理 bot 目錄裡的 `AGENTS.md`、`CLAUDE.md`、`bot.json`，手�
 
 ## 技能目錄的位置
 
-bot 自己的技能放在 bot 目錄下的技能目錄。這個目錄名稱來自社區教程而非官方文檔：Claude 以外的 agent 用 `.agents/skills/`，Claude 用 `.claude/skills/`。安裝時用 `--skills-subdir` 指定，預設是 `.agents/skills`；安裝後請用上面第 5 步確認 bot 看得到技能，看不到就換另一個目錄名稱重新安裝。
+技能目錄位置依 agent 而異，Orca 官方文檔沒有明確列出 bot 的技能目錄：**CodeBuddy** 用 `.codebuddy/skills/`（2026-12-09 從 bot 家目錄實測可見）；**Claude** 用 `.claude/skills/`（社區教程）；`.agents/skills/` 是社區教程的通用位置，但 CodeBuddy 實測看不到，安裝後請用上面第 5 步確認，看不到就換另一個目錄名稱重新安裝。
 
 ## 參考
 
@@ -296,10 +296,25 @@ def build(out: Path, seed_date: str) -> list[str]:
 
 def install(bots_dir: Path, skills_subdir: str) -> list[str]:
     src = ROOT / "dist" / "orca" / "bots"
+    manifest = json.loads((src.parent / "manifest.json").read_text(encoding="utf-8"))
+    # Orca 以 bot 名稱或資料夾名稱建立家目錄，兩者都要能對應；不重新命名既有 bot
+    found: dict[str, Path] = {}
+    for d in sorted(p for p in bots_dir.iterdir() if p.is_dir()):
+        declared = ""
+        cfg = d / "bot.json"
+        if cfg.is_file():
+            try:
+                declared = json.loads(cfg.read_text(encoding="utf-8")).get("name", "")
+            except (ValueError, OSError):
+                pass
+        for key in {d.name.lower(), declared.lower()} - {""}:
+            found.setdefault(key, d)
     done = []
     for member_dir in sorted(p for p in src.iterdir() if p.is_dir()):
-        bot = bots_dir / member_dir.name
-        if not bot.is_dir():
+        bot_meta = next((b for b in manifest["bots"] if b["id"] == member_dir.name), None)
+        candidates = {member_dir.name.lower(), (bot_meta or {}).get("name", "").lower()} - {""}
+        bot = next((found[k] for k in candidates if k in found), None)
+        if bot is None:
             continue
         current = bot / "SOUL.md"
         if current.is_file() and current.read_text(encoding="utf-8") != (member_dir / "SOUL.md").read_text(encoding="utf-8"):
@@ -317,7 +332,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="產生 Julia Dev Squad 的 Orca bot 群組發行包")
     ap.add_argument("--seed-date", default="2026-12-09", help="記憶種子裡的事實日期（固定值，保證輸出可重現）")
     ap.add_argument("--install", metavar="BOTS_DIR", help="把角色檔寫入已存在的 bot 目錄，不建立 bot")
-    ap.add_argument("--skills-subdir", default=".agents/skills", help="bot 技能目錄名稱（Claude 用 .claude/skills）")
+    ap.add_argument("--skills-subdir", default=".codebuddy/skills", help="bot 技能目錄名稱（Claude 用 .claude/skills）")
     args = ap.parse_args()
     if args.install:
         done = install(Path(args.install).expanduser(), args.skills_subdir)

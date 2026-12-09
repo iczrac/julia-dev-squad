@@ -1,6 +1,6 @@
 # Julia Dev Squad 的 Orca bot 群組
 
-由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.34，共 11 個 bot，每個 bot 一個目錄。
+由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.35，共 11 個 bot，每個 bot 一個目錄。
 
 ## 每個 bot 帶什麼
 
@@ -32,7 +32,7 @@ Orca 自己管理 bot 目錄裡的 `AGENTS.md`、`CLAUDE.md`、`bot.json`，手�
 
 ## 技能目錄的位置
 
-bot 自己的技能放在 bot 目錄下的技能目錄。這個目錄名稱來自社區教程而非官方文檔：Claude 以外的 agent 用 `.agents/skills/`，Claude 用 `.claude/skills/`。安裝時用 `--skills-subdir` 指定，預設是 `.agents/skills`；安裝後請用上面第 5 步確認 bot 看得到技能，看不到就換另一個目錄名稱重新安裝。
+技能目錄位置依 agent 而異，Orca 官方文檔沒有明確列出 bot 的技能目錄：**CodeBuddy** 用 `.codebuddy/skills/`（2026-12-09 從 bot 家目錄實測可見）；**Claude** 用 `.claude/skills/`（社區教程）；`.agents/skills/` 是社區教程的通用位置，但 CodeBuddy 實測看不到，安裝後請用上面第 5 步確認，看不到就換另一個目錄名稱重新安裝。
 
 ## 參考
 

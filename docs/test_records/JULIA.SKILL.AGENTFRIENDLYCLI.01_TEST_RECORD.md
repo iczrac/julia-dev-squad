@@ -5,14 +5,14 @@
 - cap_name: Agent Friendly Cli
 - source_report: governance/test_report.json
 - source_digest: ab25acc4702fed53
-- source_sha256: 77e28b2aa4087115f20a1924f7af5a4be83017f6942c2c5bda3782bfb059bf41
-- report_generated_at: 2026-12-09 21:18 HKT
-- generated_at: 2026-12-09T21:18:00+08:00
+- source_sha256: 7e2e38c19757eb8f70cd38833f079ffcac9eccf5be787173802a254a9a4a3f3b
+- report_generated_at: 2026-12-09 21:38 HKT
+- generated_at: 2026-12-09T21:38:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_57975.DocContractTest.test_doc_agentfriendlycli_01"]
+- cases: ["_lld_test_doc_contracts_54040.DocContractTest.test_doc_agentfriendlycli_01"]
 
 ## 覆盖明细
 
