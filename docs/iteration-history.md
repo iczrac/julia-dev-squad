@@ -4,7 +4,7 @@
 
 ## 迭代來源的四個渠道
 
-julia-dev 的所有進化都來自以下四個渠道之一，且一律走「提案 → Ed 複核 → 人拍板 → 主理人執行 → commit」的受控回路：
+julia-dev 的所有進化都來自以下四個渠道之一，且一律走「提案 → Adam 複核 → 人拍板 → 助理吖執行 → commit」的受控回路：
 
 1. **使用者拍板**——方向性需求（自我進化機制、操作人模式、多平台適配、命名規則）
 2. **缺口評估走查**——定期以特定視角（協作接縫、門外漢旅程、ledger 結合）全文走查，找斷點與接縫
@@ -15,9 +15,9 @@ julia-dev 的所有進化都來自以下四個渠道之一，且一律走「提�
 
 ### 包建立期（v1.0 – v1.8.x）
 
-- 專家團骨架成型：Julia 主理人＋十位成員，21 條 Workflow，19 套 Skill
+- 專家團骨架成型：Julia（助理吖）＋十位成員，21 條 Workflow，19 套 Skill
 - 外部方法論分批吸收：sharptoolbox 系（ontology-modeling／ontology-driven-dev／codebase-reverse／visual-model／consulting-html-ppt／llm-knowledge-base）、OKF（Google）、pstack（Lauren Tan）、cursor/plugins 系（orchestrate／ralph-loop／cursor-team-kit／thermos／dyl-stack／advisor／cli-for-agent）
-- v1.8.0：新增第十一位成員 Luca（帳本對接官）與 `ledger-bridge` Skill，接通 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) 的治理能力；對接方案經評估後確定為「只讀薄橋」，ledger 倉庫零改動
+- v1.8.0：新增第十一位成員 Liam（帳本對接官）與 `ledger-bridge` Skill，接通 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) 的治理能力；對接方案經評估後確定為「只讀薄橋」，ledger 倉庫零改動
 
 ### v1.9.0 接縫修補
 
@@ -31,7 +31,7 @@ Workflow U smoke test 在 `/tmp/julia-smoke` 實跑，踩到四個坑並制度�
 
 - **v1.10.0**：P1 缺口三項——AI 評估雙基線、系統級安全清單六項、環境腳本有主
 - **v1.10.1**：成員名統一英文化（390 處）
-- **v1.10.2**：建立**受控自我進化機制**——成員提案（重複 ≥2 次才夠格）→ Ed 唯讀複核 → 人拍板（唯一生效門）→ 主理人執行 → commit → 進化日誌登記；一次生效 = 一個 commit，天然回滾點
+- **v1.10.2**：建立**受控自我進化機制**——成員提案（重複 ≥2 次才夠格）→ Adam 唯讀複核 → 人拍板（唯一生效門）→ 助理吖執行 → commit → 進化日誌登記；一次生效 = 一個 commit，天然回滾點
 
 ### v1.10.3 – v1.10.5 可用性期
 
@@ -43,7 +43,7 @@ Workflow U smoke test 在 `/tmp/julia-smoke` 實跑，踩到四個坑並制度�
 
 - **v1.10.6**：補根目錄 MIT LICENSE＋README 集中致謝節（13 項來源總表）
 - **v1.10.7**：**多平台發行層**——`scripts/build_dist.py` 從 canonical 生成四平台發行包（Claude Code 完整團隊／通用 AGENTS.md solo／Cursor／VS Code Copilot）；dist 永遠腳本重建，不手改
-- **v1.10.8**：ledger 結合再評估六修補——solo 總綱補帳本對接帽、Preflight 加綁定預檢（三坑）、Phase 4 必經 `run_tests.py` 產證、接手必重跑 Preflight、門外漢人話批准卡、進化提案加 ledger 契約影響檢查、Luca 經驗對照進化觸發器
+- **v1.10.8**：ledger 結合再評估六修補——solo 總綱補帳本對接帽、Preflight 加綁定預檢（三坑）、Phase 4 必經 `run_tests.py` 產證、接手必重跑 Preflight、門外漢人話批准卡、進化提案加 ledger 契約影響檢查、Liam 經驗對照進化觸發器
 
 ### v1.10.9 – v1.10.10 命名與文檔期
 
@@ -58,7 +58,7 @@ Workflow U smoke test 在 `/tmp/julia-smoke` 實跑，踩到四個坑並制度�
 
 - **canonical 單一事實源**：WorkBuddy 包是唯一改動入口；`dist/` 由腳本原地重建
 - **一次生效 = 一個 commit**：所有進化有 git 回滾點
-- **門禁不隨模式與平台放鬆**：不可逆門禁、測試門、Ed 複核在任何形態下保留
+- **門禁不隨模式與平台放鬆**：不可逆門禁、測試門、Adam 複核在任何形態下保留
 - **改寫只做語義等價**：跨平台轉換、外部方法論濃縮重述，均不改變治理語義；外部專案保留完整署名
 
 ## 歷史經驗教訓（已制度化）

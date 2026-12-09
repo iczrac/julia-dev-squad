@@ -1,18 +1,18 @@
-# 主理呀開發團 (Julia Dev Squad)
+# 助理吖開發團 (Julia Dev Squad)
 
-團隊名取自主理人Julia的諧音「主理呀」——先辨析任務、再編排流程、最後交付。英文保留 Julia 作為花名，改用 Squad 強調這是一支團隊，也避免被誤讀為 Julia 程式語言開發。
+團隊名取自Julia的中文花名「助理吖」（Julia 的諧音，定位是操作人的助理）——先辨析任務、再編排流程、最後交付。英文保留 Julia 作為花名，改用 Squad 強調這是一支團隊，也避免被誤讀為 Julia 程式語言開發。
 
 由Julia統籌的全方位軟體開發專家團。不論是源碼逆向、從零建置、加功能、修 bug、重構、審查、遷移、串接第三方、數據／AI 應用或交付簡報，都會先辨析任務類型，再調度最合適的團隊流程交付。
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.25 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.26 · 11 位成員
 
 ## 成員與命名巧思
 
 | 成員 ID | 名字 | 職業 | 巧思 |
 |---------|------|------|------|
-| julia-dev-team-lead | Julia | 交付總監 | 諧音「主理呀」——主理人 |
+| julia-dev-team-lead | Julia | 交付總監 | julia-dev——取 ju 起首；中文花名「助理吖」（Julia 的諧音，操作人的助理） |
 | product-manager | Remy | 產品經理 | req（requirement）需求——取 re 起首 |
 | architect | Archie | 架構師 | arch（architecture）架構 |
 | engineer | Mark | 工程師 | make——動手造東西的人（取 ma 起首） |
@@ -21,12 +21,14 @@ Team 型（多角色協作團隊）· 版本 1.10.25 · 11 位成員
 | delivery-designer | Della | 交付設計師 | deck／deliver——做出可放映的交付簡報 |
 | knowledge-curator | Knox | 知識管理師 | know——知識的守護者（kn 起首；Fort Knox 金庫意象，管溯源、信任與時效） |
 | release-engineer | Ship | 發布工程師 | ship——把驗證過的東西安全送上線的人 |
-| decision-advisor | Ed | 決策顧問 | advisor——在昂貴或不可逆之前被找來的第一個反對者 |
-| ledger-liaison | Luca | 帳本對接官 | route＋task card——把 ledger 的路線卡翻成 Julia 的任務 |
+| decision-advisor | Adam | 決策顧問 | advisor（取 ad 起首）——在昂貴或不可逆之前被找來的第一個反對者 |
+| ledger-liaison | Liam | 帳本對接官 | liaison（聯絡人，取 li 起首）——把 ledger 的路線卡（route＋task card）翻成 Julia 的任務 |
+
+命名規則：成員名字的前至少兩個字母與發音，都對齊其巧思單詞。
 
 ## 任務類型與流程對照
 
-主理人Julia會先做 **Phase 0 任務辨析**，再從 21 條 Workflow 中選一條；不需要的階段直接略過，不浪費流程。
+Julia（助理吖）會先做 **Phase 0 任務辨析**，再從 21 條 Workflow 中選一條；不需要的階段直接略過，不浪費流程。
 
 | 你說的話 | 任務類型 | 啟動流程 |
 |---------|----------|----------|
@@ -49,7 +51,7 @@ Team 型（多角色協作團隊）· 版本 1.10.25 · 11 位成員
 | 合併 PR／接手上一輪／我要睡覺 | 發布接續 | R 發布與會話接續 |
 | 拆並行任務／跑有界循環／讓 CI 全綠 | 結構化編排 | S 結構化編排與有界循環 |
 | 深度 review PR／安全＋可維護性雙軸 | 深度差異審查 | T 深度差異審查與決策複核 |
-| 找盲點／卡兩次／交付前再確認 | 決策複核 | T 或直調Ed |
+| 找盲點／卡兩次／交付前再確認 | 決策複核 | T 或直調Adam |
 | 對接 ledger／照帳本路由走／從 next_queue 拿任務 | 帳本對接 | U 帳本對接與受控寫入 |
 | 用什麼技術比較好 | 技術咨詢 | B 或直接問Archie |
 
@@ -57,7 +59,7 @@ Team 型（多角色協作團隊）· 版本 1.10.25 · 11 位成員
 
 Web 前端、後端 API、全端應用、CLI／自動化腳本、桌面應用、行動應用、資料處理、AI／LLM 應用、資料庫設計、DevOps／部署。
 
-每種型態都有對應的設計與驗證重點，會由主理人在派工時明確寫給團員，例如 API 重契約與錯誤碼、AI 應用重幻覺防護與成本、CLI 重冪等性與輸出格式。
+每種型態都有對應的設計與驗證重點，會由助理吖在派工時明確寫給團員，例如 API 重契約與錯誤碼、AI 應用重幻覺防護與成本、CLI 重冪等性與輸出格式。
 
 ## 選配方法論：本體驅動建模
 
@@ -83,7 +85,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 - **人工確認門禁**：每階段用固定格式提問並硬暫停等確認；A 類自動補全、B 類（企業專屬）必須確認，有 `[待確認]` 不得標記完整
 - **10 步構建流水線**：從七模型 YAML 到 DDL、服務層、權限、流程引擎、頁面路由、AI 對話框（含唯讀 SQL 安全邊界）、全鏈路聯調與驗收
 
-觸發方式：直接說「幫我開發一個 XX 管理系統」或「做本體驅動開發」，主理人會走 **Workflow L**：Remy需求探索和人工確認 → Archie七模型 → Mark構建 `code-app/` → Vera追溯驗收。
+觸發方式：直接說「幫我開發一個 XX 管理系統」或「做本體驅動開發」，助理吖會走 **Workflow L**：Remy需求探索和人工確認 → Archie七模型 → Mark構建 `code-app/` → Vera追溯驗收。
 
 兩個 Skill 分工：`ontology-modeling` 管建模細節，`ontology-driven-dev` 管端到端管線與工程落地。技術底座原始碼不內嵌，使用時從原始 repo 取得。
 
@@ -154,15 +156,15 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | 新 Skill | 吸收來源 | 做什麼 | 主責成員 |
 |---------|---------|-------|---------|
 | `structured-orchestration` | `orchestrate`＋`ralph-loop`＋`cursor-team-kit/loop-on-ci`（MIT） | Planner／Worker／Verifier 職責邊界、逐字交接、五級 verifier 證據、完成承諾＋迭代上限、失敗模式與 Andon、`gh pr checks` CI 迴圈 | Julia（編排）＋Ship（CI） |
-| `deep-diff-review` | `thermos`＋`dyl-stack`（MIT） | 正確性／安全與結構／可維護性雙軸平行審查、code judo／1k 行／spaghetti 尺標、去重後最多 7 則可貼 comment 與 🟢／🟡／🔴 | Vera＋Archie，Ed複核重大發現 |
-| `decision-gates` | `advisor`＋`dyl-stack`（MIT） | 重大決策／卡兩次／完成前四類檢查點、唯讀 `Verdict / Why / Recommendations / Risks / Answers / Confidence`、The Algorithm、根因句、合併與 taste veto 紀律 | Ed |
+| `deep-diff-review` | `thermos`＋`dyl-stack`（MIT） | 正確性／安全與結構／可維護性雙軸平行審查、code judo／1k 行／spaghetti 尺標、去重後最多 7 則可貼 comment 與 🟢／🟡／🔴 | Vera＋Archie，Adam複核重大發現 |
+| `decision-gates` | `advisor`＋`dyl-stack`（MIT） | 重大決策／卡兩次／完成前四類檢查點、唯讀 `Verdict / Why / Recommendations / Risks / Answers / Confidence`、The Algorithm、根因句、合併與 taste veto 紀律 | Adam |
 | `agent-friendly-cli` | `cli-for-agent`（MIT） | 非互動 flag、分層 help 與範例、stdin／pipeline、可行動錯誤、冪等、`--dry-run`、JSON 輸出與退出碼 | Mark＋Archie |
 
-新增第十位成員**Ed（決策顧問）**：他不寫程式、不開 PR、不合併，只在昂貴或不可逆之前給第二意見。他的建議不能覆蓋人工確認門禁、Vera `PASS` 或不可逆動作確認——這是本團隊刻意設定的優先序。
+新增第十位成員**Adam（決策顧問）**：他不寫程式、不開 PR、不合併，只在昂貴或不可逆之前給第二意見。他的建議不能覆蓋人工確認門禁、Vera `PASS` 或不可逆動作確認——這是本團隊刻意設定的優先序。
 
 **四個最值得吸收的紀律**：
 
-- **Planner 不寫程式，Worker 不互聯，Verifier 不改目標原始碼**。`orchestrate` 用逐字 handoff 取代共享狀態，讓平行任務可以收斂而不靠全域協調；下游需要上游資訊就宣告依賴，由主理人轉交。
+- **Planner 不寫程式，Worker 不互聯，Verifier 不改目標原始碼**。`orchestrate` 用逐字 handoff 取代共享狀態，讓平行任務可以收斂而不靠全域協調；下游需要上游資訊就宣告依賴，由助理吖轉交。
 - **完成要有承諾與上限**。Ralph Loop 的同一提示詞反覆迭代、只能在工作真的完成時輸出承諾；到上限就如實回報未完成，防止 agent 為了結案說謊。Verifier 的 `verifier-blocked` 也禁止把環境故障偽裝成通過。
 - **深度審查要雙軸、要只罵 diff、要少而準**。Thermos 把 bug／安全／devex／feature gate 與可維護性分開；dyl-stack 把發現壓縮成最多 7 則可貼 comment 與一個燈號，且永遠不貼到 PR、不 approve、不合併。
 - **先問需求、先刪除、再優化**。`The Algorithm` 與 `Root cause: X because Y` 補上 pstack 的根因紀律：null guard、retry、sleep、skip、snapshot 更新在根因句成立前都只是症状修復。
@@ -171,7 +173,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 ## 選配協定：ledger-driven-dev 帳本橋接
 
-第十一位成員**Luca（帳本對接官）**與第十八套 Skill `ledger-bridge`，把 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev)（MIT，Copyright 2026 Ledger-Driven Dev contributors）的治理能力接進 Julia 的執行鏈。這不是把兩邊合併，而是一層**只讀薄橋**：
+第十一位成員**Liam（帳本對接官）**與第十八套 Skill `ledger-bridge`，把 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev)（MIT，Copyright 2026 Ledger-Driven Dev contributors）的治理能力接進 Julia 的執行鏈。這不是把兩邊合併，而是一層**只讀薄橋**：
 
 | 交接物件 | 用途 |
 |---------|------|
@@ -182,7 +184,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 **ledger-driven-dev 倉庫本身零改動**：不改 schema、不改 31 條不變量、不加新專家、不複製 24 個 Skill。需要在目標專案做的是一次性的治理接入：能力碼、`verify_ledger`、Agent 註冊與測試證據綁定。
 
-門禁優先序見 `skills/self-evolution/SKILL.md` §禁區（唯一聲明點）；Luca 依該節判斷，且只讀、只翻譯、只準備；不得帶 `--apply` 執行寫入，也不得把 ledger JSON 複製成 julia-dev 內的第二份事實源。ledger v2.24–v2.25 對接後新增四條紀律：**證據降級條款**（工具指紋漂移使既有 `verified` 回落 `declared`，須重跑產證）、**文檔寫入路由**（治理項目 `docs/**` 必經 intent，成員不得直寫）、**門禁口徑 0≠n/a**（`stale_unknown` 單列，缺鍵 fail-closed）、**Preflight 加查 `upgrade verify` 與資產指紋**（ledger 更新後目標項目需重新批准升級）。方法論濃縮見 `skills/ledger-bridge/SKILL.md`，授權見同目錄 `ATTRIBUTION.md`。
+門禁優先序見 `skills/self-evolution/SKILL.md` §禁區（唯一聲明點）；Liam 依該節判斷，且只讀、只翻譯、只準備；不得帶 `--apply` 執行寫入，也不得把 ledger JSON 複製成 julia-dev 內的第二份事實源。ledger v2.24–v2.25 對接後新增四條紀律：**證據降級條款**（工具指紋漂移使既有 `verified` 回落 `declared`，須重跑產證）、**文檔寫入路由**（治理項目 `docs/**` 必經 intent，成員不得直寫）、**門禁口徑 0≠n/a**（`stale_unknown` 單列，缺鍵 fail-closed）、**Preflight 加查 `upgrade verify` 與資產指紋**（ledger 更新後目標項目需重新批准升級）。方法論濃縮見 `skills/ledger-bridge/SKILL.md`，授權見同目錄 `ATTRIBUTION.md`。
 
 ## v1.9.0：接縫修補
 
@@ -190,7 +192,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 | 機制 | 解決的缺口 | 落點 |
 |------|-----------|------|
-| **足跡規範（footprint）** | 三處引用足跡卻無格式、無落點、無責任人 | 主理人 SOP「足跡規範」＋Vera／Ship／Ed MD |
+| **足跡規範（footprint）** | 三處引用足跡卻無格式、無落點、無責任人 | 助理吖 SOP「足跡規範」＋Vera／Ship／Adam MD |
 | **契約唯一入口** | `intent.json` 與Julia任務契約雙寫，誰為準未定 | Phase 0.5＋Workflow U＋ledger-bridge 硬規則 8 |
 | **PASS 分級** | 聊天式 `PASS` 與 ledger `verified` 混用導致含金量通脹 | Phase 4＋ledger-bridge 硬規則 10；治理專案一律 `verified-PASS` |
 | **解阻（Andon）** | fail-closed 一路「停」，但停了之後無恢復路徑 | ledger-bridge「解阻」節＋嚴禁行為；卡兩次必須向使用者 Andon |
@@ -200,7 +202,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 ## 進化機制：受控自我進化
 
-成員是每次會話臨時 spawn 的執行者，沒有跨會話記憶——真正能進化的載體只有專家包文件本身。因此進化不採用自由自我修改，而是六步回路：**成員提案（重複 ≥2 次才夠格）→ Ed 唯讀複核 → 人拍板（唯一生效門）→ 主理人執行修改 → `bash scripts/check.sh` 全綠 → `git commit`（一次生效 = 一個 commit）→ patch 版本 +1；不存在 `validate_expert` / `register_expert` 命令 → 進化日誌登記**。
+成員是每次會話臨時 spawn 的執行者，沒有跨會話記憶——真正能進化的載體只有專家包文件本身。因此進化不採用自由自我修改，而是六步回路：**成員提案（重複 ≥2 次才夠格）→ Adam 唯讀複核 → 人拍板（唯一生效門）→ 助理吖執行修改 → `bash scripts/check.sh` 全綠 → `git commit`（一次生效 = 一個 commit）→ patch 版本 +1；不存在 `validate_expert` / `register_expert` 命令 → 進化日誌登記**。
 
 - 提案固定七段格式，必須附可驗證證據；「修改內容」用 delta 格式（`ADDED`／`MODIFIED`／`REMOVED`，行為類改動寫成 Requirement＋Scenario 並列出送達角色檔，每個 Scenario 宣告檢查方式）；規則修改採合併替換不堆疊
 - 禁區（嚴禁行為、門禁優先序、成員邊界、四類交接對象）只能由人主動修改，成員不可提案
@@ -212,7 +214,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 - **結構化交接**：階段間以 PRD／設計文件／變更摘要／測試報告交接，不靠口述
 - **增量安全修改**：既有系統改動先做影響分析，保留向後相容
 - **多型態驗證**：Vera（QA）依 Web／API／數據／AI 調整測試方式，修改類任務必做回歸
-- **明確品質關卡**：Vera給出 `PASS`／`FAIL` 與證據，主理人不得代寫或軟化結論
+- **明確品質關卡**：Vera給出 `PASS`／`FAIL` 與證據，助理吖不得代寫或軟化結論
 - **人工確認門禁**：Workflow L 的需求探索逐階段提問並暫停等確認，杜絕 AI 自行假設企業專屬規則
 - **源碼逆向**：Workflow M 全量基線＋功能穿透鏈＋覆蓋對帳，把隱藏功能與資料庫映射一併挖出
 - **交付敘事**：Workflow N 把驗證通過的成果做成動作式標題的單檔 HTML 簡報
@@ -220,17 +222,17 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 - **嚴謹工程**：Workflow Q 以執行期證據取代自我回報，Workflow R 只落地通過驗證的連續區段
 - **結構化編排**：Workflow S 用 worker／verifier 交接與有界循環推進大型任務，CI 以 `gh pr checks` 為準
 - **深度差異審查**：Workflow T 雙軸審查 diff，只輸出最多 7 則可貼 comment 與一個燈號，不貼 PR、不 approve
-- **決策第二意見**：Ed在重大決策、卡兩次與完成前給唯讀判決，並用 The Algorithm 與根因句擋掉症状修復
-- **帳本對接**：Workflow U 用Luca串接 ledger 的復述門、專家路由、任務卡、證據分級與受控寫入，避免雙重路由與第二事實源
+- **決策第二意見**：Adam在重大決策、卡兩次與完成前給唯讀判決，並用 The Algorithm 與根因句擋掉症状修復
+- **帳本對接**：Workflow U 用Liam串接 ledger 的復述門、專家路由、任務卡、證據分級與受控寫入，避免雙重路由與第二事實源
 - **AI 評估雙基線**：Workflow K 進入實作前固化 golden set、版本號與成本預算，Phase 4 必須「效果＋成本」一起交付，缺一即 FAIL
 - **系統級安全清單**：上線前由Vera跑 secrets／依賴許可證／PII／權限／威脅建模／無障礙六項檢查，🔴 未釋清Ship不得落地；威脅建模摘要是Archie設計文件的必含節
 - **環境腳本有主**：launch／doctor／drive／evidence 等環境與取證腳本由 Mark 長期維護，環境故障先修腳本，不作為驗證藉口
-- **受控自我進化**：成員提案、Ed 複核、人拍板、主理人執行；git commit 即回滾點，進化全程可追溯
-- **內部體檢（Workflow V）**：機械自查（ledger spec_check 九判據）→ Vera 抽驗日誌與 dist → Knox 掃規矩冗餘（`scripts/knox_scan.py`）→ Ed 裁決必修/豁免/緩議 → 走進化提案；觸發＝操作人要求／minor 累計 +5／大版本前，未觸發不空跑
+- **受控自我進化**：成員提案、Adam 複核、人拍板、助理吖執行；git commit 即回滾點，進化全程可追溯
+- **內部體檢（Workflow V）**：機械自查（ledger spec_check 九判據）→ Vera 抽驗日誌與 dist → Knox 掃規矩冗餘（`scripts/knox_scan.py`）→ Adam 裁決必修/豁免/緩議 → 走進化提案；觸發＝操作人要求／minor 累計 +5／大版本前，未觸發不空跑
 - **規劃期第一性原理分解**：Remy對每條需求標註「硬約束／慣例」歸類（慣例必附依據），Archie設計文件必含「基本事實表」（各註來源），類比式設計在規劃期即被攔截
 - **操作人模式可切換**：門外漢／標準／專家三檔，Phase 0 聲明、隨時切換；門外漢模式附白話摘要與行為驗收清單、技術決策代勞 opt-out；不可逆門禁與測試門任何模式都不放鬆
 - **門外漢模式五護欄**：模式探測（偏門外漢語言主動建議切換）、代勞決策清單（人話記錄、可逐條翻案）、人話交接卡（成品位置＋使用說明＋回訪召喚語）、快捷回覆提問（A/B 選項可一句答完）、「感覺不對」有效信號通道
-- **協作鐵律**：主理人親自建團、所有資訊經主理人中轉、團員不互相直連
+- **協作鐵律**：助理吖親自建團、所有資訊經助理吖中轉、團員不互相直連
 
 ## 使用示例
 
@@ -248,7 +250,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 - 這串 PR 都綠燈了，幫我驗證後由底層往上合併，並告訴我停在哪個上限。
 - 把這個大任務拆成 worker／verifier，跑一個有完成承諾與上限的循環，最後給我交接紀錄。
 - 深度 review 這個 PR：安全與可維護性分開看，只給我最多 7 則可貼的 comment 和一個燈號。
-- 我卡在同一個錯誤兩次了，請Ed讀證據後給第二意見，並先用 The Algorithm 問需求。
+- 我卡在同一個錯誤兩次了，請Adam讀證據後給第二意見，並先用 The Algorithm 問需求。
 - 對接這個專案的 ledger，照 route 找負責人，從 next_queue 拿一張卡給我。
 - 把Vera的測試證據換算成 ledger 的 verified，準備批准包但先不要寫入。
 
@@ -271,7 +273,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 ## 開發迭代史
 
-本專家包的進化全部來自四個渠道：使用者拍板、缺口評估走查、實測回灌、外部開源吸收，並一律走「提案 → Ed 複核 → 人拍板 → 主理人執行 → commit」的受控回路。從包建立期（v1.0–v1.8.x）、接縫修補（v1.9.0）、實測回灌（v1.9.1）、制度化期（v1.10.0–1.10.2）、可用性期（v1.10.3–1.10.5）、發行與治理期（v1.10.6–1.10.8）到命名與文檔期（v1.10.9–1.10.10）的完整敘事、各版本來源與歷史教訓清單，見 [`docs/iteration-history.md`](docs/iteration-history.md)；逐條變更記錄見 [`docs/evolution-log.md`](docs/evolution-log.md)。
+本專家包的進化全部來自四個渠道：使用者拍板、缺口評估走查、實測回灌、外部開源吸收，並一律走「提案 → Adam 複核 → 人拍板 → 助理吖執行 → commit」的受控回路。從包建立期（v1.0–v1.8.x）、接縫修補（v1.9.0）、實測回灌（v1.9.1）、制度化期（v1.10.0–1.10.2）、可用性期（v1.10.3–1.10.5）、發行與治理期（v1.10.6–1.10.8）到命名與文檔期（v1.10.9–1.10.10）的完整敘事、各版本來源與歷史教訓清單，見 [`docs/iteration-history.md`](docs/iteration-history.md)；逐條變更記錄見 [`docs/evolution-log.md`](docs/evolution-log.md)。
 
 ## 致謝
 
@@ -291,7 +293,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | [open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) | open-knowledge-format contributors（Google） | Apache 2.0 | okf-format／generate／consume |
 | [visual-model](https://github.com/sharptoolbox/visual-model) | sharptoolbox | CC BY 4.0 | visual-model |
 | [consulting-html-ppt](https://github.com/sharptoolbox/consulting-html-ppt) | sharptoolbox | 未宣告授權 | consulting-html-ppt（僅吸收方法要點，未複製模板或素材） |
-| [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Luca 角色 |
+| [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Liam 角色 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Fission AI Inc | MIT | self-evolution 的 delta 提案格式、行為契約單元與檢查宣告（CLI 與 `openspec/` 目錄不內嵌） |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | Dietrich Gebert | MIT | pstack-principles 的捷徑債務標記（`shortcut:`／`no-trigger`）與收尾透明度（提示詞、命令與基準資料不內嵌） |
 
@@ -304,7 +306,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | 發行目錄 | 平台 | 形態 | 適配方式 |
 |----------|------|------|----------|
 | `dist/claude-code/` | Claude Code | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋19 skills＋`/julia` 指令 |
-| `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Ed／Vera 轉為自我複核帽與實跑測試帽 |
+| `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Adam／Vera 轉為自我複核帽與實跑測試帽 |
 | `dist/cursor/` | Cursor | Solo 變體 | `.cursor/rules/julia-dev.mdc`（`alwaysApply`）＋`roles/`＋`skills/` |
 | `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |
 
@@ -312,7 +314,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 ## 與 ledger-driven-dev 的邊界分工
 
-兩個項目聯合使用時的邊界原則（2026-11-25 拍板）：**「真相與規則」歸 ledger，「人與流程」歸 julia**。判定準繩：凡關於證據語義、門禁口徑、帳本契約、文檔生命週期的能力，在 ledger 側實現並隨其版本升級；凡關於角色行為、工作流編排、操作人溝通、翻譯層的紀律，在 julia-dev 側實現。兩邊不得互相複製實現——接口只交換四類結構化物件（契約／路由／證據／批准包），橋接層（Luca）只轉述契約、不複製事實源。
+兩個項目聯合使用時的邊界原則（2026-11-25 拍板）：**「真相與規則」歸 ledger，「人與流程」歸 julia**。判定準繩：凡關於證據語義、門禁口徑、帳本契約、文檔生命週期的能力，在 ledger 側實現並隨其版本升級；凡關於角色行為、工作流編排、操作人溝通、翻譯層的紀律，在 julia-dev 側實現。兩邊不得互相複製實現——接口只交換四類結構化物件（契約／路由／證據／批准包），橋接層（Liam）只轉述契約、不複製事實源。
 
 範例：規範型倉庫自查（術語殘留／版本一致／派生漂移／必備檔案／連結解析）屬「可判定規則」，由 ledger 側 `scripts/spec_check.py` 通用實現；本倉庫僅提供配置 `spec_check.json` 並作為首個使用者接入，不自建第二套檢查器。
 

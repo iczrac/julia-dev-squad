@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('agents/release-engineer.md')
 REQUIRED_ANCHORS = ['# 發布工程師 - Ship', '## 核心能力', '## 工作流程']
-MIN_CHARS = 937
+MIN_CHARS = 938
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

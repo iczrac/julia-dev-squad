@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('agents/engineer.md')
 REQUIRED_ANCHORS = ['# 工程師 - Mark', '## 核心能力', '## 工作流程']
-MIN_CHARS = 1282
+MIN_CHARS = 1283
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

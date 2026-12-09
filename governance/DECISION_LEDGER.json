@@ -2,7 +2,7 @@
   "ledger_version": "1.0",
   "title": "Julia Dev Squad（执行层专家团） 决策与能力账本",
   "purpose": "单一事实源：决策、裁决、待办及能力索引的唯一写入点。",
-  "last_updated": "2026-12-04 13:45 HKT",
+  "last_updated": "2026-12-09 16:47 HKT",
   "owner": "待定",
   "provenance": {
     "mode": "adopt",
@@ -4930,7 +4930,7 @@
   },
   "capability_model": {
     "version": "1.0",
-    "generated_at": "2026-12-04 13:45 HKT",
+    "generated_at": "2026-12-09 16:47 HKT",
     "generator": "templates/build_capability_model.py",
     "purpose": "统一能力编码 + 可复算完成度 + 嵌套组件树 + 文档索引，供规划与编码代理消费。",
     "coding_spec": {
@@ -5028,7 +5028,7 @@
             "caps": [
               {
                 "code": "JULIA.TEAM.GOV.01",
-                "name": "Julia（团队主理人/总编排）",
+                "name": "Julia（团队助理吖/总编排）",
                 "domain": "GOV",
                 "level": 4,
                 "level_code": "L4",
@@ -5056,8 +5056,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5161,7 +5161,7 @@
               },
               {
                 "code": "JULIA.TEAM.GOV.02",
-                "name": "Ed（决策顾问/裁决）",
+                "name": "Adam（决策顾问/裁决）",
                 "domain": "GOV",
                 "level": 4,
                 "level_code": "L4",
@@ -5189,8 +5189,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5269,7 +5269,7 @@
               },
               {
                 "code": "JULIA.TEAM.GOV.03",
-                "name": "Luca（ledger 联络官）",
+                "name": "Liam（ledger 联络官）",
                 "domain": "GOV",
                 "level": 4,
                 "level_code": "L4",
@@ -5297,8 +5297,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5405,8 +5405,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5492,8 +5492,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5579,8 +5579,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5666,8 +5666,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5753,8 +5753,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5855,8 +5855,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -5942,8 +5942,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6029,8 +6029,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6194,8 +6194,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6281,8 +6281,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6368,8 +6368,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6455,8 +6455,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6542,8 +6542,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6629,8 +6629,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6716,8 +6716,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6803,8 +6803,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6890,8 +6890,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -6977,8 +6977,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7064,8 +7064,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7151,8 +7151,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7238,8 +7238,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7325,8 +7325,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7412,8 +7412,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7499,8 +7499,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7586,8 +7586,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7673,8 +7673,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -7760,8 +7760,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -8212,8 +8212,8 @@
                   "matched_tests": [
                     "test_doc_contracts.py"
                   ],
-                  "report_at": "2026-12-04 13:44 HKT",
-                  "report_label": "project"
+                  "report_at": "2026-12-09 16:47 HKT",
+                  "report_label": "unit"
                 },
                 "binding_status": "bound",
                 "next_level": 5,
@@ -10039,7 +10039,7 @@
             "id": "cap:JULIA.TEAM.GOV.01",
             "kind": "capability",
             "code": "JULIA.TEAM.GOV.01",
-            "label": "Julia（团队主理人/总编排）",
+            "label": "Julia（团队助理吖/总编排）",
             "status": {
               "level": 4,
               "tier": "verified",
@@ -10159,7 +10159,7 @@
             "id": "cap:JULIA.TEAM.GOV.02",
             "kind": "capability",
             "code": "JULIA.TEAM.GOV.02",
-            "label": "Ed（决策顾问/裁决）",
+            "label": "Adam（决策顾问/裁决）",
             "status": {
               "level": 4,
               "tier": "verified",
@@ -10279,7 +10279,7 @@
             "id": "cap:JULIA.TEAM.GOV.03",
             "kind": "capability",
             "code": "JULIA.TEAM.GOV.03",
-            "label": "Luca（ledger 联络官）",
+            "label": "Liam（ledger 联络官）",
             "status": {
               "level": 4,
               "tier": "verified",

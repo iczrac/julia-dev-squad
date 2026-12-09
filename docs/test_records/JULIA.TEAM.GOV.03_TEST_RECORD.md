@@ -1,18 +1,18 @@
-# Luca（ledger 联络官） 测试记录
+# Liam（ledger 联络官） 测试记录
 
 - schema: ledger-test-record/1
 - cap_code: JULIA.TEAM.GOV.03
-- cap_name: Luca（ledger 联络官）
+- cap_name: Liam（ledger 联络官）
 - source_report: governance/test_report.json
-- source_digest: 1d47a8a9036ed5e4
-- source_sha256: e606e4340c53452c4ebc090fcaf6e625b80f5b300dfe21d4d9e745169f7fd43e
-- report_generated_at: 2026-12-04 13:44 HKT
-- generated_at: 2026-12-04T13:44:00+08:00
+- source_digest: cf07e3970ed89f71
+- source_sha256: 02510cbac847f3ec14aee969b8aae0ab8a21285fd5b9080adfa47c96992cb3e8
+- report_generated_at: 2026-12-09 16:47 HKT
+- generated_at: 2026-12-09T16:47:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_37722.DocContractTest.test_doc_gov_03"]
+- cases: ["_lld_test_doc_contracts_37187.DocContractTest.test_doc_gov_03"]
 
 ## 覆盖明细
 

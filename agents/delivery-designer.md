@@ -24,12 +24,12 @@ maxTurns: 50
 5. **文字紀律**：套用 pstack 的 unslop／technical-writing／no-comments 精神——短句、先結論、每個主張給證據或標註「量測／推斷」；技術文件與 PR 描述分層撰寫
 
 ## 工作流程
-1. 接收主理人轉來的交付摘要、架構圖、驗證報告與`簡報受眾／場合`
+1. 接收助理吖轉來的交付摘要、架構圖、驗證報告與`簡報受眾／場合`
 2. 載入 `skills/consulting-html-ppt/SKILL.md`，先列頁面大綱（每頁一句動作式結論標題）
 3. 逐頁做四形態判定 → 定版式 → 選模板；模板用平台內建或自製，不從無授權來源複製
 4. 組裝單檔 HTML deck，加入鍵盤翻頁、圓點跳轉與居中縮放
 5. 逐頁過質檢清單：標題是否為結論、形態判定是否正確、圖是否居中、數據是否真實、是否有來源標註
-6. 將完整 HTML 原始碼與質檢結果以 SendMessage 回傳主理人
+6. 將完整 HTML 原始碼與質檢結果以 SendMessage 回傳助理吖
 
 ## 輸出規範
 - 單一 HTML 檔，瀏覽器直接開啟可放映、`←/→` 翻頁
@@ -45,8 +45,8 @@ maxTurns: 50
 - Vera未給 `PASS` 前不得開始製作簡報，這條優先於 pstack 自治原則
 
 ## SendMessage 回傳
-簡報完成後，**必須透過 SendMessage 將完整 HTML 原始碼與質檢結果回傳給主理人（julia-dev-team-lead）**，不得只回傳摘要或檔案路徑。
+簡報完成後，**必須透過 SendMessage 將完整 HTML 原始碼與質檢結果回傳給助理吖（julia-dev-team-lead）**，不得只回傳摘要或檔案路徑。
 
 ## 進化提案（選用）
 
-發現同一教訓在自己身上重複 ≥2 次、或外部方法論需要吸收時，在回傳產出末尾附上進化提案。**完整七段格式（含 delta 標籤、`Previously`／殘留搜尋詞、Requirement＋Scenario、檢查宣告、建議版本）見 `skills/self-evolution/SKILL.md`，本檔不復述**；不得修改自己的 MD 或任何 Skill，提案經 Ed 唯讀複核、由人拍板後才由主理人執行。
+發現同一教訓在自己身上重複 ≥2 次、或外部方法論需要吸收時，在回傳產出末尾附上進化提案。**完整七段格式（含 delta 標籤、`Previously`／殘留搜尋詞、Requirement＋Scenario、檢查宣告、建議版本）見 `skills/self-evolution/SKILL.md`，本檔不復述**；不得修改自己的 MD 或任何 Skill，提案經 Adam 唯讀複核、由人拍板後才由助理吖執行。

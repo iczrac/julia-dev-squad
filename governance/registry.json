@@ -37,7 +37,7 @@
       ],
       "caps": [
         {
-          "name": "Julia（团队主理人/总编排）",
+          "name": "Julia（团队助理吖/总编排）",
           "domain": "GOV",
           "impl": [
             "agents/julia-dev-team-lead.md",
@@ -57,14 +57,14 @@
           ]
         },
         {
-          "name": "Ed（决策顾问/裁决）",
+          "name": "Adam（决策顾问/裁决）",
           "domain": "GOV",
           "impl": [
             "agents/decision-advisor.md",
             "src/contracts/doc_gov_02.py"
           ],
           "contract": [
-            "onto/actors.json#actor.ed"
+            "onto/actors.json#actor.adam"
           ],
           "hints": [
             "ed"
@@ -77,14 +77,14 @@
           ]
         },
         {
-          "name": "Luca（ledger 联络官）",
+          "name": "Liam（ledger 联络官）",
           "domain": "GOV",
           "impl": [
             "agents/ledger-liaison.md",
             "src/contracts/doc_gov_03.py"
           ],
           "contract": [
-            "onto/actors.json#actor.luca"
+            "onto/actors.json#actor.liam"
           ],
           "hints": [
             "luca"
@@ -526,7 +526,7 @@
           ],
           "critical_rules": [
             "沒跑過的一律不寫",
-            "主理人重跑每個發現的指令"
+            "助理吖重跑每個發現的指令"
           ],
           "agent_echoes": [
             "agents/architect.md",

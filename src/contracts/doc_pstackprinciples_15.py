@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/pstack-principles/SKILL.md')
 REQUIRED_ANCHORS = ['# pstack 工程原則（濃縮版）', '## 何時用', '## 使用紀律']
-MIN_CHARS = 1156
+MIN_CHARS = 1157
 CRITICAL_RULES = ['每次交付回覆的末尾補一行「略過了什麼／沒查什麼、需要你知道的風險」', '信任边界校验、防数据丢失、安全、无障碍、用户明确要求的东西永远不在可标 shortcut 的范围内', '門禁優先序見 `skills/self-evolution/SKILL.md`']
 AGENT_ECHOES = ['agents/engineer.md', 'agents/julia-dev-team-lead.md']
 

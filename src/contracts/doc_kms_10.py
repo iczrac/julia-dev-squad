@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('agents/knowledge-curator.md')
 REQUIRED_ANCHORS = ['# 知識管理師 - Knox', '## 核心能力', '## 工作流程']
-MIN_CHARS = 878
+MIN_CHARS = 879
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

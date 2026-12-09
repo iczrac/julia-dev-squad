@@ -129,9 +129,9 @@
       }
     },
     {
-      "id": "actor.ed",
-      "name": "Ed",
-      "aliases": [],
+      "id": "actor.adam",
+      "name": "Adam",
+      "aliases": ["Ed"],
       "kind": "specialist",
       "file": "decision-advisor",
       "platforms": {
@@ -143,9 +143,9 @@
       }
     },
     {
-      "id": "actor.luca",
-      "name": "Luca",
-      "aliases": [],
+      "id": "actor.liam",
+      "name": "Liam",
+      "aliases": ["Luca"],
       "kind": "specialist",
       "file": "ledger-liaison",
       "platforms": {

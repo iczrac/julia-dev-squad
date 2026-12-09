@@ -2,7 +2,7 @@
 
 这是「把教训编进结构」的测试版：Workflow V 曾把 Knox 写成纸面角色，长期没有
 可执行脚本；此后任何机械角色若只剩文字、或引用不存在的工具，测试必须失败。
-人类判断角色（Vera/Ed/Julia）不强求脚本，但必须在本文件显式登记理由。
+人类判断角色（Vera/Adam/Julia）不强求脚本，但必须在本文件显式登记理由。
 """
 from __future__ import annotations
 
@@ -16,11 +16,11 @@ TEAM = REPO / "agents" / "julia-dev-team-lead.md"
 LEDGER = Path(os.environ.get("JULIA_LEDGER_ROOT",
                              str(REPO.parent / "ledger-driven-dev")))
 
-EXPECTED_ROLES = {"機械自查", "Vera", "Knox", "Ed", "Julia"}
+EXPECTED_ROLES = {"機械自查", "Vera", "Knox", "Adam", "Julia"}
 HUMAN_ONLY = {
     "Vera": "抽验需判断证据新鲜度与 dist 一致性，非纯脚本动作",
-    "Ed": "不可逆前的第二意见只能由顾问裁决",
-    "Julia": "汇编与人拍板由主理人执行",
+    "Adam": "不可逆前的第二意见只能由顾问裁决",
+    "Julia": "汇编与人拍板由助理吖执行",
 }
 
 SECTION_RE = re.compile(r"^### Workflow V：.*?$(.*?)(?=^---$)", re.M | re.S)
@@ -72,7 +72,7 @@ SYNTHETIC = """### Workflow V：內部體檢（測試夾具）
 1. **機械自查**：跑 `spec_check.py`
 2. **Vera**：抽驗
 3. **Knox**：跑 `scripts/knox_scan.py`
-4. **Ed**：裁決
+4. **Adam**：裁決
 5. **Julia**：汇編
 ---
 """

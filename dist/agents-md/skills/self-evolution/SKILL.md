@@ -1,6 +1,6 @@
 ---
 name: self-evolution
-description: "Controlled self-evolution loop: members propose capability-doc amendments with evidence and repeat-failure gate, Ed reviews read-only, the human approves as the only effect gate, the lead executes edits with one green `bash scripts/check.sh` → `git commit` → patch version bump (no validate/register commands)."
+description: "Controlled self-evolution loop: members propose capability-doc amendments with evidence and repeat-failure gate, Adam reviews read-only, the human approves as the only effect gate, the lead executes edits with one green `bash scripts/check.sh` → `git commit` → patch version bump (no validate/register commands)."
 ---
 
 # 受控自我進化
@@ -14,7 +14,7 @@ description: "Controlled self-evolution loop: members propose capability-doc ame
 1. **重複門**：同一教訓在同一成員身上重複出現 ≥2 次（對齊「卡兩次」紀律）
 2. **外部輸入**：使用者要求吸收新方法論或修正流程
 3. **主動邀請**：使用者明確要求成員反思並提案
-4. **體檢裁決**：Workflow V 內部體檢中 Ed 裁定為「必修」的發現（裁決替代重複門；「緩議」項不具備資格，累計重複後走重複門）
+4. **體檢裁決**：Workflow V 內部體檢中 Adam 裁定為「必修」的發現（裁決替代重複門；「緩議」項不具備資格，累計重複後走重複門）
 
 ## 提案格式（固定七段）
 
@@ -37,16 +37,16 @@ description: "Controlled self-evolution loop: members propose capability-doc ame
   - 送達角色檔：<agents/*.md／skills/*；行為類改動必填>
   - 檢查：<Scenario → check.sh stage／測試，或 人工（Workflow V）>
 - 回滾方式：對應的還原操作（git revert 範圍）
-- 影響評估：影響哪些 Workflow／Skill／成員，是否觸碰禁區；**是否觸碰 ledger 契約**（改動 PASS 語義／證據格式／寫入邊界的提案必須註明受影響的能力碼與不變量，Ed複核時加查此項）
+- 影響評估：影響哪些 Workflow／Skill／成員，是否觸碰禁區；**是否觸碰 ledger 契約**（改動 PASS 語義／證據格式／寫入邊界的提案必須註明受影響的能力碼與不變量，Adam複核時加查此項）
 - 建議版本：patch 版本號建議
 ```
 
 ## 回路（六步，只有第 3 步能生效）
 
 1. **成員提案**：按七段格式附加在產出末尾；不改文件
-2. **Ed 複核**：唯讀判決——建議採納／拒絕／需修改＋理由；判決不等於批准
+2. **Adam 複核**：唯讀判決——建議採納／拒絕／需修改＋理由；判決不等於批准
 3. **人拍板**：使用者批准／拒絕／要求修改。**這是唯一生效門，任何其他角色都不能代替**
-4. **Julia 執行**：只有主理人修改檔案；修改採「合併替換」不堆疊追加；批准前不動任何文件；按 delta 逐條執行——`ADDED` 行為紀律必須寫進提案列出的全部送達角色檔（2026-11-27 實測教訓：紀律只寫在 Skill，Mark／Vera 讀不到）；`REMOVED` 以其殘留搜尋詞對 `agents/*.md` 與 `skills/*/SKILL.md` 全文搜尋，0 命中才算完成（2026-11-24 實測教訓：改名後第二輪才清掉漏換）
+4. **Julia 執行**：只有助理吖修改檔案；修改採「合併替換」不堆疊追加；批准前不動任何文件；按 delta 逐條執行——`ADDED` 行為紀律必須寫進提案列出的全部送達角色檔（2026-11-27 實測教訓：紀律只寫在 Skill，Mark／Vera 讀不到）；`REMOVED` 以其殘留搜尋詞對 `agents/*.md` 與 `skills/*/SKILL.md` 全文搜尋，0 命中才算完成（2026-11-24 實測教訓：改名後第二輪才清掉漏換）
 5. **驗證生效**：`bash scripts/check.sh` 全綠（含 ledger `spec_check` 與本倉 Knox／角色可執行性測試）→ `git commit`（一次生效 = 一個 commit，即回滾點）→ patch 版本 +1。不存在 `validate_expert` / `register_expert` 命令，不得以裸名冒充可執行步骤
    - **提交原子口徑（沿用 ledger `RELEASE_CHECKLIST.md`）**：commit 邊界 = `bash scripts/check.sh` 全綠的狀態；權威源與派生物（`dist/`、`src/contracts/`、`governance/test_report.json`、`governance/index.html`）必須同一 commit，不按主題拆、按派生一致性拆；機器可判定的邊界是發版／回滾邊界（版本錨 + tag 或當前全綠 HEAD），不要求每個中間 commit 各自全綠；中間非綠狀態必須如實記錄且不得當回滾點。「一個 commit 一個決策」不可機器判定，不做硬要求。
    - **發版邏輯原子**：版本錨 + tag；`python3 ../ledger-driven-dev/scripts/spec_check.py --target .` 的 `compat`／`release_tag` 判據已 fail-closed。跨倉物理原子在 Git 不存在，明確放棄；`compat` 讀兄弟倉工作樹 `METHOD_VERSION`（非 tag），tag 提交順序仍是人工紀律，不得宣稱已機器強制。注意：此跨倉命令的路徑前綴（`../` 開頭）**不在 `executable_claims` 掃描前綴**（`scripts/`、`governance/`、`tests/`）內，零命中代表「沒被掃到」而非「已驗證」；其真實存在性由 `bash scripts/check.sh` 的 `stage_spec` 實際執行時保證，不得把 claims 零命中當作這條命令的背書。
@@ -62,7 +62,7 @@ description: "Controlled self-evolution loop: members propose capability-doc ame
 ## 硬紀律
 
 - 成員不得修改自己的 MD 或任何 Skill；進化只能以提案形式存在
-- Ed 的複核判決不得代替人的批准
+- Adam 的複核判決不得代替人的批准
 - 提案未過驗證不得註冊生效；驗證通過不等於自動合入
 - 規則修改必須合併替換，禁止無限堆疊——SOP 膨脹比 SOP 過時更危險
 - 禁區外的提案也必須走完整回路，沒有「小改免審」

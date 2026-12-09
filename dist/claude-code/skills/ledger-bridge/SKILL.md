@@ -4,7 +4,7 @@
 
 ## 何時用
 
-由Luca（帳本對接官）在Julia派工時使用：
+由Liam（帳本對接官）在Julia派工時使用：
 
 - 使用者明確要求與 ledger 協作，或目標專案已有 `governance/DECISION_LEDGER.json`
 - 需要把人話需求轉成 `intent.json`，或把 `next_queue` 任務卡轉成 Julia 的工作任務
@@ -73,7 +73,7 @@ python3 scripts/work_panel.py --target <P> nodes --json
 - `missing_evidence` → `acceptance` 與 `verify`
 - `docs` → 必讀資料
 - `decisions` / `lessons` → 背景與前人踩過的坑
-- **經驗對照（進化觸發器）**：任務卡的經驗與 julia-dev 現有 Skill／成員規範衝突、或同一經驗重複出現 ≥2 次時，Luca 在交接末尾附**進化提案線索**（格式見 `skills/self-evolution/SKILL.md`；只提案線索，不修改任何檔案）
+- **經驗對照（進化觸發器）**：任務卡的經驗與 julia-dev 現有 Skill／成員規範衝突、或同一經驗重複出現 ≥2 次時，Liam 在交接末尾附**進化提案線索**（格式見 `skills/self-evolution/SKILL.md`；只提案線索，不修改任何檔案）
 - `target_level` → `definition_of_done`（**唯一來源是 registry 人工聲明的 `committed`／`target_level`**；CAPABILITY_INDEX 只是現狀投影，Julia 不得自行推斷或補寫 target_level，v2.24.0 `compare_graphs` 新增 `no_target` 狀態表示「未聲明目標」，不參與對齊與完成度）
 
 不要一次把多張卡塞進同一個 worker。
@@ -119,13 +119,13 @@ python3 scripts/agent_gateway.py --target <P> request --agent <id> --action <act
 
 | ledger 側 | julia-dev 側 | 纪律 |
 |-----------|--------------|------|
-| `expert-router` | Luca＋Julia | 唯讀路由，不寫 |
+| `expert-router` | Liam＋Julia | 唯讀路由，不寫 |
 | `intent-restate` | Julia Phase 0＋Remy任務契約 | 接受標準要碼化 |
 | `project-archaeologist` | Tracey | 源碼盤點可作為草稿素材，不覆蓋既有治理檔 |
 | `greenfield-architect` | Archie | 治理骨架不等於系統架構 |
 | `loop-executor` | Mark／Tracey／Archie | 一卡一 scope，寫入走網關 |
 | `evidence-auditor` | Vera | 只讀驗證，不自己修帳本 |
-| `ledger-steward` | 人工裁決；Ed只給建議 | 橋接角色不代寫決策或經驗 |
+| `ledger-steward` | 人工裁決；Adam只給建議 | 橋接角色不代寫決策或經驗 |
 | `release-steward` | Ship | 解凍／歸檔／退役必須人批准 |
 | `goal-orchestrator` | Julia Workflow S | 方向鎖、預算與停滯檢查照 ledger |
 | OKF／簡報 | Knox／Della | 不併入 ledger 核心 |
@@ -169,7 +169,7 @@ julia-dev 本身是規範型倉庫（主體為 Markdown 規範、無代碼符號
 
 ## 解阻（Andon）
 
-停不是終點。每次 fail-closed 停下，必須向主理人回傳**解阻清單**：阻塞原因、誰能解（人／Remy補 `open_questions`／Luca重路由）、所需動作、已嘗試步驟。按情況處理：
+停不是終點。每次 fail-closed 停下，必須向助理吖回傳**解阻清單**：阻塞原因、誰能解（人／Remy補 `open_questions`／Liam重路由）、所需動作、已嘗試步驟。按情況處理：
 
 | 情況 | 解阻動作 |
 |------|---------|
@@ -178,11 +178,11 @@ julia-dev 本身是規範型倉庫（主體為 Markdown 規範、無代碼符號
 | `verify_ledger` fail | 交Vera修測試或請人裁決；不得軟化結論 |
 | `evidence_binding.inputs=0` | 補齊新鮮證據後重算；在此之前只能稱 `declared` |
 | `agent_gateway` deny | 停，回到 `route_expert` 或請人裁決；**禁止換 id、換動作重試** |
-| 同一阻塞卡兩次 | 主理人向使用者 Andon：事實／選項／建議／需要的決定，四段固定格式 |
+| 同一阻塞卡兩次 | 助理吖向使用者 Andon：事實／選項／建議／需要的決定，四段固定格式 |
 
 ## 硬規則
 
-1. Luca只讀、只翻譯、只準備；不寫帳本、不開 PR、不合併、不批准。
+1. Liam只讀、只翻譯、只準備；不寫帳本、不開 PR、不合併、不批准。
 2. 只交換四類物件：`intent.json`、`route/handoff/next_queue`、`test_report + verify JSON`、`approval_bundle/audit`。
 3. 不把完整帳本複製進 julia-dev，只傳當前任務卡、相關決策、相關經驗與證據路徑。
 4. Vera的聊天式 PASS 不等於 ledger 的 `verified`；必須有報告、綁定與不變量通過。

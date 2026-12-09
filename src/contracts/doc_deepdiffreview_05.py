@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/deep-diff-review/SKILL.md')
 REQUIRED_ANCHORS = ['# 深度差異審查（濃縮版）', '## 何時用', '## 一、雙軸平行審查']
-MIN_CHARS = 829
+MIN_CHARS = 830
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

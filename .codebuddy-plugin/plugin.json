@@ -1,6 +1,6 @@
 {
   "name": "julia-dev",
-  "version": "1.10.25",
+  "version": "1.10.26",
   "description": "A full-spectrum software development team with rigorous engineering playbooks, structured orchestration, deep diff review, decision gates, source reverse engineering, delivery decks, trustable OKF knowledge bundles, a ledger bridge with preflight, footprint discipline and verified releases.",
   "author": {
     "name": "WorkBuddy User",
@@ -38,15 +38,15 @@
   },
   "displayName": {
     "en": "Julia Dev Squad",
-    "zh": "主理呀開發團"
+    "zh": "助理吖開發團"
   },
   "profession": {
     "en": "Julia Dev Squad",
-    "zh": "主理呀開發團"
+    "zh": "助理吖開發團"
   },
   "displayDescription": {
     "en": "Julia Dev Squad covers reverse engineering, builds, debugging, refactoring, migration, AI, decks, decision gates, ledger bridge, footprint handoff, trusted knowledge and verified releases.",
-    "zh": "主理呀開發團，涵蓋逆向、開發、除錯、遷移、AI、簡報、決策、帳本對接、足跡交接、知識與驗證發布。"
+    "zh": "助理吖開發團，涵蓋逆向、開發、除錯、遷移、AI、簡報、決策、帳本對接、足跡交接、知識與驗證發布。"
   },
   "avatar": "avatars/team.png",
   "categoryId": "02-Engineering",
@@ -88,7 +88,7 @@
       "id": "julia-dev-team-lead",
       "displayName": {
         "en": "Julia",
-        "zh": "茱莉亞"
+        "zh": "助理吖"
       },
       "profession": {
         "en": "Delivery Director",
@@ -204,8 +204,8 @@
     {
       "id": "decision-advisor",
       "displayName": {
-        "en": "Ed",
-        "zh": "艾德"
+        "en": "Adam",
+        "zh": "亞當"
       },
       "profession": {
         "en": "Decision Advisor",
@@ -217,8 +217,8 @@
     {
       "id": "ledger-liaison",
       "displayName": {
-        "en": "Luca",
-        "zh": "盧卡"
+        "en": "Liam",
+        "zh": "利亞姆"
       },
       "profession": {
         "en": "Ledger Liaison",
