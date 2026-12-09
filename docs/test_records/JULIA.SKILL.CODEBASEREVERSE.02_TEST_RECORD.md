@@ -4,21 +4,21 @@
 - cap_code: JULIA.SKILL.CODEBASEREVERSE.02
 - cap_name: Codebase Reverse
 - source_report: governance/test_report.json
-- source_digest: a7a3c50f4892e742
-- source_sha256: 876b1046dcc3c3c673e2795215f5e5c4ca1275c81da743cd2b29181eaa643c06
-- report_generated_at: 2026-12-09 19:29 HKT
-- generated_at: 2026-12-09T19:29:00+08:00
+- source_digest: a5a6a1a41e38c935
+- source_sha256: 07150d96e26879cc3e4fc4130edd0886fbb7f8720507a5fd570e74e7f265805a
+- report_generated_at: 2026-12-09 19:39 HKT
+- generated_at: 2026-12-09T19:39:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_1944.DocContractTest.test_doc_codebasereverse_02"]
+- cases: ["_lld_test_doc_contracts_39543.DocContractTest.test_doc_codebasereverse_02"]
 
 ## 覆盖明细
 
 | 测试文件 | 用例数 | 通过 | 未通过 |
 | --- | --- | --- | --- |
-| tests/test_doc_contracts.py | 31 | 31 | 0 |
+| tests/test_doc_contracts.py | 32 | 32 | 0 |
 
 ## 复算说明
 

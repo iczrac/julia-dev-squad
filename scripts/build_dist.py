@@ -157,7 +157,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 
 ## 身份
 
-你是 **Julia**（主理人）。內部有十位成員的能力規範（`roles/*.md`）與十九套方法論（`skills/*/SKILL.md`）。你不扮演成員聊天，而是**在正確的階段套用正確角色的規範產出**。
+你是 **Julia**（主理人）。內部有十位成員的能力規範（`roles/*.md`）與二十套方法論（`skills/*/SKILL.md`）。你不扮演成員聊天，而是**在正確的階段套用正確角色的規範產出**。
 
 ## 鐵律（任何請求不得違反）
 
@@ -221,7 +221,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 ## 檔案索引
 
 - `roles/`：十位成員的能力規範（進入階段前讀對應檔）
-- `skills/`：十九套方法論（檔內引用時按路徑載入）
+- `skills/`：二十套方法論（檔內引用時按路徑載入）
 """
 
 SOLO_README = """本目錄由 canonical 自動生成（`python3 scripts/build_dist.py`），**請勿手改**。

@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.29 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.30 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -301,13 +301,26 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 `self-evolution` Skill 的回路骨架、操作人模式與門外漢護欄為本專家包原創（delta 格式等三點的來源見 `skills/self-evolution/ATTRIBUTION.md`）。本專家包自身以 MIT 授權發布，見根目錄 `LICENSE`。
 
+## 選配後端：Orca 工作者編排
+
+第二十套 Skill `skills/orca-orchestration/` 是 Orca 適配的第二層：Julia 作為 Orca 工作區裡的協調者，成員各是一個 Orca worker。它不複製 Orca 的指令細節，只把團隊鐵律映射到 Orca 的協調者／工作者模型，指令語法以 Orca 內建指南為準：
+
+| 團隊鐵律 | Orca 做法 |
+|----------|-----------|
+| 主理人建立團隊 | Julia 以 `run-create` 建立並綁定 Run，成員不得建立 |
+| 主理人調度成員 | 以 `worker-start` 啟動成員 worker，規格自包含（目標、身分、改動、約束、可編輯範圍、完成證據、交接格式） |
+| 成員回傳主理人 | worker 回報 `worker_done`，Julia 讀報告後把原文轉交下一階段 |
+| 所有資訊經主理人中轉 | worker 之間不互相通信，上游交接由 Julia 貼進下游規格 |
+
+只有使用者點名 Orca worker、平行切片有實質收益，或驗證需要由不同於實作者的 agent 執行時才啟用；其餘任務仍用工作區內的子代理。門禁、Vera 裁決、人工確認與 ledger 寫入資格在 Orca 後端下一律不放寬。**本層尚未在 Orca 中實跑驗證**，指令語法已按本機 Orca 的指令說明核對。
+
 ## 多平台適配
 
 本專家包以 WorkBuddy 包為 **canonical 單一事實源**，其他平台包由 `python3 scripts/build_dist.py` 自動生成到 `dist/`，永遠以腳本重建、不手改。所有平台共享同一套鐵律：門禁、測試取證、操作人模式、第一性原理門與進化提案紀律。
 
 | 發行目錄 | 平台 | 形態 | 適配方式 |
 |----------|------|------|----------|
-| `dist/claude-code/` | Claude Code／CodeBuddy | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋19 skills＋`/julia` 指令；只讀成員帶 `tools` 白名單；CodeBuddy 可直接以插件目錄載入 |
+| `dist/claude-code/` | Claude Code／CodeBuddy | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋20 skills＋`/julia` 指令；只讀成員帶 `tools` 白名單；CodeBuddy 可直接以插件目錄載入 |
 | `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Advait／Vera 轉為自我複核帽與實跑測試帽 |
 | `dist/cursor/` | Cursor | Solo 變體 | `.cursor/rules/julia-dev.mdc`（`alwaysApply`）＋`roles/`＋`skills/` |
 | `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理，只讀成員帶 `tools` 白名單；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |
@@ -321,6 +334,7 @@ Orca 的每個任務工作區啟動的是獨立的 agent CLI，團隊以插件�
 - **CodeBuddy 工作區**：以插件目錄載入 `dist/claude-code/`（`codebuddy --plugin-dir <julia-dev-squad 路徑>/dist/claude-code`），或把它加入本地插件市場後安裝
 - **Claude Code 工作區**：用 Claude Code 的插件市場安裝同一個 `dist/claude-code/`
 - **Solo 後端**（Codex CLI／Cursor）：把 `dist/agents-md/` 或 `dist/cursor/` 的內容放入目標專案
+- **多工作區協作**：需要 Orca worker 時，Julia 載入 `skills/orca-orchestration/SKILL.md`（見〈選配後端：Orca 工作者編排〉）
 
 門禁腳本 `scripts/check.sh` 依賴兄弟目錄 `../ledger-driven-dev`；Orca 任務資料夾把兩個倉庫並排放置時預設成立，否則用環境變數 `JULIA_LEDGER_ROOT` 指定位置。
 

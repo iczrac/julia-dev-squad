@@ -676,6 +676,34 @@
           "test_records": [
             "docs/test_records/JULIA.SKILL.VISUALMODEL.19_TEST_RECORD.md"
           ]
+        },
+        {
+          "name": "Orca Orchestration",
+          "domain": "ORCAORCHESTRATION",
+          "impl": [
+            "skills/orca-orchestration/SKILL.md",
+            "src/contracts/doc_orcaorchestration_20.py"
+          ],
+          "contract": [
+            "onto/actors.json"
+          ],
+          "hints": [
+            "orca-orchestration"
+          ],
+          "tests": [
+            "tests/test_doc_contracts.py"
+          ],
+          "test_records": [
+            "docs/test_records/JULIA.SKILL.ORCAORCHESTRATION.20_TEST_RECORD.md"
+          ],
+          "critical_rules": [
+            "只有 Julia 建立 Run 與派任務；worker 之間不互相通信",
+            "每份規格必須自包含；worker 讀不到協調者的對話",
+            "沒有實際執行證據的驗證不得算通過；實作者自評不得取代 Vera 的裁決"
+          ],
+          "agent_echoes": [
+            "agents/julia-dev-team-lead.md"
+          ]
         }
       ]
     },
