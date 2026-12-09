@@ -4,15 +4,15 @@
 - cap_code: JULIA.SKILL.PSTACKPARALLELREVIEW.13
 - cap_name: Pstack Parallel Review
 - source_report: governance/test_report.json
-- source_digest: a5a6a1a41e38c935
-- source_sha256: 07150d96e26879cc3e4fc4130edd0886fbb7f8720507a5fd570e74e7f265805a
-- report_generated_at: 2026-12-09 19:39 HKT
-- generated_at: 2026-12-09T19:39:00+08:00
+- source_digest: a6c3d1f5e177f247
+- source_sha256: c9bb8f2ebf54c26de691d0ac736ba9a5bd58474412aadc0bbf191ef114c1d34a
+- report_generated_at: 2026-12-09 19:40 HKT
+- generated_at: 2026-12-09T19:40:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_39543.DocContractTest.test_doc_pstackparallelreview_13"]
+- cases: ["_lld_test_doc_contracts_34135.DocContractTest.test_doc_pstackparallelreview_13"]
 
 ## 覆盖明细
 
