@@ -1,6 +1,6 @@
 {
   "name": "julia-dev",
-  "version": "1.10.28",
+  "version": "1.10.29",
   "description": "A full-spectrum software development team with rigorous engineering playbooks, structured orchestration, deep diff review, decision gates, source reverse engineering, delivery decks, trustable OKF knowledge bundles, a ledger bridge with preflight, footprint discipline and verified releases.",
   "author": {
     "name": "WorkBuddy User",
@@ -217,8 +217,8 @@
     {
       "id": "ledger-liaison",
       "displayName": {
-        "en": "Liam",
-        "zh": "利亞姆"
+        "en": "Luca",
+        "zh": "盧卡"
       },
       "profession": {
         "en": "Ledger Liaison",

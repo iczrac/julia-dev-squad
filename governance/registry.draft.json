@@ -65,13 +65,13 @@
           ]
         },
         {
-          "name": "Liam（ledger 联络官）",
+          "name": "Luca（ledger 联络官）",
           "domain": "GOV",
           "impl": [
             "agents/ledger-liaison.md"
           ],
           "contract": [
-            "onto/actors.json#actor.liam"
+            "onto/actors.json#actor.luca"
           ],
           "hints": [
             "luca"

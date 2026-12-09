@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('agents/decision-advisor.md')
 REQUIRED_ANCHORS = ['# 決策顧問 - Advait', '## 核心能力', '## 工作流程']
-MIN_CHARS = 693
+MIN_CHARS = 703
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

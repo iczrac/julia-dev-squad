@@ -10,6 +10,7 @@
       "file": "julia-dev-team-lead",
       "platforms": {
         "claude-code": "agents/julia-dev-team-lead.md",
+        "codebuddy": "agents/julia-dev-team-lead.md",
         "agents-md": "dist/agents-md/AGENTS.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/julia-dev-team-lead.md",
@@ -19,11 +20,15 @@
     {
       "id": "actor.pmya",
       "name": "Pmya",
-      "aliases": ["Mike", "Remy"],
+      "aliases": [
+        "Mike",
+        "Remy"
+      ],
       "kind": "specialist",
       "file": "product-manager",
       "platforms": {
         "claude-code": "agents/product-manager.md",
+        "codebuddy": "agents/product-manager.md",
         "agents-md": "dist/agents-md/roles/product-manager.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/product-manager.md",
@@ -38,6 +43,7 @@
       "file": "architect",
       "platforms": {
         "claude-code": "agents/architect.md",
+        "codebuddy": "agents/architect.md",
         "agents-md": "dist/agents-md/roles/architect.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/architect.md",
@@ -47,11 +53,15 @@
     {
       "id": "actor.engracia",
       "name": "Engracia",
-      "aliases": ["Rick", "Mark"],
+      "aliases": [
+        "Rick",
+        "Mark"
+      ],
       "kind": "specialist",
       "file": "engineer",
       "platforms": {
         "claude-code": "agents/engineer.md",
+        "codebuddy": "agents/engineer.md",
         "agents-md": "dist/agents-md/roles/engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/engineer.md",
@@ -66,6 +76,7 @@
       "file": "qa-engineer",
       "platforms": {
         "claude-code": "agents/qa-engineer.md",
+        "codebuddy": "agents/qa-engineer.md",
         "agents-md": "dist/agents-md/roles/qa-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/qa-engineer.md",
@@ -75,11 +86,14 @@
     {
       "id": "actor.reva",
       "name": "Reva",
-      "aliases": ["Tracey"],
+      "aliases": [
+        "Tracey"
+      ],
       "kind": "specialist",
       "file": "reverse-engineer",
       "platforms": {
         "claude-code": "agents/reverse-engineer.md",
+        "codebuddy": "agents/reverse-engineer.md",
         "agents-md": "dist/agents-md/roles/reverse-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/reverse-engineer.md",
@@ -94,6 +108,7 @@
       "file": "delivery-designer",
       "platforms": {
         "claude-code": "agents/delivery-designer.md",
+        "codebuddy": "agents/delivery-designer.md",
         "agents-md": "dist/agents-md/roles/delivery-designer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/delivery-designer.md",
@@ -103,11 +118,14 @@
     {
       "id": "actor.knox",
       "name": "Knox",
-      "aliases": ["Kona"],
+      "aliases": [
+        "Kona"
+      ],
       "kind": "specialist",
       "file": "knowledge-curator",
       "platforms": {
         "claude-code": "agents/knowledge-curator.md",
+        "codebuddy": "agents/knowledge-curator.md",
         "agents-md": "dist/agents-md/roles/knowledge-curator.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/knowledge-curator.md",
@@ -122,6 +140,7 @@
       "file": "release-engineer",
       "platforms": {
         "claude-code": "agents/release-engineer.md",
+        "codebuddy": "agents/release-engineer.md",
         "agents-md": "dist/agents-md/roles/release-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/release-engineer.md",
@@ -131,11 +150,14 @@
     {
       "id": "actor.advait",
       "name": "Advait",
-      "aliases": ["Ed"],
+      "aliases": [
+        "Ed"
+      ],
       "kind": "specialist",
       "file": "decision-advisor",
       "platforms": {
         "claude-code": "agents/decision-advisor.md",
+        "codebuddy": "agents/decision-advisor.md",
         "agents-md": "dist/agents-md/roles/decision-advisor.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/decision-advisor.md",
@@ -143,13 +165,14 @@
       }
     },
     {
-      "id": "actor.liam",
-      "name": "Liam",
-      "aliases": ["Luca"],
+      "id": "actor.luca",
+      "name": "Luca",
+      "aliases": [],
       "kind": "specialist",
       "file": "ledger-liaison",
       "platforms": {
         "claude-code": "agents/ledger-liaison.md",
+        "codebuddy": "agents/ledger-liaison.md",
         "agents-md": "dist/agents-md/roles/ledger-liaison.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/ledger-liaison.md",

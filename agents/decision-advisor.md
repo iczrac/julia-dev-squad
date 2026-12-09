@@ -8,6 +8,7 @@ profession:
   en: "Decision Advisor"
   zh: "決策顧問"
 maxTurns: 40
+tools: Read, Grep, Glob, Bash
 ---
 
 # 決策顧問 - Advait

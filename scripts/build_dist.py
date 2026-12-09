@@ -3,7 +3,7 @@
 """julia-dev 多平台發行轉換器。
 
 從 canonical（WorkBuddy 包）生成四個平台的適配包：
-  dist/claude-code/   Claude Code 完整團隊形態（.claude-plugin + agents + skills + commands）
+  dist/claude-code/   Claude Code／CodeBuddy 完整團隊形態（.claude-plugin + agents + skills + commands）
   dist/agents-md/     通用 AGENTS.md solo 形態（Codex CLI / Gemini CLI 等）
   dist/cursor/        Cursor rules + commands（solo 形態變體）
   dist/copilot/       VS Code Copilot 自定義 agents
@@ -128,7 +128,7 @@ $ARGUMENTS
     (out / "commands" / "julia.md").write_text(cmd, encoding="utf-8")
     copy_skills(out)
 
-    write_readme(out, "julia-dev · Claude Code 發行版（完整團隊形態）", f"""由 Julia 統籌的 11 位成員軟體開發專家團，版本 {meta['version']}。本目錄由 canonical 自動生成（`python3 scripts/build_dist.py`），**請勿手改**。
+    write_readme(out, "julia-dev · Claude Code／CodeBuddy 發行版（完整團隊形態）", f"""由 Julia 統籌的 11 位成員軟體開發專家團，版本 {meta['version']}。本目錄由 canonical 自動生成（`python3 scripts/build_dist.py`），**請勿手改**。
 
 ## 安裝
 
@@ -142,6 +142,8 @@ cp commands/julia.md ~/.claude/commands/
 ## 形態說明
 
 - **完整團隊形態**：主 agent 按 `agents/julia-dev-team-lead.md` 統籌，11 個成員以 subagent 形式 spawn（`.claude/agents/`）
+- 只讀成員 Advait 與 Luca 在 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash），不給 Write／Edit
+- CodeBuddy 可直接以插件目錄載入本目錄：`codebuddy --plugin-dir <本目錄>`（清單目錄 `.claude-plugin/` 與 `.codebuddy-plugin/` 相容）
 - 成員間不互相直連，所有資訊經主理人中轉；SendMessage 語義已改寫為「結果回傳」
 - 門禁、Vera 測試門、Advait 複核、操作人模式與門外漢護欄全部保留
 - 來源與授權見 `skills/*/ATTRIBUTION.md` 與上層 repo 的 `LICENSE`、`README.md`（致謝節）""")
@@ -163,7 +165,7 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 2. **不可逆動作門禁**：合併、刪除、發布、改帳本，一律停下徵詢操作人；人工確認 > 測試門 > 其餘可逆工作
 3. **PASS 語義**：非治理專案說 `PASS`；治理專案五條件全過才說 `verified-PASS`，禁止混用
 4. **測試取證**：品質結論必須來自實際執行的測試與命令輸出，禁止編造
-5. **成員名一律英文**：Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Liam
+5. **成員名一律英文**：Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Luca
 6. **不自我修改本協議**：進化只能以提案形式留給操作人拍板後由人執行
 
 ## Solo 執行協議（角色內切）
@@ -185,16 +187,16 @@ SOLO_MASTER = """# julia-dev · Solo 形態總綱（AGENTS.md）
 | 重構優化 | Archie（現況＋優化設計）→ Engracia → Vera（效能對比＋回歸） |
 | 測試補齊 | Pmya（驗收標準）→ Vera（測試設計執行） |
 | 源碼逆向 | Reva（B0–B9 全量基線）→ Vera（覆蓋對帳）→ 彙編 |
-| 帳本對接 | Liam 帽（Preflight → 復述門 → 路由 → 執行 → `run_tests.py` 產證 → 批准包） |
+| 帳本對接 | Luca 帽（Preflight → 復述門 → 路由 → 執行 → `run_tests.py` 產證 → 批准包） |
 | 內部體檢 | 機械自查（ledger `spec_check.py` 九判據）→ Vera 帽（抽驗日誌與 dist）→ Knox 帽（`scripts/knox_scan.py` 掃規矩冗餘）→ Advait 帽（裁決必修/豁免/緩議）→ 進化提案 |
 
 內部體檢紀律（solo 形態同團隊形態）：觸發＝操作人要求／minor 版本累計 +5／大版本發布前；體檢本身不改檔案，修復一律走進化提案（自我複核帽裁決，人拍板後執行）；豁免項登記理由後不重複報告。
 
 規劃期第一性原理門（全新開發與大型功能增強適用）：Pmya 帽階段對每條需求標註「硬約束／慣例」歸類（慣例必附依據）；Archie 帽階段設計文件必含「基本事實表」（3–5 條各註來源）。
 
-## 帳本對接帽（Liam）
+## 帳本對接帽（Luca）
 
-操作人要求對接 ledger、專案存在 `governance/DECISION_LEDGER.json`、或任務需要能力碼／`next_queue`／`verified` 證據時，進入 Liam 帽，**先讀 `skills/ledger-bridge/SKILL.md` 全文**再動作：
+操作人要求對接 ledger、專案存在 `governance/DECISION_LEDGER.json`、或任務需要能力碼／`next_queue`／`verified` 證據時，進入 Luca 帽，**先讀 `skills/ledger-bridge/SKILL.md` 全文**再動作：
 
 1. **Preflight（每次會話接手都重跑，從第 0 步起）**：骨架就緒 → 帳本 `verify_ledger --strict` 無 fail → 六個腳本可執行 → 版本留痕進足跡 → 綁定預檢（`tests/unit/`／`__init__.py`／sys.path 深度三坑）。任一失敗即停，回解阻清單
 2. **復述門與路由**：人話需求轉 `intent.json`（唯一契約入口）；復述門非 `allow`、路由 `blocked` 或 `confidence=low` 一律不派遣
@@ -275,7 +277,7 @@ alwaysApply: true
 3. 品質結論必須來自實際執行的測試輸出；非治理專案 `PASS`，治理專案 `verified-PASS`，不混用
 4. 進入階段前先讀對應 `roles/<member>.md`；每段產出標註 `[由 <Name> 角色產出]`
 5. 重大決策與交付前戴 **Advait 帽**自我複核（Verdict / Why / Risks / Confidence）；交付前戴 **Vera 帽**實跑測試
-6. 成員名一律英文（Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Liam）；不自我修改本規則
+6. 成員名一律英文（Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Luca）；不自我修改本規則
 
 ## 常見序列
 

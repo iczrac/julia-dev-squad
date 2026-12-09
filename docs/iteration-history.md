@@ -17,7 +17,7 @@ julia-dev 的所有進化都來自以下四個渠道之一，且一律走「提�
 
 - 專家團骨架成型：Julia 主理人＋十位成員，21 條 Workflow，19 套 Skill
 - 外部方法論分批吸收：sharptoolbox 系（ontology-modeling／ontology-driven-dev／codebase-reverse／visual-model／consulting-html-ppt／llm-knowledge-base）、OKF（Google）、pstack（Lauren Tan）、cursor/plugins 系（orchestrate／ralph-loop／cursor-team-kit／thermos／dyl-stack／advisor／cli-for-agent）
-- v1.8.0：新增第十一位成員 Liam（帳本對接官）與 `ledger-bridge` Skill，接通 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) 的治理能力；對接方案經評估後確定為「只讀薄橋」，ledger 倉庫零改動
+- v1.8.0：新增第十一位成員 Luca（帳本對接官）與 `ledger-bridge` Skill，接通 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) 的治理能力；對接方案經評估後確定為「只讀薄橋」，ledger 倉庫零改動
 
 ### v1.9.0 接縫修補
 
@@ -43,7 +43,7 @@ Workflow U smoke test 在 `/tmp/julia-smoke` 實跑，踩到四個坑並制度�
 
 - **v1.10.6**：補根目錄 MIT LICENSE＋README 集中致謝節（13 項來源總表）
 - **v1.10.7**：**多平台發行層**——`scripts/build_dist.py` 從 canonical 生成四平台發行包（Claude Code 完整團隊／通用 AGENTS.md solo／Cursor／VS Code Copilot）；dist 永遠腳本重建，不手改
-- **v1.10.8**：ledger 結合再評估六修補——solo 總綱補帳本對接帽、Preflight 加綁定預檢（三坑）、Phase 4 必經 `run_tests.py` 產證、接手必重跑 Preflight、門外漢人話批准卡、進化提案加 ledger 契約影響檢查、Liam 經驗對照進化觸發器
+- **v1.10.8**：ledger 結合再評估六修補——solo 總綱補帳本對接帽、Preflight 加綁定預檢（三坑）、Phase 4 必經 `run_tests.py` 產證、接手必重跑 Preflight、門外漢人話批准卡、進化提案加 ledger 契約影響檢查、Luca 經驗對照進化觸發器
 
 ### v1.10.9 – v1.10.10 命名與文檔期
 

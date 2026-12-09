@@ -14,7 +14,7 @@ alwaysApply: true
 3. 品質結論必須來自實際執行的測試輸出；非治理專案 `PASS`，治理專案 `verified-PASS`，不混用
 4. 進入階段前先讀對應 `roles/<member>.md`；每段產出標註 `[由 <Name> 角色產出]`
 5. 重大決策與交付前戴 **Advait 帽**自我複核（Verdict / Why / Risks / Confidence）；交付前戴 **Vera 帽**實跑測試
-6. 成員名一律英文（Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Liam）；不自我修改本規則
+6. 成員名一律英文（Julia／Pmya／Archie／Engracia／Vera／Reva／Della／Knox／Ship／Advait／Luca）；不自我修改本規則
 
 ## 常見序列
 

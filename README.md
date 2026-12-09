@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.28 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.29 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -22,9 +22,11 @@ Team 型（多角色協作團隊）· 版本 1.10.28 · 11 位成員
 | knowledge-curator | Knox | 知識管理師 | knowledge（取 kn 起首）——知識的守護者（Fort Knox 金庫意象，管溯源、信任與時效） |
 | release-engineer | Ship | 發布工程師 | ship——把驗證過的東西安全送上線的人（沿用名） |
 | decision-advisor | Advait | 決策顧問 | advisor（取 ad 起首）——在昂貴或不可逆之前被找來的第一個反對者 |
-| ledger-liaison | Liam | 帳本對接官 | liaison（取 li 起首）——ledger 與 Julia 之間的聯絡人，把路線卡（route＋task card）翻譯成可調度的任務 |
+| ledger-liaison | Luca | 帳本對接官 | liaison（取 li 起首）——ledger 與 Julia 之間的聯絡人，把路線卡（route＋task card）翻譯成可調度的任務 |
 
 命名規則：成員名字的前至少兩個字母與發音，儘量對齊其成員 ID 中的單詞（如 architect → Archie、reverse → Reva）；Vera（verify）與 Ship（ship）為沿用名。
+
+唯讀成員 Advait 與 Luca 在成員檔 frontmatter 宣告 `tools` 白名單（Read／Grep／Glob／Bash），不給 Write／Edit；白名單隨生成器進入 `dist/claude-code/` 與 `dist/copilot/`，Solo 形態為單一代理，只讀靠戴帽紀律。
 
 ## 任務類型與流程對照
 
@@ -173,7 +175,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 ## 選配協定：ledger-driven-dev 帳本橋接
 
-第十一位成員**Liam（帳本對接官）**與第十八套 Skill `ledger-bridge`，把 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev)（MIT，Copyright 2026 Ledger-Driven Dev contributors）的治理能力接進 Julia 的執行鏈。這不是把兩邊合併，而是一層**只讀薄橋**：
+第十一位成員**Luca（帳本對接官）**與第十八套 Skill `ledger-bridge`，把 [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev)（MIT，Copyright 2026 Ledger-Driven Dev contributors）的治理能力接進 Julia 的執行鏈。這不是把兩邊合併，而是一層**只讀薄橋**：
 
 | 交接物件 | 用途 |
 |---------|------|
@@ -184,7 +186,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 **ledger-driven-dev 倉庫本身零改動**：不改 schema、不改 31 條不變量、不加新專家、不複製 24 個 Skill。需要在目標專案做的是一次性的治理接入：能力碼、`verify_ledger`、Agent 註冊與測試證據綁定。
 
-門禁優先序見 `skills/self-evolution/SKILL.md` §禁區（唯一聲明點）；Liam 依該節判斷，且只讀、只翻譯、只準備；不得帶 `--apply` 執行寫入，也不得把 ledger JSON 複製成 julia-dev 內的第二份事實源。ledger v2.24–v2.25 對接後新增四條紀律：**證據降級條款**（工具指紋漂移使既有 `verified` 回落 `declared`，須重跑產證）、**文檔寫入路由**（治理項目 `docs/**` 必經 intent，成員不得直寫）、**門禁口徑 0≠n/a**（`stale_unknown` 單列，缺鍵 fail-closed）、**Preflight 加查 `upgrade verify` 與資產指紋**（ledger 更新後目標項目需重新批准升級）。方法論濃縮見 `skills/ledger-bridge/SKILL.md`，授權見同目錄 `ATTRIBUTION.md`。
+門禁優先序見 `skills/self-evolution/SKILL.md` §禁區（唯一聲明點）；Luca 依該節判斷，且只讀、只翻譯、只準備；不得帶 `--apply` 執行寫入，也不得把 ledger JSON 複製成 julia-dev 內的第二份事實源。ledger v2.24–v2.25 對接後新增四條紀律：**證據降級條款**（工具指紋漂移使既有 `verified` 回落 `declared`，須重跑產證）、**文檔寫入路由**（治理項目 `docs/**` 必經 intent，成員不得直寫）、**門禁口徑 0≠n/a**（`stale_unknown` 單列，缺鍵 fail-closed）、**Preflight 加查 `upgrade verify` 與資產指紋**（ledger 更新後目標項目需重新批准升級）。方法論濃縮見 `skills/ledger-bridge/SKILL.md`，授權見同目錄 `ATTRIBUTION.md`。
 
 ## v1.9.0：接縫修補
 
@@ -223,7 +225,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 - **結構化編排**：Workflow S 用 worker／verifier 交接與有界循環推進大型任務，CI 以 `gh pr checks` 為準
 - **深度差異審查**：Workflow T 雙軸審查 diff，只輸出最多 7 則可貼 comment 與一個燈號，不貼 PR、不 approve
 - **決策第二意見**：Advait在重大決策、卡兩次與完成前給唯讀判決，並用 The Algorithm 與根因句擋掉症状修復
-- **帳本對接**：Workflow U 用Liam串接 ledger 的復述門、專家路由、任務卡、證據分級與受控寫入，避免雙重路由與第二事實源
+- **帳本對接**：Workflow U 用Luca串接 ledger 的復述門、專家路由、任務卡、證據分級與受控寫入，避免雙重路由與第二事實源
 - **AI 評估雙基線**：Workflow K 進入實作前固化 golden set、版本號與成本預算，Phase 4 必須「效果＋成本」一起交付，缺一即 FAIL
 - **系統級安全清單**：上線前由Vera跑 secrets／依賴許可證／PII／權限／威脅建模／無障礙六項檢查，🔴 未釋清Ship不得落地；威脅建模摘要是Archie設計文件的必含節
 - **環境腳本有主**：launch／doctor／drive／evidence 等環境與取證腳本由 Engracia 長期維護，環境故障先修腳本，不作為驗證藉口
@@ -293,7 +295,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | [open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) | open-knowledge-format contributors（Google） | Apache 2.0 | okf-format／generate／consume |
 | [visual-model](https://github.com/sharptoolbox/visual-model) | sharptoolbox | CC BY 4.0 | visual-model |
 | [consulting-html-ppt](https://github.com/sharptoolbox/consulting-html-ppt) | sharptoolbox | 未宣告授權 | consulting-html-ppt（僅吸收方法要點，未複製模板或素材） |
-| [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Liam 角色 |
+| [ledger-driven-dev](https://github.com/iczrac/ledger-driven-dev) | iczrac | MIT | ledger-bridge＋Luca 角色 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Fission AI Inc | MIT | self-evolution 的 delta 提案格式、行為契約單元與檢查宣告（CLI 與 `openspec/` 目錄不內嵌） |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | Dietrich Gebert | MIT | pstack-principles 的捷徑債務標記（`shortcut:`／`no-trigger`）與收尾透明度（提示詞、命令與基準資料不內嵌） |
 
@@ -305,16 +307,26 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 | 發行目錄 | 平台 | 形態 | 適配方式 |
 |----------|------|------|----------|
-| `dist/claude-code/` | Claude Code | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋19 skills＋`/julia` 指令 |
+| `dist/claude-code/` | Claude Code／CodeBuddy | **完整團隊** | `.claude-plugin/plugin.json`＋11 個 subagents＋19 skills＋`/julia` 指令；只讀成員帶 `tools` 白名單；CodeBuddy 可直接以插件目錄載入 |
 | `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Advait／Vera 轉為自我複核帽與實跑測試帽 |
 | `dist/cursor/` | Cursor | Solo 變體 | `.cursor/rules/julia-dev.mdc`（`alwaysApply`）＋`roles/`＋`skills/` |
-| `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |
+| `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理，只讀成員帶 `tools` 白名單；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |
 
 改寫紀律：跨平台轉換只做**語義等價**改寫（如 SendMessage 協作語義改為結果回傳、清理平台專有 frontmatter 欄位），不改任何門禁、角色分工或方法論內容。
 
+### 在 Orca 中使用
+
+Orca 的每個任務工作區啟動的是獨立的 agent CLI，團隊以插件形式載入到該工作區：
+
+- **CodeBuddy 工作區**：以插件目錄載入 `dist/claude-code/`（`codebuddy --plugin-dir <julia-dev-squad 路徑>/dist/claude-code`），或把它加入本地插件市場後安裝
+- **Claude Code 工作區**：用 Claude Code 的插件市場安裝同一個 `dist/claude-code/`
+- **Solo 後端**（Codex CLI／Cursor）：把 `dist/agents-md/` 或 `dist/cursor/` 的內容放入目標專案
+
+門禁腳本 `scripts/check.sh` 依賴兄弟目錄 `../ledger-driven-dev`；Orca 任務資料夾把兩個倉庫並排放置時預設成立，否則用環境變數 `JULIA_LEDGER_ROOT` 指定位置。
+
 ## 與 ledger-driven-dev 的邊界分工
 
-兩個項目聯合使用時的邊界原則（2026-11-25 拍板）：**「真相與規則」歸 ledger，「人與流程」歸 julia**。判定準繩：凡關於證據語義、門禁口徑、帳本契約、文檔生命週期的能力，在 ledger 側實現並隨其版本升級；凡關於角色行為、工作流編排、操作人溝通、翻譯層的紀律，在 julia-dev 側實現。兩邊不得互相複製實現——接口只交換四類結構化物件（契約／路由／證據／批准包），橋接層（Liam）只轉述契約、不複製事實源。
+兩個項目聯合使用時的邊界原則（2026-11-25 拍板）：**「真相與規則」歸 ledger，「人與流程」歸 julia**。判定準繩：凡關於證據語義、門禁口徑、帳本契約、文檔生命週期的能力，在 ledger 側實現並隨其版本升級；凡關於角色行為、工作流編排、操作人溝通、翻譯層的紀律，在 julia-dev 側實現。兩邊不得互相複製實現——接口只交換四類結構化物件（契約／路由／證據／批准包），橋接層（Luca）只轉述契約、不複製事實源。
 
 範例：規範型倉庫自查（術語殘留／版本一致／派生漂移／必備檔案／連結解析）屬「可判定規則」，由 ledger 側 `scripts/spec_check.py` 通用實現；本倉庫僅提供配置 `spec_check.json` 並作為首個使用者接入，不自建第二套檢查器。
 
