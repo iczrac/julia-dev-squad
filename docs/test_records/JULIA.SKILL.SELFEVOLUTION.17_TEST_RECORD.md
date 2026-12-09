@@ -4,21 +4,21 @@
 - cap_code: JULIA.SKILL.SELFEVOLUTION.17
 - cap_name: Self Evolution
 - source_report: governance/test_report.json
-- source_digest: b687b4f7a9ee2bad
-- source_sha256: 1647a59a4937f90b673cbcf9655b0f9f3a2fd0a2bf8a659f2961ca04c41f6b29
-- report_generated_at: 2026-12-09 20:26 HKT
-- generated_at: 2026-12-09T20:26:00+08:00
+- source_digest: ab25acc4702fed53
+- source_sha256: 77e28b2aa4087115f20a1924f7af5a4be83017f6942c2c5bda3782bfb059bf41
+- report_generated_at: 2026-12-09 21:18 HKT
+- generated_at: 2026-12-09T21:18:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_1104.DocContractTest.test_doc_selfevolution_17"]
+- cases: ["_lld_test_doc_contracts_57975.DocContractTest.test_doc_selfevolution_17"]
 
 ## 覆盖明细
 
 | 测试文件 | 用例数 | 通过 | 未通过 |
 | --- | --- | --- | --- |
-| tests/test_doc_contracts.py | 33 | 33 | 0 |
+| tests/test_doc_contracts.py | 34 | 34 | 0 |
 
 ## 复算说明
 

@@ -11,6 +11,7 @@
       "platforms": {
         "claude-code": "agents/julia-dev-team-lead.md",
         "codebuddy": "agents/julia-dev-team-lead.md",
+        "orca-bot": "dist/orca/bots/julia-dev-team-lead/SOUL.md",
         "agents-md": "dist/agents-md/AGENTS.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/julia-dev-team-lead.md",
@@ -29,6 +30,7 @@
       "platforms": {
         "claude-code": "agents/product-manager.md",
         "codebuddy": "agents/product-manager.md",
+        "orca-bot": "dist/orca/bots/product-manager/SOUL.md",
         "agents-md": "dist/agents-md/roles/product-manager.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/product-manager.md",
@@ -44,6 +46,7 @@
       "platforms": {
         "claude-code": "agents/architect.md",
         "codebuddy": "agents/architect.md",
+        "orca-bot": "dist/orca/bots/architect/SOUL.md",
         "agents-md": "dist/agents-md/roles/architect.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/architect.md",
@@ -62,6 +65,7 @@
       "platforms": {
         "claude-code": "agents/engineer.md",
         "codebuddy": "agents/engineer.md",
+        "orca-bot": "dist/orca/bots/engineer/SOUL.md",
         "agents-md": "dist/agents-md/roles/engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/engineer.md",
@@ -77,6 +81,7 @@
       "platforms": {
         "claude-code": "agents/qa-engineer.md",
         "codebuddy": "agents/qa-engineer.md",
+        "orca-bot": "dist/orca/bots/qa-engineer/SOUL.md",
         "agents-md": "dist/agents-md/roles/qa-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/qa-engineer.md",
@@ -94,6 +99,7 @@
       "platforms": {
         "claude-code": "agents/reverse-engineer.md",
         "codebuddy": "agents/reverse-engineer.md",
+        "orca-bot": "dist/orca/bots/reverse-engineer/SOUL.md",
         "agents-md": "dist/agents-md/roles/reverse-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/reverse-engineer.md",
@@ -109,6 +115,7 @@
       "platforms": {
         "claude-code": "agents/delivery-designer.md",
         "codebuddy": "agents/delivery-designer.md",
+        "orca-bot": "dist/orca/bots/delivery-designer/SOUL.md",
         "agents-md": "dist/agents-md/roles/delivery-designer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/delivery-designer.md",
@@ -126,6 +133,7 @@
       "platforms": {
         "claude-code": "agents/knowledge-curator.md",
         "codebuddy": "agents/knowledge-curator.md",
+        "orca-bot": "dist/orca/bots/knowledge-curator/SOUL.md",
         "agents-md": "dist/agents-md/roles/knowledge-curator.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/knowledge-curator.md",
@@ -141,6 +149,7 @@
       "platforms": {
         "claude-code": "agents/release-engineer.md",
         "codebuddy": "agents/release-engineer.md",
+        "orca-bot": "dist/orca/bots/release-engineer/SOUL.md",
         "agents-md": "dist/agents-md/roles/release-engineer.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/release-engineer.md",
@@ -158,6 +167,7 @@
       "platforms": {
         "claude-code": "agents/decision-advisor.md",
         "codebuddy": "agents/decision-advisor.md",
+        "orca-bot": "dist/orca/bots/decision-advisor/SOUL.md",
         "agents-md": "dist/agents-md/roles/decision-advisor.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/decision-advisor.md",
@@ -173,6 +183,7 @@
       "platforms": {
         "claude-code": "agents/ledger-liaison.md",
         "codebuddy": "agents/ledger-liaison.md",
+        "orca-bot": "dist/orca/bots/ledger-liaison/SOUL.md",
         "agents-md": "dist/agents-md/roles/ledger-liaison.md",
         "cursor": "dist/cursor/.cursor/rules/julia-dev.mdc",
         "copilot": "dist/copilot/.github/agents/ledger-liaison.md",

@@ -105,7 +105,7 @@ Phase 0 判定為全新開發或跨模組的大型功能增強時，派工要求
 
 ### Phase 0.6：Orca 工作者後端（選用）
 
-Julia 本身是 Orca 工作區裡的協調者，且符合下列任一條件時，載入 `skills/orca-orchestration/SKILL.md`，改以 Orca worker 調度成員；其餘情況仍用工作區內的子代理，**不因為 Orca 可用就拆任務**。
+Julia 本身是 Orca 工作區裡的協調者，且符合下列任一條件時，載入 `skills/orca-orchestration/SKILL.md`，改以 Orca worker 調度成員；其餘情況仍用工作區內的子代理，**不因為 Orca 可用就拆任務**。成員以 bot 形態常駐時，改用 bot 群組交接，作法見該 Skill 的〈bot 群組與工作會話的分工〉。
 
 - **觸發**：使用者點名 Orca worker／多工作區／指定 agent；任務可切成真正獨立的切片，平行推進有實質收益；驗證需要由不同於實作者的 agent 執行，或需要工作區隔離
 - **不變**：門禁、Vera 裁決、人工確認與 ledger 寫入資格，在 Orca 後端下一律不放寬
@@ -421,6 +421,7 @@ Julia 本身是 Orca 工作區裡的協調者，且符合下列任一條件時�
 | Solo 角色內切 | `dist/agents-md/`、`dist/cursor/` | 不建團隊（單一代理） | 按總綱階段表戴帽 | 同一代理內產出，逐段標註產出者 |
 | 顯式指定 | `dist/copilot/` | 無自動路由 | 操作人顯式 `@` 成員 | 成員各自產出 |
 | Orca 工作者後端（選用） | 載入 `skills/orca-orchestration/SKILL.md` | Julia 以 `run-create` 建立並綁定 Run | `worker-start` 啟動成員 worker，規格自包含 | worker 以 `worker_done` 回報，Julia 讀報告後轉交下一階段 |
+| Orca bot 群組（選用） | `dist/orca/`（由 `scripts/gen_orca_bots.py` 產生，說明見 `dist/orca/README.md`） | 每位成員各是一個 bot，放進同一個群組 | Julia 在群組中 @ 下一位成員並附上自包含的交接 | 成員把產出回報到原對話，群組的任務面板記錄負責人與完成狀態 |
 
 ### 嚴禁行為
 - ❌ 禁止跳過 Phase 0 辨析，對所有需求一律套用完整交付

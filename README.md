@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.33 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.34 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -323,6 +323,12 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 只有使用者點名 Orca worker、平行切片有實質收益，或驗證需要由不同於實作者的 agent 執行時才啟用；其餘任務仍用工作區內的子代理。門禁、Vera 裁決、人工確認與 ledger 寫入資格在 Orca 後端下一律不放寬。本層已在 Orca 中試跑一次（建立 Run、啟動唯讀 worker、給 worker 追加任務、把上游交接轉交給第二個 worker，三個任務均完成）；新工作區隔離、worker 失敗處理與決策門尚未實測，細節見該 Skill 的實測紀錄。
 
+## Orca bot 群組
+
+`dist/orca/` 是團隊的常駐形態：11 位成員各是一個 bot，每個 bot 自帶角色規則（`SOUL.md`）、完整角色規範（`ROLE.md`）、自己用得到的技能（`skills/`）與記憶種子，全部由 `scripts/gen_orca_bots.py` 從 canonical 產生，不手改。成員放進同一個 Orca 群組後，Julia 在群組中 @ 下一位成員完成交接，群組的任務面板記錄負責人與完成狀態；每個 bot 只帶自己用得到的技能，Advait 與 Luca 是唯讀角色，建議設為 Ask for approval。
+
+新建 bot 必須由使用者在 Orca 中點擊確認，指令無法跳過；安裝步驟見 `dist/orca/README.md`。bot 自己的技能目錄名稱目前依據社區教程（Claude 以外的 agent 用 `.agents/skills/`），尚未以官方文檔確認，安裝後請先確認 bot 看得到自己的技能。
+
 ## 多平台適配
 
 本專家包以 WorkBuddy 包為 **canonical 單一事實源**，其他平台包由 `python3 scripts/build_dist.py` 自動生成到 `dist/`，永遠以腳本重建、不手改。所有平台共享同一套鐵律：門禁、測試取證、操作人模式、第一性原理門與進化提案紀律。
@@ -333,6 +339,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | `dist/agents-md/` | Codex CLI／Gemini CLI／Jules 等 | **Solo（角色內切）** | `AGENTS.md` 總綱＋`roles/`＋`skills/`；單代理按階段戴帽執行，Advait／Vera 轉為自我複核帽與實跑測試帽 |
 | `dist/cursor/` | Cursor | Solo 變體 | `.cursor/rules/julia-dev.mdc`（`alwaysApply`）＋`roles/`＋`skills/` |
 | `dist/copilot/` | VS Code Copilot | 自定義 agents | `.github/agents/` 11 個代理，只讀成員帶 `tools` 白名單；無自動路由，操作人顯式 `@julia-dev-team-lead` 統籌 |
+| `dist/orca/` | Orca bot 群組 | **11 個常駐 bot** | 每個 bot 一個目錄：`SOUL.md`、`ROLE.md`、`skills/`、`MEMORY.seed.md`、`CREATE_COMMAND.txt`；每個 bot 只帶自己用得到的技能 |
 
 改寫紀律：跨平台轉換只做**語義等價**改寫（如 SendMessage 協作語義改為結果回傳、清理平台專有 frontmatter 欄位），不改任何門禁、角色分工或方法論內容。
 
@@ -344,6 +351,7 @@ Orca 的每個任務工作區啟動的是獨立的 agent CLI，團隊以插件�
 - **Claude Code 工作區**：用 Claude Code 的插件市場安裝同一個 `dist/claude-code/`
 - **Solo 後端**（Codex CLI／Cursor）：把 `dist/agents-md/` 或 `dist/cursor/` 的內容放入目標專案
 - **多工作區協作**：需要 Orca worker 時，Julia 載入 `skills/orca-orchestration/SKILL.md`（見〈選配後端：Orca 工作者編排〉）
+- **常駐團隊**：11 位成員各建一個 Orca bot，放進同一個群組，發行檔在 `dist/orca/`（見〈Orca bot 群組〉）
 
 門禁腳本 `scripts/check.sh` 依賴兄弟目錄 `../ledger-driven-dev`；Orca 任務資料夾把兩個倉庫並排放置時預設成立，否則用環境變數 `JULIA_LEDGER_ROOT` 指定位置。
 

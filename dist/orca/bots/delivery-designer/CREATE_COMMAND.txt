@@ -1,0 +1,1 @@
+orca bot create --offer --name "Della" --purpose "我是 Della（交付設計師）——把驗證過的成果做成可放映的 HTML 簡報，每個主張都能追溯到來源。" --watches "需要向利害關係人說明的已驗證成果" --does "把驗證過的成果做成可放映的 HTML 簡報，每個主張都能追溯到來源" --reports "含主張與來源對照的簡報或大綱，不虛構數據"

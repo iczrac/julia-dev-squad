@@ -9,7 +9,7 @@ description: "Map the Julia team rules onto Orca's coordinator and worker model:
 
 ## 何時用
 
-由Julia（主理人）在**自己就是 Orca 工作區裡的協調者**時使用，且符合下列任一條件：
+由Julia（主理人）在 Orca 裡使用：成員常駐時用 bot 群組，一次任務內的平行執行用工作會話。啟動工作會話須符合下列任一條件：
 
 - 使用者點名要 Orca worker、多工作區或指定 agent（例如「讓 Codex 審一遍再回報」）
 - 任務可切成真正獨立的切片，平行推進有實質收益
@@ -17,6 +17,15 @@ description: "Map the Julia team rules onto Orca's coordinator and worker model:
 - 任務需要各自的工作區隔離，避免同時改同一個檢出目錄
 
 **不適用**：單檔小修、純問答、需求尚未辨析（先走 Phase 0）。沒有上述條件時，成員仍以工作區內的子代理調度，**不因為 Orca 可用就拆任務**。
+
+## bot 群組與工作會話的分工
+
+團隊在 Orca 裡有兩種形態，解決不同的問題：
+
+- **bot 群組（常駐）**：11 位成員各是一個 bot，各自帶自己的角色規則、記憶與技能，放在同一個群組裡。Julia 在群組中 @ 下一位成員並附上交接，任務面板記錄負責人與完成狀態；成員的經驗（例如哪些測試不穩定）留在各自的記憶裡。發行檔由 `scripts/gen_orca_bots.py` 產生到 `dist/orca/`，安裝步驟見其 README。
+- **工作會話（臨時）**：一次任務內的平行或隔離執行，用 `worker-start` 啟動，任務結束即消失，沒有跨任務的記憶。
+
+改程式碼的工作交給工作會話在獨立工作區完成；需要跨任務累積經驗的角色交給 bot。兩者可以並用：Julia 在群組裡接到任務後，仍可為平行切片啟動工作會話。
 
 ## 一、角色映射
 
@@ -87,3 +96,4 @@ worker 讀不到這段對話，每一份規格都必須獨立成文，依序包�
 5. 沒有實際執行證據的驗證不得算通過；實作者自評不得取代 Vera 的裁決
 6. 本 Skill 不取代Vera的 `PASS` 門禁、人工確認門禁、Ship 的 patch-id 核對或 ledger 寫入資格
 7. Orca 指令的參數與行為以 `orca skills get orchestration` 的版本為準；衝突時以 Orca 指南為準並提案更新本檔
+8. 群組裡的交接由 Julia 發起，成員不主動 @ 其他成員

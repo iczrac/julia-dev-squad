@@ -36,6 +36,7 @@ from src.contracts.doc_visualmodel_19 import contract_check as check_doc_visualm
 from src.contracts.doc_orcaorchestration_20 import contract_check as check_doc_orcaorchestration_20
 from src.contracts.doc_interfacedesign_21 import contract_check as check_doc_interfacedesign_21
 from src.contracts.doc_dist import contract_check as check_doc_dist
+from src.contracts.doc_orcabots_02 import contract_check as check_doc_orcabots_02
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -138,6 +139,9 @@ class DocContractTest(unittest.TestCase):
 
     def test_doc_dist(self):
         check_doc_dist(ROOT)
+
+    def test_doc_orcabots_02(self):
+        check_doc_orcabots_02(ROOT)
 
 
 if __name__ == "__main__":

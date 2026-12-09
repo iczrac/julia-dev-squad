@@ -180,5 +180,7 @@ if __name__ == "__main__":
     files, caps = build()
     wire_registry(files)
     print(f"generated {len(files) - 1} contract modules + 1 suite for {len(caps)} caps")
-    # 两个生成物同属一次重建：契约模块 + 四平台 dist，均纳入 generated 判据
+    # 三个生成物同属一次重建：bot 群组包 + 契约模块 + 四平台 dist，均纳入 generated 判据；
+    # bot 群组包必须先建：能力点 JULIA.INFRA.ORCABOTS.02 的契约读取它产出的 dist/orca/README.md
+    subprocess.run([sys.executable, "scripts/gen_orca_bots.py"], cwd=ROOT, check=True)
     subprocess.run([sys.executable, "scripts/build_dist.py"], cwd=ROOT, check=True)
