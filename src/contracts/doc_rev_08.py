@@ -10,8 +10,8 @@
 from pathlib import Path
 
 DOC = Path('agents/reverse-engineer.md')
-REQUIRED_ANCHORS = ['# 逆向工程師 - Tracey', '## 核心能力', '## 工作流程']
-MIN_CHARS = 715
+REQUIRED_ANCHORS = ['# 逆向工程師 - River', '## 核心能力', '## 工作流程']
+MIN_CHARS = 714
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

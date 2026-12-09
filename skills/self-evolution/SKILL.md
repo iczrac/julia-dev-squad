@@ -46,7 +46,7 @@ description: "Controlled self-evolution loop: members propose capability-doc ame
 1. **成員提案**：按七段格式附加在產出末尾；不改文件
 2. **Adam 複核**：唯讀判決——建議採納／拒絕／需修改＋理由；判決不等於批准
 3. **人拍板**：使用者批准／拒絕／要求修改。**這是唯一生效門，任何其他角色都不能代替**
-4. **Julia 執行**：只有助理吖修改檔案；修改採「合併替換」不堆疊追加；批准前不動任何文件；按 delta 逐條執行——`ADDED` 行為紀律必須寫進提案列出的全部送達角色檔（2026-11-27 實測教訓：紀律只寫在 Skill，Mark／Vera 讀不到）；`REMOVED` 以其殘留搜尋詞對 `agents/*.md` 與 `skills/*/SKILL.md` 全文搜尋，0 命中才算完成（2026-11-24 實測教訓：改名後第二輪才清掉漏換）
+4. **Julia 執行**：只有主理人修改檔案；修改採「合併替換」不堆疊追加；批准前不動任何文件；按 delta 逐條執行——`ADDED` 行為紀律必須寫進提案列出的全部送達角色檔（2026-11-27 實測教訓：紀律只寫在 Skill，Enzo／Kaya 讀不到）；`REMOVED` 以其殘留搜尋詞對 `agents/*.md` 與 `skills/*/SKILL.md` 全文搜尋，0 命中才算完成（2026-11-24 實測教訓：改名後第二輪才清掉漏換）
 5. **驗證生效**：`bash scripts/check.sh` 全綠（含 ledger `spec_check` 與本倉 Knox／角色可執行性測試）→ `git commit`（一次生效 = 一個 commit，即回滾點）→ patch 版本 +1。不存在 `validate_expert` / `register_expert` 命令，不得以裸名冒充可執行步骤
    - **提交原子口徑（沿用 ledger `RELEASE_CHECKLIST.md`）**：commit 邊界 = `bash scripts/check.sh` 全綠的狀態；權威源與派生物（`dist/`、`src/contracts/`、`governance/test_report.json`、`governance/index.html`）必須同一 commit，不按主題拆、按派生一致性拆；機器可判定的邊界是發版／回滾邊界（版本錨 + tag 或當前全綠 HEAD），不要求每個中間 commit 各自全綠；中間非綠狀態必須如實記錄且不得當回滾點。「一個 commit 一個決策」不可機器判定，不做硬要求。
    - **發版邏輯原子**：版本錨 + tag；`python3 ../ledger-driven-dev/scripts/spec_check.py --target .` 的 `compat`／`release_tag` 判據已 fail-closed。跨倉物理原子在 Git 不存在，明確放棄；`compat` 讀兄弟倉工作樹 `METHOD_VERSION`（非 tag），tag 提交順序仍是人工紀律，不得宣稱已機器強制。注意：此跨倉命令的路徑前綴（`../` 開頭）**不在 `executable_claims` 掃描前綴**（`scripts/`、`governance/`、`tests/`）內，零命中代表「沒被掃到」而非「已驗證」；其真實存在性由 `bash scripts/check.sh` 的 `stage_spec` 實際執行時保證，不得把 claims 零命中當作這條命令的背書。
@@ -55,7 +55,7 @@ description: "Controlled self-evolution loop: members propose capability-doc ame
 ## 禁區（成員不可提案，只能由人主動修改）
 
 - 嚴禁行為清單
-- 門禁優先序（本節為唯一聲明點，其他檔案只指向此處不復述）：人工確認 > ledger 寫入（僅 ledger 語境，是人工確認的具體化）> OKF 人工審核失效與 attestation 門禁（僅 OKF 語境，是人工確認的具體化）> 不可逆動作確認 > Vera 證據支持 PASS／FAIL（test_report＋綁定＋不變量通過，非聊天式 PASS）> 其餘可逆工作；Vera PASS 永不取代人工確認，非 ledger／OKF 語境略去相對應的具體化項
+- 門禁優先序（本節為唯一聲明點，其他檔案只指向此處不復述）：人工確認 > ledger 寫入（僅 ledger 語境，是人工確認的具體化）> OKF 人工審核失效與 attestation 門禁（僅 OKF 語境，是人工確認的具體化）> 不可逆動作確認 > Kaya 證據支持 PASS／FAIL（test_report＋綁定＋不變量通過，非聊天式 PASS）> 其餘可逆工作；Kaya PASS 永不取代人工確認，非 ledger／OKF 語境略去相對應的具體化項
 - 成員職責邊界與協作鐵律
 - 四類 ledger 交接對象
 

@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('skills/structured-orchestration/SKILL.md')
 REQUIRED_ANCHORS = ['# 結構化編排與有界循環（濃縮版）', '## 何時用', '## 一、三種節點與責任邊界']
-MIN_CHARS = 1320
+MIN_CHARS = 1321
 CRITICAL_RULES = []
 AGENT_ECHOES = []
 

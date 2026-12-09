@@ -1,6 +1,6 @@
 {
   "name": "julia-dev",
-  "version": "1.10.26",
+  "version": "1.10.27",
   "description": "A full-spectrum software development team with rigorous engineering playbooks, structured orchestration, deep diff review, decision gates, source reverse engineering, delivery decks, trustable OKF knowledge bundles, a ledger bridge with preflight, footprint discipline and verified releases.",
   "author": {
     "name": "WorkBuddy User",
@@ -38,15 +38,15 @@
   },
   "displayName": {
     "en": "Julia Dev Squad",
-    "zh": "助理吖開發團"
+    "zh": "主理呀開發團"
   },
   "profession": {
     "en": "Julia Dev Squad",
-    "zh": "助理吖開發團"
+    "zh": "主理呀開發團"
   },
   "displayDescription": {
     "en": "Julia Dev Squad covers reverse engineering, builds, debugging, refactoring, migration, AI, decks, decision gates, ledger bridge, footprint handoff, trusted knowledge and verified releases.",
-    "zh": "助理吖開發團，涵蓋逆向、開發、除錯、遷移、AI、簡報、決策、帳本對接、足跡交接、知識與驗證發布。"
+    "zh": "主理呀開發團（又稱助理吖開發團），涵蓋逆向、開發、除錯、遷移、AI、簡報、決策、帳本對接、足跡交接、知識與驗證發布。"
   },
   "avatar": "avatars/team.png",
   "categoryId": "02-Engineering",
@@ -100,8 +100,8 @@
     {
       "id": "product-manager",
       "displayName": {
-        "en": "Remy",
-        "zh": "雷米"
+        "en": "Manny",
+        "zh": "曼尼"
       },
       "profession": {
         "en": "Product Manager",
@@ -126,8 +126,8 @@
     {
       "id": "engineer",
       "displayName": {
-        "en": "Mark",
-        "zh": "馬克"
+        "en": "Enzo",
+        "zh": "恩佐"
       },
       "profession": {
         "en": "Engineer",
@@ -139,8 +139,8 @@
     {
       "id": "qa-engineer",
       "displayName": {
-        "en": "Vera",
-        "zh": "維拉"
+        "en": "Kaya",
+        "zh": "卡雅"
       },
       "profession": {
         "en": "QA Engineer",
@@ -152,8 +152,8 @@
     {
       "id": "reverse-engineer",
       "displayName": {
-        "en": "Tracey",
-        "zh": "翠西"
+        "en": "River",
+        "zh": "里弗"
       },
       "profession": {
         "en": "Reverse Engineer",
@@ -191,8 +191,8 @@
     {
       "id": "release-engineer",
       "displayName": {
-        "en": "Ship",
-        "zh": "席普"
+        "en": "Reece",
+        "zh": "里斯"
       },
       "profession": {
         "en": "Release Engineer",

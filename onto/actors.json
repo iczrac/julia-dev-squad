@@ -17,9 +17,9 @@
       }
     },
     {
-      "id": "actor.remy",
-      "name": "Remy",
-      "aliases": ["Mike"],
+      "id": "actor.manny",
+      "name": "Manny",
+      "aliases": ["Mike", "Remy"],
       "kind": "specialist",
       "file": "product-manager",
       "platforms": {
@@ -45,9 +45,9 @@
       }
     },
     {
-      "id": "actor.mark",
-      "name": "Mark",
-      "aliases": ["Rick"],
+      "id": "actor.enzo",
+      "name": "Enzo",
+      "aliases": ["Rick", "Mark"],
       "kind": "specialist",
       "file": "engineer",
       "platforms": {
@@ -59,9 +59,9 @@
       }
     },
     {
-      "id": "actor.vera",
-      "name": "Vera",
-      "aliases": [],
+      "id": "actor.kaya",
+      "name": "Kaya",
+      "aliases": ["Vera"],
       "kind": "specialist",
       "file": "qa-engineer",
       "platforms": {
@@ -73,9 +73,9 @@
       }
     },
     {
-      "id": "actor.tracey",
-      "name": "Tracey",
-      "aliases": [],
+      "id": "actor.river",
+      "name": "River",
+      "aliases": ["Tracey"],
       "kind": "specialist",
       "file": "reverse-engineer",
       "platforms": {
@@ -115,9 +115,9 @@
       }
     },
     {
-      "id": "actor.ship",
-      "name": "Ship",
-      "aliases": [],
+      "id": "actor.reece",
+      "name": "Reece",
+      "aliases": ["Ship"],
       "kind": "specialist",
       "file": "release-engineer",
       "platforms": {

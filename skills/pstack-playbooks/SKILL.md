@@ -4,13 +4,13 @@
 
 ## 何時用
 
-助理吖在 Phase 0 完成任務辨析後，若任務需要「嚴謹工程處理」（特別是除錯、效能、重構、上線長時間任務），載入本 Skill 選擇一個 playbook，並**把其步驟逐條抄進任務清單**再開始。不要一邊做一邊 improvisation。
+主理人在 Phase 0 完成任務辨析後，若任務需要「嚴謹工程處理」（特別是除錯、效能、重構、上線長時間任務），載入本 Skill 選擇一個 playbook，並**把其步驟逐條抄進任務清單**再開始。不要一邊做一邊 improvisation。
 
 ## 自治與門禁優先序（本團隊改寫）
 
 pstack 原版傾向「可逆工作直接做、不要問人」。本團隊的門禁優先序**唯一聲明點**見 `skills/self-evolution/SKILL.md` §禁區，此處只列實操提醒、不復述優先序以免漂移：
 
-1. Workflow L 的八階段人工確認仍逐階段硬暫停（Remy）
+1. Workflow L 的八階段人工確認仍逐階段硬暫停（Manny）
 2. 不可逆動作（force push、部署、資料刪除、對外訊息）必須暫停取得確認
 3. 其餘可逆工作：直接推進、完成後報告；能用實驗決定的分歧就做原型，不要回頭問人
 4. ledger 寫入與 OKF 人工審核失效分别是人工確認在各自語境的具體化，優先序中的確切位置以唯一聲明點為準
@@ -80,6 +80,6 @@ pstack 原版傾向「可逆工作直接做、不要問人」。本團隊的門�
 ## 與本團隊 Workflow 的對應
 
 - bug fix → Workflow E；perf／refactoring → Workflow F；investigation → Workflow C
-- shipping／babysit／session pickup → Workflow R（由Ship主導）
+- shipping／babysit／session pickup → Workflow R（由Reece主導）
 - arena／interrogate 的並行操作見 `pstack-parallel-review`
 - 驗證細節見 `pstack-verification`；取捨標準見 `pstack-principles`

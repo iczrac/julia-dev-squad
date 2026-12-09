@@ -37,7 +37,7 @@
       ],
       "caps": [
         {
-          "name": "Julia（团队助理吖/总编排）",
+          "name": "Julia（团队主理人/总编排）",
           "domain": "GOV",
           "impl": [
             "agents/julia-dev-team-lead.md",
@@ -97,14 +97,14 @@
           ]
         },
         {
-          "name": "Remy（产品经理）",
+          "name": "Manny（产品经理）",
           "domain": "REQ",
           "impl": [
             "agents/product-manager.md",
             "src/contracts/doc_req_04.py"
           ],
           "contract": [
-            "onto/actors.json#actor.remy"
+            "onto/actors.json#actor.manny"
           ],
           "hints": [
             "remy"
@@ -137,14 +137,14 @@
           ]
         },
         {
-          "name": "Mark（工程师）",
+          "name": "Enzo（工程师）",
           "domain": "ENG",
           "impl": [
             "agents/engineer.md",
             "src/contracts/doc_eng_06.py"
           ],
           "contract": [
-            "onto/actors.json#actor.mark"
+            "onto/actors.json#actor.enzo"
           ],
           "hints": [
             "mark"
@@ -157,14 +157,14 @@
           ]
         },
         {
-          "name": "Vera（QA 工程师）",
+          "name": "Kaya（QA 工程师）",
           "domain": "QA",
           "impl": [
             "agents/qa-engineer.md",
             "src/contracts/doc_qa_07.py"
           ],
           "contract": [
-            "onto/actors.json#actor.vera"
+            "onto/actors.json#actor.kaya"
           ],
           "hints": [
             "vera"
@@ -177,14 +177,14 @@
           ]
         },
         {
-          "name": "Tracey（逆向工程师）",
+          "name": "River（逆向工程师）",
           "domain": "REV",
           "impl": [
             "agents/reverse-engineer.md",
             "src/contracts/doc_rev_08.py"
           ],
           "contract": [
-            "onto/actors.json#actor.tracey"
+            "onto/actors.json#actor.river"
           ],
           "hints": [
             "tracey"
@@ -237,14 +237,14 @@
           ]
         },
         {
-          "name": "Ship（发布工程师）",
+          "name": "Reece（发布工程师）",
           "domain": "REL",
           "impl": [
             "agents/release-engineer.md",
             "src/contracts/doc_rel_11.py"
           ],
           "contract": [
-            "onto/actors.json#actor.ship"
+            "onto/actors.json#actor.reece"
           ],
           "hints": [
             "ship"
@@ -526,7 +526,7 @@
           ],
           "critical_rules": [
             "沒跑過的一律不寫",
-            "助理吖重跑每個發現的指令"
+            "主理人重跑每個發現的指令"
           ],
           "agent_echoes": [
             "agents/architect.md",

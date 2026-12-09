@@ -1,18 +1,18 @@
-# Vera（QA 工程师） 测试记录
+# Kaya（QA 工程师） 测试记录
 
 - schema: ledger-test-record/1
 - cap_code: JULIA.TEAM.QA.07
-- cap_name: Vera（QA 工程师）
+- cap_name: Kaya（QA 工程师）
 - source_report: governance/test_report.json
-- source_digest: cf07e3970ed89f71
-- source_sha256: 02510cbac847f3ec14aee969b8aae0ab8a21285fd5b9080adfa47c96992cb3e8
-- report_generated_at: 2026-12-09 16:47 HKT
-- generated_at: 2026-12-09T16:47:00+08:00
+- source_digest: f969afb4f0035586
+- source_sha256: 1caa302aa5140b4a481948d56b1c7978d02cadabd4cf447ce1bb14250b448f0d
+- report_generated_at: 2026-12-09 18:14 HKT
+- generated_at: 2026-12-09T18:14:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_37187.DocContractTest.test_doc_qa_07"]
+- cases: ["_lld_test_doc_contracts_9690.DocContractTest.test_doc_qa_07"]
 
 ## 覆盖明细
 
