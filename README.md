@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.38 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.39 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -322,6 +322,10 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 | 所有資訊經主理人中轉 | worker 之間不互相通信，上游交接由 Julia 貼進下游規格 |
 
 只有使用者點名 Orca worker、平行切片有實質收益，或驗證需要由不同於實作者的 agent 執行時才啟用；其餘任務仍用工作區內的子代理。門禁、Vera 裁決、人工確認與 ledger 寫入資格在 Orca 後端下一律不放寬。本層已在 Orca 中試跑一次（建立 Run、啟動唯讀 worker、給 worker 追加任務、把上游交接轉交給第二個 worker，三個任務均完成）；新工作區隔離、worker 失敗處理與決策門尚未實測，細節見該 Skill 的實測紀錄。
+
+## Skill Library（外部技能學習庫）
+
+`skill-library/` 是外部技能的學習/索引層（非 canonical 真值）：`upstream/` 存上游原始快照（immutable，僅溯源/diff，不直接給 bot 用）、`distilled/` 存按角色需求重命名/重構的蒸餾稿（附 `PROVENANCE.md`）、`manifest.json` 為真值。SAG-Wiki（SAG2，可選）用於索引/檢索（索引可重建，不入門禁）：`sag add skill-library && sag check`，查詢 `sag "<問題>" skill-library`；未安裝 sag 時 sync/reindex 會提示並 exit 0，`check.sh` 不依賴 sag。同步規程：`python3 scripts/sync_skill_library.py`（只讀比對）→ 人審 diff → `--apply` 只更新 upstream 快照+manifest（不動 distilled/canonical）→ 人工重蒸餾/拍板採納 → 可選 `--reindex`。來源/用法見 <https://github.com/Zleap-AI/SAG-Wiki> 與 `skill-library/README.md`。
 
 ## Orca bot 群組
 

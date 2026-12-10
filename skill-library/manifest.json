@@ -1,0 +1,10 @@
+{
+  "schema": "skill-library/1",
+  "index": {
+    "tool": "sag-wiki",
+    "add_command": ["sag", "add", "skill-library"],
+    "check_command": ["sag", "check"],
+    "query_example": ["sag", "<query>", "skill-library"]
+  },
+  "items": []
+}
