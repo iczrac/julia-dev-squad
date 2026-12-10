@@ -5,14 +5,14 @@
 - cap_name: Orca Orchestration
 - source_report: governance/test_report.json
 - source_digest: ab25acc4702fed53
-- source_sha256: 7e2e38c19757eb8f70cd38833f079ffcac9eccf5be787173802a254a9a4a3f3b
-- report_generated_at: 2026-12-09 21:38 HKT
-- generated_at: 2026-12-09T21:38:00+08:00
+- source_sha256: 0fa97ac70ae3447454d905cf8b68f5ff1325c8433149ea93fbe35a2727658cc5
+- report_generated_at: 2026-12-10 12:23 HKT
+- generated_at: 2026-12-10T12:23:00+08:00
 - time_basis: evidence_report
 - 覆盖: ["tests/test_doc_contracts.py"]
 - 声明未覆盖: []
 - 结果: 1 passed
-- cases: ["_lld_test_doc_contracts_54040.DocContractTest.test_doc_orcaorchestration_20"]
+- cases: ["_lld_test_doc_contracts_27652.DocContractTest.test_doc_orcaorchestration_20"]
 
 ## 覆盖明细
 

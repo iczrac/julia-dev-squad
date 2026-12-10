@@ -11,7 +11,7 @@ from pathlib import Path
 
 DOC = Path('dist/orca/README.md')
 REQUIRED_ANCHORS = ['# Julia Dev Squad 的 Orca bot 群組', '## 每個 bot 帶什麼', '## 安裝步驟']
-MIN_CHARS = 588
+MIN_CHARS = 599
 CRITICAL_RULES = ['每個 bot 只帶自己用得到的技能', '新建 bot 必須由使用者在 Orca 中點擊確認', 'Advait 與 Luca 是唯讀角色']
 AGENT_ECHOES = ['agents/julia-dev-team-lead.md']
 

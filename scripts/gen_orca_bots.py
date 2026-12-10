@@ -24,8 +24,10 @@ Orca 事實依據（官方文檔 https://orca.dev/docs/bots 與 /docs/bots/secur
 每個 bot 是一台電腦上的一個資料夾，含 SOUL.md（它是誰、怎麼工作）、MEMORY.md
 （每行一條事實，細節放 memory/）與 Orca 自己管理的 AGENTS.md／CLAUDE.md／bot.json；
 bot 群組可放入多個 bot，成員在群組中被 @ 提及時接手；新建 bot 必須由使用者在
-Orca 中確認。bot 自己的技能放在其資料夾下的技能目錄，這一點來自社區教程，
-本腳本以 --skills-subdir 參數指定，預設 .codebuddy/skills——2026-12-09 實測：CodeBuddy 從 bot 家目錄啟動時看得到該目錄下的技能，放在 .agents/skills 則看不到。
+Orca 中確認。bot 自己的技能放在其資料夾下的 skills/ 目錄——2026-12-10 實測：
+Orca 讀 <bot home>/skills/<技能>/SKILL.md，並自動在 <bot home>/.agents/skills/ 與
+<bot home>/.claude/skills/ 建立指向它的 symlink；11 個 bot 裝在 skills/ 之後，每個 bot
+都回報看得到自己的技能清單。本腳本以 --skills-subdir 參數指定，預設 skills。
 """
 
 from __future__ import annotations
@@ -170,7 +172,7 @@ Orca 自己管理 bot 目錄裡的 `AGENTS.md`、`CLAUDE.md`、`bot.json`，手�
 
 ## 技能目錄的位置
 
-技能目錄位置依 agent 而異，Orca 官方文檔沒有明確列出 bot 的技能目錄：**CodeBuddy** 用 `.codebuddy/skills/`（2026-12-09 從 bot 家目錄實測可見）；**Claude** 用 `.claude/skills/`（社區教程）；`.agents/skills/` 是社區教程的通用位置，但 CodeBuddy 實測看不到，安裝後請用上面第 5 步確認，看不到就換另一個目錄名稱重新安裝。
+bot 自己的技能放在 `<bot home>/skills/`：Orca 讀 `<bot home>/skills/<技能>/SKILL.md`，並自動在 `<bot home>/.agents/skills/` 與 `<bot home>/.claude/skills/` 建立指向它的 symlink（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後，每個 bot 都回報看得到自己的技能清單）。安裝時用 `--skills-subdir` 指定，預設是 `skills`。
 
 ## 參考
 
@@ -332,7 +334,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="產生 Julia Dev Squad 的 Orca bot 群組發行包")
     ap.add_argument("--seed-date", default="2026-12-09", help="記憶種子裡的事實日期（固定值，保證輸出可重現）")
     ap.add_argument("--install", metavar="BOTS_DIR", help="把角色檔寫入已存在的 bot 目錄，不建立 bot")
-    ap.add_argument("--skills-subdir", default=".codebuddy/skills", help="bot 技能目錄名稱（Claude 用 .claude/skills）")
+    ap.add_argument("--skills-subdir", default="skills",
+                    help="bot 技能目錄名稱（預設 skills；Orca 會自動連結 .agents/skills 與 .claude/skills）")
     args = ap.parse_args()
     if args.install:
         done = install(Path(args.install).expanduser(), args.skills_subdir)

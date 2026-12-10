@@ -6,7 +6,7 @@
 
 ## 類型
 
-Team 型（多角色協作團隊）· 版本 1.10.35 · 11 位成員
+Team 型（多角色協作團隊）· 版本 1.10.36 · 11 位成員
 
 ## 成員與命名巧思
 
@@ -327,7 +327,7 @@ Expert 包內建 `skills/ontology-modeling/`，吸收自開源框架 [ontology_m
 
 `dist/orca/` 是團隊的常駐形態：11 位成員各是一個 bot，每個 bot 自帶角色規則（`SOUL.md`）、完整角色規範（`ROLE.md`）、自己用得到的技能（`skills/`）與記憶種子，全部由 `scripts/gen_orca_bots.py` 從 canonical 產生，不手改。成員放進同一個 Orca 群組後，Julia 在群組中 @ 下一位成員完成交接，群組的任務面板記錄負責人與完成狀態；每個 bot 只帶自己用得到的技能，Advait 與 Luca 是唯讀角色，建議設為 Ask for approval。
 
-新建 bot 必須由使用者在 Orca 中點擊確認，指令無法跳過；安裝步驟見 `dist/orca/README.md`。bot 自己的技能目錄名稱目前依據社區教程（Claude 以外的 agent 用 `.agents/skills/`），尚未以官方文檔確認，安裝後請先確認 bot 看得到自己的技能。
+新建 bot 必須由使用者在 Orca 中點擊確認，指令無法跳過；安裝步驟見 `dist/orca/README.md`。bot 自己的技能放在其家目錄的 `skills/`，Orca 讀該目錄並自動在 `.agents/skills/` 與 `.claude/skills/` 建立指向它的 symlink（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後都回報看得到自己的技能清單）。
 
 ## 多平台適配
 
