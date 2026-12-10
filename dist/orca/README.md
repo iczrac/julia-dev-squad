@@ -1,6 +1,6 @@
 # Julia Dev Squad 的 Orca bot 群組
 
-由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.36，共 11 個 bot，每個 bot 一個目錄。
+由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.37，共 11 個 bot，每個 bot 一個目錄。
 
 ## 每個 bot 帶什麼
 
@@ -32,7 +32,7 @@ Orca 自己管理 bot 目錄裡的 `AGENTS.md`、`CLAUDE.md`、`bot.json`，手�
 
 ## 技能目錄的位置
 
-bot 自己的技能放在 `<bot home>/skills/`：Orca 讀 `<bot home>/skills/<技能>/SKILL.md`，並自動在 `<bot home>/.agents/skills/` 與 `<bot home>/.claude/skills/` 建立指向它的 symlink（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後，每個 bot 都回報看得到自己的技能清單）。安裝時用 `--skills-subdir` 指定，預設是 `skills`。
+bot 自己的技能放在 `<bot home>/skills/`：Orca 讀 `<bot home>/skills/<技能>/SKILL.md`，並自動在 `<bot home>/.agents/skills/`、`<bot home>/.claude/skills/` 與 `<bot home>/.codebuddy/skills/` 建立指向它的 symlink，不需要手動複製到那些目錄（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後，每個 bot 都回報看得到自己的技能清單）。安裝時用 `--skills-subdir` 指定，預設是 `skills`；`--install` 若發現 bot 家目錄下留有舊的 `.codebuddy/skills` 副本，內容與 `skills/` 一致就移除，不一致則保留並在輸出點名。
 
 ## 參考
 

@@ -1,6 +1,6 @@
 {
   "name": "julia-dev-squad-orca-bots",
-  "version": "1.10.36",
+  "version": "1.10.37",
   "source": "julia-dev-squad canonical（agents/*.md、skills/*/SKILL.md、onto/actors.json）",
   "entry_bot": "julia-dev-team-lead",
   "bots": [

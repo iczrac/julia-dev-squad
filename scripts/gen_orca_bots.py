@@ -18,16 +18,19 @@ dist/orca/ 永遠由本腳本重建，不手改。輸出不帶時間戳，重跑
     python3 scripts/gen_orca_bots.py                     # 重建 dist/orca/
     python3 scripts/gen_orca_bots.py --install ~/.orca/bots
         把 SOUL.md、ROLE.md、skills/ 寫入已存在的 bot 目錄；不會建立 bot，
-        也不覆蓋已有的 MEMORY.md（只在缺少時用記憄種子建立）。
+        也不覆蓋已有的 MEMORY.md（只在缺少時用記憶種子建立）。
+        若 bot 家目錄下留有舊的 .codebuddy/skills 副本，內容與 skills/ 一致就移除，
+        不一致則保留並在輸出裡點名，不靜默刪除。
 
 Orca 事實依據（官方文檔 https://orca.dev/docs/bots 與 /docs/bots/security）：
 每個 bot 是一台電腦上的一個資料夾，含 SOUL.md（它是誰、怎麼工作）、MEMORY.md
 （每行一條事實，細節放 memory/）與 Orca 自己管理的 AGENTS.md／CLAUDE.md／bot.json；
 bot 群組可放入多個 bot，成員在群組中被 @ 提及時接手；新建 bot 必須由使用者在
 Orca 中確認。bot 自己的技能放在其資料夾下的 skills/ 目錄——2026-12-10 實測：
-Orca 讀 <bot home>/skills/<技能>/SKILL.md，並自動在 <bot home>/.agents/skills/ 與
-<bot home>/.claude/skills/ 建立指向它的 symlink；11 個 bot 裝在 skills/ 之後，每個 bot
-都回報看得到自己的技能清單。本腳本以 --skills-subdir 參數指定，預設 skills。
+Orca 讀 <bot home>/skills/<技能>/SKILL.md，並自動在 <bot home>/.agents/skills/、
+<bot home>/.claude/skills/ 與 <bot home>/.codebuddy/skills/ 建立指向它的 symlink，
+不需要手動複製到那些目錄；11 個 bot 裝在 skills/ 之後，每個 bot 都回報看得到自己的
+技能清單。本腳本以 --skills-subdir 參數指定，預設 skills。
 """
 
 from __future__ import annotations
@@ -172,7 +175,7 @@ Orca 自己管理 bot 目錄裡的 `AGENTS.md`、`CLAUDE.md`、`bot.json`，手�
 
 ## 技能目錄的位置
 
-bot 自己的技能放在 `<bot home>/skills/`：Orca 讀 `<bot home>/skills/<技能>/SKILL.md`，並自動在 `<bot home>/.agents/skills/` 與 `<bot home>/.claude/skills/` 建立指向它的 symlink（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後，每個 bot 都回報看得到自己的技能清單）。安裝時用 `--skills-subdir` 指定，預設是 `skills`。
+bot 自己的技能放在 `<bot home>/skills/`：Orca 讀 `<bot home>/skills/<技能>/SKILL.md`，並自動在 `<bot home>/.agents/skills/`、`<bot home>/.claude/skills/` 與 `<bot home>/.codebuddy/skills/` 建立指向它的 symlink，不需要手動複製到那些目錄（2026-12-10 實測：11 個 bot 裝在 `skills/` 之後，每個 bot 都回報看得到自己的技能清單）。安裝時用 `--skills-subdir` 指定，預設是 `skills`；`--install` 若發現 bot 家目錄下留有舊的 `.codebuddy/skills` 副本，內容與 `skills/` 一致就移除，不一致則保留並在輸出點名。
 
 ## 參考
 
@@ -296,7 +299,40 @@ def build(out: Path, seed_date: str) -> list[str]:
     return generated
 
 
-def install(bots_dir: Path, skills_subdir: str) -> list[str]:
+LEGACY_SKILLS_SUBDIR = ".codebuddy/skills"
+
+
+def same_tree(a: Path, b: Path) -> bool:
+    """两个技能目录是否逐文件一致（只比文件内容与相对路径，忽略目录自身）。"""
+    def snapshot(root: Path) -> dict[str, bytes]:
+        return {p.relative_to(root).as_posix(): p.read_bytes()
+                for p in root.rglob("*") if p.is_file()}
+    try:
+        return snapshot(a) == snapshot(b)
+    except OSError:
+        return False
+
+
+def reconcile_legacy_skills(bot: Path, skills_subdir: str) -> str:
+    """旧版把技能手動複製到 <bot home>/.codebuddy/skills，Orca 現在自行建立 symlink。
+
+    一致就移除副本；不一致就保留并回傳原因，由呼叫端點名，不靜默刪除。
+    """
+    legacy = bot / LEGACY_SKILLS_SUBDIR
+    if not legacy.is_dir() or legacy.is_symlink():
+        return ""
+    if any(p.is_symlink() for p in legacy.rglob("*")):
+        return ""  # Orca 已自行建立 symlink，不是手動副本，不碰
+    current = bot / skills_subdir
+    if not current.is_dir():
+        return ""
+    if same_tree(legacy, current):
+        shutil.rmtree(legacy)
+        return "removed"
+    return "kept"
+
+
+def install(bots_dir: Path, skills_subdir: str) -> tuple[list[str], list[tuple[str, str, str]]]:
     src = ROOT / "dist" / "orca" / "bots"
     manifest = json.loads((src.parent / "manifest.json").read_text(encoding="utf-8"))
     # Orca 以 bot 名稱或資料夾名稱建立家目錄，兩者都要能對應；不重新命名既有 bot
@@ -312,6 +348,7 @@ def install(bots_dir: Path, skills_subdir: str) -> list[str]:
         for key in {d.name.lower(), declared.lower()} - {""}:
             found.setdefault(key, d)
     done = []
+    legacy: list[tuple[str, str, str]] = []
     for member_dir in sorted(p for p in src.iterdir() if p.is_dir()):
         bot_meta = next((b for b in manifest["bots"] if b["id"] == member_dir.name), None)
         candidates = {member_dir.name.lower(), (bot_meta or {}).get("name", "").lower()} - {""}
@@ -326,8 +363,11 @@ def install(bots_dir: Path, skills_subdir: str) -> list[str]:
         shutil.copytree(member_dir / "skills", bot / skills_subdir, dirs_exist_ok=True)
         if not (bot / "MEMORY.md").is_file():
             shutil.copy2(member_dir / "MEMORY.seed.md", bot / "MEMORY.md")
+        verdict = reconcile_legacy_skills(bot, skills_subdir)
+        if verdict:
+            legacy.append((member_dir.name, bot.name, verdict))
         done.append(member_dir.name)
-    return done
+    return done, legacy
 
 
 def main() -> int:
@@ -335,11 +375,18 @@ def main() -> int:
     ap.add_argument("--seed-date", default="2026-12-09", help="記憶種子裡的事實日期（固定值，保證輸出可重現）")
     ap.add_argument("--install", metavar="BOTS_DIR", help="把角色檔寫入已存在的 bot 目錄，不建立 bot")
     ap.add_argument("--skills-subdir", default="skills",
-                    help="bot 技能目錄名稱（預設 skills；Orca 會自動連結 .agents/skills 與 .claude/skills）")
+                    help="bot 技能目錄名稱（預設 skills；Orca 會自動連結 .agents/skills、"
+                         ".claude/skills 與 .codebuddy/skills）")
     args = ap.parse_args()
     if args.install:
-        done = install(Path(args.install).expanduser(), args.skills_subdir)
+        done, legacy = install(Path(args.install).expanduser(), args.skills_subdir)
         print(f"已寫入 {len(done)} 個 bot：{'、'.join(done)}")
+        removed = [f"{member}（{home}）" for member, home, v in legacy if v == "removed"]
+        kept = [f"{member}（{home}）" for member, home, v in legacy if v == "kept"]
+        if removed:
+            print(f"已移除與 skills/ 一致的舊 {LEGACY_SKILLS_SUBDIR} 副本：{'、'.join(removed)}")
+        if kept:
+            print(f"保留 {LEGACY_SKILLS_SUBDIR} 副本（內容與 skills/ 不一致，請人工核對）：{'、'.join(kept)}")
         return 0
     files = build(ROOT / "dist" / "orca", args.seed_date)
     print(f"generated {len(ORDER)} bots, {len(files)} files -> dist/orca")
