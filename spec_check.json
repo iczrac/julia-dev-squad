@@ -9,7 +9,8 @@
     "exclude": [
       "dist/**",
       "docs/evolution-log.md",
-      "onto/**"
+      "onto/**",
+      ".ledger-upgrade"
     ]
   },
   "forbidden_terms": [

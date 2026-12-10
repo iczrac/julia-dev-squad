@@ -1,6 +1,6 @@
 # Julia Dev Squad 的 Orca bot 群組
 
-由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.37，共 11 個 bot，每個 bot 一個目錄。
+由 `scripts/gen_orca_bots.py` 從 canonical 成員檔與技能產生，**請勿手改**。版本 1.10.38，共 11 個 bot，每個 bot 一個目錄。
 
 ## 每個 bot 帶什麼
 
