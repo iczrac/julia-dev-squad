@@ -112,6 +112,9 @@ def run(cmd: list[str], cwd: Path | None = None) -> subprocess.CompletedProcess:
     return subprocess.run(cmd, cwd=cwd, text=True, capture_output=True)
 
 
+def owner_repo_is_none(repo: str) -> bool:
+    return github_owner_repo(repo) is None
+
 def github_owner_repo(repo: str) -> tuple[str, str] | None:
     s = repo.strip()
     prefixes = ["https://github.com/", "http://github.com/", "git@github.com:"]
@@ -130,11 +133,20 @@ def github_owner_repo(repo: str) -> tuple[str, str] | None:
     return None
 
 
-def fetch_upstream(item: dict, dest: Path) -> Path:
+def fetch_upstream(item: dict, dest: Path, root: Path) -> Path:
     """Fetch upstream path into dest; return the fetched root path."""
     repo = item["upstream_repo"]
     ref = item["upstream_ref"]
     upath = item["upstream_path"].strip("/")
+    # Local path (repo is "." or an existing directory) — use current workspace snapshot.
+    repo_path = (root / repo).resolve() if not os.path.isabs(repo) else Path(repo)
+    if repo in {".", ""} or (owner_repo_is_none(repo) and repo_path.exists()):
+        src = repo_path / upath
+        if not src.exists():
+            die(f"upstream_path not found in local repo: {upath}")
+        # ref is informational for local snapshots (HEAD/current workspace).
+        return copy_selected(src, dest / "content")
+
     owner_repo = github_owner_repo(repo)
     if owner_repo is None:
         # Generic git clone fallback for non-GitHub public repos.
@@ -246,7 +258,7 @@ def check_item(item: dict, root: Path, apply: bool) -> dict:
     snapshot_path = snapshot_root_for(item, root)
     try:
         with tempfile.TemporaryDirectory() as td:
-            fetched = fetch_upstream(item, Path(td))
+            fetched = fetch_upstream(item, Path(td), root)
             actual_hash = hash_tree(fetched)
             report["upstream_hash_actual"] = actual_hash
             snapshot_exists = snapshot_path.exists()
